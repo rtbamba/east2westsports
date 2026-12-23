@@ -1,0 +1,22 @@
+---
+layout: default
+title: Archive
+permalink: /archive/
+---
+<section class="hero">
+  <h1>Archive</h1>
+  <p>Every article published on Sports Galore, organized by year.</p>
+</section>
+
+{% assign postsByYear = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in postsByYear %}
+  <h2 class="archive-year">{{ year.name }}</h2>
+  <ul class="archive-list">
+    {% for post in year.items %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <span class="archive-date">{{ post.date | date: "%b %d, %Y" }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+{% endfor %}
