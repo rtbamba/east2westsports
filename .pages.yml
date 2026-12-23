@@ -7,7 +7,8 @@ content:
     filename: "{year}-{month}-{day}-{primary}.md"
     fields:
       - name: layout
-        type: hidden
+        type: string
+        hidden: true
         default: post
       - name: title
         label: Title
