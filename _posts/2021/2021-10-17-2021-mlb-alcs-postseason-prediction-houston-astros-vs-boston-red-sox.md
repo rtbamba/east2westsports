@@ -2,8 +2,6 @@
 title: "2021 MLB ALCS Postseason Prediction- Houston Astros vs Boston Red Sox"
 date: 2021-10-17
 categories: [Predictions]
-  - "mlb"
-  - "predictions"
 ---
 As the series shifts to Boston and Fenway Park, the Red Sox and Astros are tied 1-1. Kike Hernandez is a flying figure for the Sox and has handed the Astro a lot of problems so far. He has 3 homers in this series, has made some epic diving catches, and is 6-9 in this series. The Astros pitching staff have to figure out a way to stop this man on fire. This series has been an offensive one so far and the players have racked up hits. 
 

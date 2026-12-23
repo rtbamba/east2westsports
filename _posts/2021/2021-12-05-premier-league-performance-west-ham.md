@@ -2,8 +2,6 @@
 title: "Premier League Performance- West Ham"
 date: 2021-12-05
 categories: [Premier League, Performances]
-  - "player-performances"
-  - "premier-soccer"
 ---
 West Ham played outstanding against Chelsea and put on a show for their fans. We saw persistent defense, clinical shooting, and a heck of a shot from them in that game. The back three did a really good job with help from Declan Rice and the other midfielders as well. It was a team effort to beat Chelsea and stay in the top four of the table. 
 

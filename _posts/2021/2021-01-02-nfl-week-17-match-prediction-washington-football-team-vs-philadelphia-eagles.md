@@ -2,8 +2,6 @@
 title: "NFL Week 17 Match Prediction- Washington Football Team vs Philadelphia Eagles."
 date: 2021-01-02
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 This Week 17 division clash between the Philadelphia Eagles and the Washington Football Team is a super important game. If the Washington Football team win they automatically clinch a playoff berth after a very long time, specifically they last made the playoffs in the 2015-2016 NFL season. It is a must win for them and they could beat the Eagles once again as they did in the first game of the season. Only the difference this time is that there are different quarterbacks for both teams. Dwayne Haskins played in the first matchup between these teams but this time it will be Alex Smith if he gets fine from his injury in time. If Smith doesn't get fine in time to make his return it will be Taylor Heinicke to make the start as the team released Dwayne Haskins. On the Eagles side it will be Jalen Hurts the rookie from Oklahoma to make the start as it looks like Doug Pederson and the Eagles lost the trust in Carson Wentz. He is 1-2 in his 3 starts but has played well, just not enough to win. In his last 2 starts he produced more than 400 yards rushing and passing but lost both those games. I am guessing he will have a tough night against Chase Young and that Washington pass rushers. It will be an end to end game to watch and will be crucial. Both teams will put in their absolute best and it will be a crack of a game.
 

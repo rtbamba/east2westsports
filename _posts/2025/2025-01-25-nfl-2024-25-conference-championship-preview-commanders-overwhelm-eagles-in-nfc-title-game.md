@@ -2,8 +2,6 @@
 title: "NFL 2024-25 Conference Championship Preview- Commanders overwhelm Eagles in NFC Title game"
 date: 2025-01-25
 categories: [NFL, Predictions, Reviews]
-  - "nfl"
-  - "predictions"
 ---
  On the NFC side of the playoffs, two teams are left standing, and both of those teams hail from the NFC East. It’s been a memorable run for the Washington Commanders already and against all the odds, they find themselves playing for a spot in the Super Bowl. The Philadelphia Eagles on the other hand, due to their monumental run game and defense, find themselves playing in the NFC Championship for the 2nd time in 3 years. It’s part 3 of Eagles vs Commanders this season but the stakes are ten times higher in this colossal game between long time rivals. 
 

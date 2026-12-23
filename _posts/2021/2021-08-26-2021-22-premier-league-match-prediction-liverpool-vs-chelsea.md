@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Match Prediction- Liverpool vs Chelsea"
 date: 2021-08-26
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
  This is perhaps the best matchup of the week and it is between two epic clubs as in Liverpool and Chelsea. The Blues visit Anfield to play the Reds led by Mo. Salah and Virgil Van Dijk. Both teams are 2-0 and looking to become 3-0. For Chelsea, Lukaku had an amazing game and was a real thorn as Arsenal failed to contain him. Liverpool’s defense faces a big challenge against him and they have to slow him down if they want to win. 
 

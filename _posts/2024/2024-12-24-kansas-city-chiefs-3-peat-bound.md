@@ -2,8 +2,6 @@
 title: "Kansas City Chiefs: 3-Peat Bound?"
 date: 2024-12-24
 categories: [NFL, Performances]
-  - "nfl"
-  - "player-performances"
 ---
 16 weeks through the NFL regular season, we’re getting a glimpse of how teams will look like in the much awaited playoffs. The Detroit Lions, Buffalo Bills, and the Baltimore Ravens may be forces not to be reckoned with their more “exciting” play but it’s the Kansas City Chiefs who currently hold the best record in the NFL at 14-1. Winning the Super Bowl three times in a row is quite an accomplishment which has never been achieved before but with the number 1 seed in the AFC just about locked up, Kansas City can see the three-peat down the road. 
 

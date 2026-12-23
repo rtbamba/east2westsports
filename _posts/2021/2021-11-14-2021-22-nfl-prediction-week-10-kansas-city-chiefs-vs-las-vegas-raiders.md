@@ -2,8 +2,6 @@
 title: "2021-22 NFL Prediction Week 10- Kansas City Chiefs vs Las Vegas Raiders"
 date: 2021-11-14
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 In Primetime on Sunday Night, it’s an AFC West Duel as the Kansas City Chiefs visit Allegiant Stadium and the Las Vegas Raiders. The Chiefs have won two in a row in some narrow games and are trying to make it 3 in Vegas. The Raiders have faced some problems as Jon Gruden quit after the NFL discovered some emails he had sent during the years between 2011 to 2018 and had racist, homophobic and misogynistic overtones. A few weeks after that, Henry Ruggs was charged with DUI and killing a lady in a car crash. He was driving in triple digits and killed a 23 year old lady. He will face years in prison and was released from the Raider’s team. The Raiders over the last month have lost their head coach and one of their best receivers. 
 

@@ -2,8 +2,6 @@
 title: "NFL 23-24 Week 1 Recap- Dolphins prevail, Lions, Jets, and Cowboys all win in Primetime"
 date: 2023-09-13
 categories: [NFL, Reviews]
-  - "nfl"
-  - "review"
 ---
 Week 1 is in the books of the new NFL season and it was a rollercoaster of a weekend for NFL fans. To kick off the season, the Lions made a statement by defeating the champs on Thursday Night and the week concluded with the Jets walking it off versus their rivals. Some teams looked really rusty while other teams were sharp. It was quite a Week 1 and there's a lot to unwrap. 
 

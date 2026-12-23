@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Prediction- Tottenham vs Man United"
 date: 2021-10-30
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 The 7th and 8th place teams will try to get back in shape from Tottenham Hotspur Stadium on Saturday afternoon. Man United got bulldozed by Liverpool on home turf last weekend which led to a lot of people asking questions about them. Ole Gunnar Solskjaer is under a lot of pressure and might get sacked if they don’t get the good results they need in the next few games. United looked disorganized and it just was a terrible day for them in front of the Stretford End and Sir Alex Ferguson. The Spurs lost a close one to West Ham on the road and didn’t really develop great chances. Both clubs are not doing great and each needs a big victory in this match.
 

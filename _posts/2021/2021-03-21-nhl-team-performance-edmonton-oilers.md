@@ -2,8 +2,6 @@
 title: "NHL Team Performance- Edmonton Oilers"
 date: 2021-03-21
 categories: [NHL, NFL, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 One team stands out to me this season and they are from the North division, the Edmonton Oilers. They have so many talented players and it was a bummer that they lost to the Blackhawks in the Stanley Cup Qualifiers last season. This season they are tied for 1st and I have a feeling they will be one of the top teams in the playoffs. They are a high scoring team and have a lot of strength to their team.
 

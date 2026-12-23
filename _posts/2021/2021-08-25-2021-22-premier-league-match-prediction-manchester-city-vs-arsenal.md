@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Match Prediction- Manchester City vs Arsenal"
 date: 2021-08-25
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
  Saturday kicks off with the defending PL Champions Man City facing the Gunners at the Etihad Stadium in Manchester. City last weekend toppled Norwich City 5-0 while Arsenal lost 2-0 to their rivals Chelsea. Arsenal have not scored a goal this season and have really struggled this season. Unfortunately, Man City are not any easier so they are in trouble. This match kicks off at 7:30 AM in the morning and should be a fun one. 
 

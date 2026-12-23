@@ -2,8 +2,6 @@
 title: "English Premier League Week 30 Match Prediction- Leicester City vs Manchester City"
 date: 2021-04-03
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 After a long Premier League layoff, the 1st and the 3rd team square off at King Power Stadium in Leicester. Manchester City had success in the FA Cup and the Champions League recently and have moved on in both those other European competitions. Leicester City also had a win in the FA Cup with a hard working 3-1 win over Manchester United. City have a chance to slow the Cityzens down but that could lead a path for Leicester on Man United to follow. The next team closest to City is 14 points away so City have some breathing room. 
 

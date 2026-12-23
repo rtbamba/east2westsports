@@ -2,8 +2,6 @@
 title: "2021-22 NFL Prediction- Los Angeles Rams vs Green Bay Packers"
 date: 2021-11-28
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
  In America’s Game of the Week, Matthew Stafford and his 7-3 Rams visit Aaron Rodgers and the Packers at Lambeau Field in Week 12. The Rams are coming off a bye week and need to regroup as they are on a two game losing streak. The Packs narrowly lost to Minnesota last week as Greg Joseph won the game for the Vikings 34-31. The passing game is going to be crucial as both clubs have amazing receivers. The Rams with Cooper Kupp who has the most receiving yards in the NFL and Davante Adams who is close behind in 3rd place. 
 

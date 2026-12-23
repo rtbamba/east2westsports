@@ -2,8 +2,6 @@
 title: "NFL 23-24 Wild Card Prediction- Tyreek's return is sour as Chiefs beat Dolphins"
 date: 2024-01-11
 categories: [NFL, Predictions]
-  - "nfl"
-  - "premier-soccer"
 ---
 We have one of the best playoff games on Saturday Night and the Dolphins playing the Chiefs brings a lot of storylines. It will be around 0ºF game with wind in the night so Arrowhead will be rocking. One of the biggest stories this weekend is Tyreek Hill coming back to Kansas City to play against the Chiefs. It’ll be interesting to see how he is welcomed and the Cheetah will be trying to silence that intimidating crowd. The Dolphins had the division within grasp but a couple slip-ups in the last few weeks means they have to travel to a freezing Missouri instead of playing at warm Miami. This should be a tight one between Tua Tagovailoa and Patrick Mahomes. 
 

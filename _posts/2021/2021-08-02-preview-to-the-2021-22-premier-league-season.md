@@ -2,7 +2,6 @@
 title: "Preview to the 2021-22 Premier League season"
 date: 2021-08-02
 categories: [Premier League, Predictions, Reviews]
-  - "premier-soccer"
 ---
 The start of the new Premier League season is less than two weeks away and it should be super exciting. The newly promoted teams from the EFL Championship league are Brentford, Watford, and Norwich City. It should be a blast of fun till the middle of next May. 
 

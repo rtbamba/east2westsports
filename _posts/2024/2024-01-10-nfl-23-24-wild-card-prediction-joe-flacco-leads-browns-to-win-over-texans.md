@@ -2,8 +2,6 @@
 title: "NFL 23-24 Wild Card Prediction- Joe Flacco leads Browns to win over Texans"
 date: 2024-01-10
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 The Browns and Texans will commence Wild Card Weekend and there are an entertaining slate of games in these 3 days. These two teams played on Christmas Eve a couple of weeks ago and it was a Browns blowout but in that game, the Texans were without their rookie phenom C.J. Stroud. The Texans clinched the division last week by beating the Colts and Jaguars losing so they get the advantage of playing at home. It should be a good one between the 11-6 Cleveland Browns and the 10-7 Houston Texans. 
 

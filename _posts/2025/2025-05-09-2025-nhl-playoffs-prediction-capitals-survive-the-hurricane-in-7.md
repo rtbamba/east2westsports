@@ -2,8 +2,6 @@
 title: "2025 NHL Playoffs Prediction- Capitals survive the Hurricane in 7"
 date: 2025-05-09
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 The Stanley Cup in hockey is one of the most difficult trophies to win in professional sports. You need to win 16 games to hoist that prestigious trophy but to get there, it is a mountain of a task. Every single night and every single game, it is electric, passionate, and tenacious. It’s the best time of the year in sports and the NHL never fails to excite us. After a mostly unstressed round 1 for the Carolina Hurricanes and the Washington Capitals, they meet in the second round for the first time since 2019, a series Carolina won in 7 games. They split the season series 2-2 and there is no love lost between the fierce rivals. We are in for a competitive and physical series as the winner will move on to play the winner of the Florida Panthers- Toronto Maple Leafs series.
 

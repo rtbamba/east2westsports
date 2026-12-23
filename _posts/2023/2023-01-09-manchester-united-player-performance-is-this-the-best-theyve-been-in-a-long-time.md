@@ -2,8 +2,6 @@
 title: "Manchester United Team Performance- Is this the best they’ve been in a long time?"
 date: 2023-01-09
 categories: [Premier League, Performances]
-  - "player-performances"
-  - "premier-soccer"
 ---
 Manchester United have played about half the season and I think this would be a good time to analyze how they’re doing. I feel like at the beginning there was this sense of unpredictability about them. They were playing on the edge and there were issues swirling around. The entire Ronaldo problem was such a distraction and I think Erik Ten Hag dealt with it really well. He has shown he is a leader and someone who these players need to listen to. I think Manchester United are finally a United team. 
 

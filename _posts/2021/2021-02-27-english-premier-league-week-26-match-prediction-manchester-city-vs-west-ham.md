@@ -2,8 +2,6 @@
 title: "English Premier League Week 26 Match Prediction- Manchester City vs West Ham"
 date: 2021-02-27
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 Both of these teams are arguably in the best Premier League form right now. Manchester City got their Belgian midfielder Kevin De Bruyne back from an injury while West Ham’s striker Michael Antonio returned for them. Two key players who will make a big difference in this exciting game. Both of these sides have been going in the right direction right now and will be fun to watch on an early Saturday morning from Etihad Stadium in Manchester. 
 

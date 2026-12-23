@@ -2,8 +2,6 @@
 title: "2021-22 NFL Week 14 Prediction- Buffalo Bills vs Tampa Bay Buccaneers"
 date: 2021-12-12
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 Two of the biggest quarterbacks in the NFL face off at Raymond James Stadium in Tampa Bay, Florida. The Bucs own the NFC South and have looked relentless this season. Tom Brady keeps on getting better the older he gets and has had a fantastic year. The Bills are trying to bounce back after their loss in the terrible conditions of Buffalo on Monday Night. The skill level on both these sides are exceptional and we’re going to be in for a great game at 4:25 PM EST. 
 

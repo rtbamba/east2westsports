@@ -2,8 +2,6 @@
 title: "2023 NHL Playoffs Eastern Conference Preview- Panthers oust Canes in 7"
 date: 2023-05-18
 categories: [NHL, NFL, Predictions, Reviews]
-  - "nhl"
-  - "review"
 ---
 This year’s Conference Finals kick off with the East side. Carolina and the Panthers rolled through their 2nd round opponents by defeating each of them in 5 games. Both hockey teams won in overtime and now are four wins away from reaching the Stanley Cup Final. The Cats defeated the Leafs to continue their Cinderella run while the Canes blew out New Jersey. I am certainly looking forward to this best of seven series between Paul Maurice and Rod Brind’Amour. 
 

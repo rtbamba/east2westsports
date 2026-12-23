@@ -2,8 +2,6 @@
 title: "NFL 2024-25 Prediction- Eagles sink the Ravens in Week 13"
 date: 2024-11-30
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 Week 13 features a marquee matchup between the Philadelphia Eagles and the Baltimore Ravens on a Sunday afternoon the weekend after Thanksgiving. This will be a run game showcase between Saquon Barkley and Derrick Henry, the two leading rushers of the NFL. The Eagles are flying high currently after 7 straight wins after the bye and they’re feeling themselves after a convincing 37-20 win over the Rams on Sunday Night. The Ravens got the better of the rising Chargers on Monday Night and both Philadelphia and Baltimore are travelling cross country from Los Angeles to a what should be a brilliant game on national television. It should be a high quality game and will be a very exciting game from M&T Bank Stadium. 
 

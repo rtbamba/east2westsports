@@ -2,8 +2,6 @@
 title: "NFL AFC Conference Championship Pick- Bengals stun Chiefs again"
 date: 2023-01-29
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
  It’s a rematch of last year’s AFC Championship between the Bengals and the Chiefs. The Bengals crushed the Bills in snowy Buffalo while the Chiefs narrowly won against the Jags. Two giants of the AFC clash together at Arrowhead stadium and it should be an excellent game between Mahomes and Burrow. 
 

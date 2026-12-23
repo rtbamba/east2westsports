@@ -2,8 +2,6 @@
 title: "Kansas City Chiefs vs Green Bay Packers. Could this be the Super Bowl LV matchup?"
 date: 2021-01-03
 categories: [NFL, Predictions, Performances]
-  - "nfl"
-  - "predictions"
 tags: 
   - "super-bowl-lv-prediction"
 ---

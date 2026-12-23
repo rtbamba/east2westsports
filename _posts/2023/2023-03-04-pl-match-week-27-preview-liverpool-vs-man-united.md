@@ -2,8 +2,6 @@
 title: "PL Match week 27 Preview- Liverpool vs Man United"
 date: 2023-03-04
 categories: [Premier League, Predictions, Reviews]
-  - "predictions"
-  - "premier-soccer"
 ---
 Two of the big six Premier League clubs face off for the second and last time in the season. Liverpool have had a very mediocre year and it has not been up to their standards while Manchester United have been playing some of their best football. It’s always an entertaining match between these two rivals and it’s a big test for Liverpool at Anfield. 
 

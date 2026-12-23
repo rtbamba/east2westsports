@@ -2,8 +2,6 @@
 title: "NFL Match Prediction Week 16- Minnesota Vikings vs New Orleans Saints"
 date: 2020-12-24
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 It is a battle on Christmas. Two teams who know each other very well and have had plenty of drama and action in their games. Two teams who need the playoffs badly for their city. Who will win this time?
 

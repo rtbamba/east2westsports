@@ -2,9 +2,6 @@
 title: "2021-22 Premier League Match Week 28 Prediction- Manchester City vs Manchester United"
 date: 2022-03-06
 categories: [Premier League, Predictions, Performances]
-  - "player-performances"
-  - "predictions"
-  - "premier-soccer"
 ---
 The final Premier League meeting between Manchester City and Manchester United is here and this time the stakes are higher. Man United are losing grasp for 4th place as the results have just not been there for Rangnick’s side. Manchester City are under pressure from Liverpool after they closed the gap to three points on Saturday. City need this game to regain their 6 point advantage for first place and United need this game to keep their European Football dreams alive. Who wants it more?
 

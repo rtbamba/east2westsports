@@ -2,8 +2,6 @@
 title: "NFL AFC Divisional Round Match Prediction- Baltimore Ravens vs Buffalo Bills"
 date: 2021-01-16
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 tags: 
   - "nfl-divisional-round-match-predictions"
   - "ravens-vs-bills"

@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Match Review- Arsenal vs Chelsea"
 date: 2021-08-23
 categories: [Premier League, Reviews]
-  - "premier-soccer"
-  - "review"
 ---
 This North West London Derby was an entertaining one with the fans back at full capacity, the noise took the game to another level. It was Chelsea’s game from the beginning but Arsenal had a few counter attacks which they couldn’t capitalize on. The Gunners once again like last weekend were giving too much space for Chelsea and did not play well. 
 

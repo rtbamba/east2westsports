@@ -2,8 +2,6 @@
 title: "NFL 23-24 Wild Card Prediction- Goff gets better of Stafford as Lions win shootout"
 date: 2024-01-14
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 Rams vs Lions is the game circled on everyone’s calendar and this primetime game should be a blast. For the 1st time since the trade, Matthew Stafford comes back to Detroit and he plays the Lions in their 1st home playoff game in over 30 years which makes this game even more intriguing. Jared Goff plays against his former coach in Sean McVay and he'll surely be looking to prove a point to his previous team. I think we’re in for a high scoring battle and these fantastic offenses will go back and forth. 
 

@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Review- Leicester City vs Man United"
 date: 2021-10-18
 categories: [Premier League, Reviews]
-  - "premier-soccer"
-  - "review"
 ---
 This game at King Power was another epic battle between Leicester City and Manchester United. It was a stressful match till the last whistle. Both teams had their good moments and minutes while also had some bad ones.
 

@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Match Prediction- Arsenal vs Chelsea"
 date: 2021-08-20
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 Week 2 of the Premier League is upon us and it’s time for the North West London Derby between Arsenal and Chelsea. Arsenal lost to the newcomers Brentford in their 1st game and will look to bounce back on home turf. Chelsea meanwhile shut down Crystal Palace in their opener by the score of 3-0. Romelu Lukaku is expected to play for Chelsea as they signed him from Inter Milan recently. 
 

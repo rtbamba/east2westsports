@@ -2,8 +2,6 @@
 title: "Borussia Dortmund Player Performance- Erling Haaland"
 date: 2021-04-06
 categories: [Performances]
-  - "player-performances"
-  - "premier-soccer"
 ---
 This young Norweigan superstar who plays on Borussia Dortmund right now is grabbing eyeballs of many football managers in Europe. Erling Haaland is probably the best player I’ve seen this year honestly. He is a very talented player and great on the offensive while on the field. With his great attributes and stats, many teams are looking to buy him in this upcoming transfer window in the summer. 
 

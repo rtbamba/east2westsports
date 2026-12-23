@@ -2,8 +2,6 @@
 title: "NFL Week 2 Recap- Packers are Legit, Bye-Bye Bengals, and Chiefs lose Revenge game"
 date: 2025-09-17
 categories: [NFL, Reviews, Performances]
-  - "nfl"
-  - "review"
 ---
 In a flash, two weeks of the NFL season have passed and there is plenty to dissect. The biggest talking points of Week 2 include the Chiefs falling in a Super Bowl rematch, the Packers proving their might in a dismantling of the Commanders, Cincinnati’s Joe Burrow getting hurt and a high-scoring thriller between the Giants and the Cowboys. From 40-point performances by teams to quarterbacks getting hurt, Week 2 had an impressive array of action.
 

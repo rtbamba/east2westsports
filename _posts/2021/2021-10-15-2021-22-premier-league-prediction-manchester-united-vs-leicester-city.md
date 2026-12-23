@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Prediction- Manchester United vs Leicester City"
 date: 2021-10-15
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 This game holds two of the biggest strikers in the league. Jamie Vardy from the Foxes and arguably the best player ever, Ronaldo of Man United face off at King Power Stadium in Leicester. Both teams are coming off against ties but could have won in their matches. Leicester find themselves in 13th place which is quite odd considering the roster that they have and the skill level. They’ve taken 2 points in the last 4 games which is super unlike them. United meanwhile, have probably the hardest schedule ahead. They face Leicester, Liverpool, Tottenham, Man City, Arsenal and Chelsea all in a 7 game span which is a pretty tough road ahead. 
 

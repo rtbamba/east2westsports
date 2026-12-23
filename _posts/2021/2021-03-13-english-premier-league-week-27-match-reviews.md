@@ -2,8 +2,6 @@
 title: "English Premier League Week 27 Match  Reviews"
 date: 2021-03-13
 categories: [Premier League, Reviews]
-  - "premier-soccer"
-  - "review"
 ---
 There were plenty of upsets this week and games which surprised me with the result. Some teams got huge wins while other teams failed to find energy. Here is the recap for these eye-grabbing games this Premier League Weekend.
 

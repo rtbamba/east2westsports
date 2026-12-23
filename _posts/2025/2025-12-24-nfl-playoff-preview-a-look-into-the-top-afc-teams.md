@@ -2,8 +2,6 @@
 title: "NFL Playoff Preview- A look into the top AFC teams"
 date: 2025-12-24
 categories: [NFL, Predictions, Reviews, Performances]
-  - "nfl"
-  - "player-performances"
 ---
  It is a new era in the AFC, and new teams have ascended to the top of the hierarchy with two weeks left in the regular season. For the first time in over a decade, the playoffs will not feature Tom Brady or Patrick Mahomes, and it will be a very different playoffs from the ones we are accustomed to watching, without the Chiefs, Bengals, or Ravens. The Broncos and the Patriots lead the pack in the conference, and with their two terrifically balanced teams, they look like the top contenders on the AFC side. Meanwhile, the Steelers are nearly in the playoffs and have 42-year-old Aaron Rodgers still slinging the football at a high level. It is a competitive group of teams in the mix, and it will be splendid to watch how the AFC unfolds.
 

@@ -2,8 +2,6 @@
 title: "NFL 2024-25 Prediction- Lions lock down Texans"
 date: 2024-11-05
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
  Sunday Night Football is back in Houston for the second time this season and this time it’s a primetime encounter between two of the best teams. After a heartbreaking loss to the San Francisco 49ers in last season’s NFC Championship, the Detroit Lions are on a mission to get back there and this time, win it all. The Houston Texans on the other hand have been an under the radar 6-3 team and it looks like they’ll be challenging in the AFC again. It’s a battle of two conferences in this edition of Sunday Night in Week 10 of the NFL. 
 

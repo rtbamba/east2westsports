@@ -2,9 +2,6 @@
 title: "2021 Premier League and Messi Transfer Headlines"
 date: 2021-08-27
 categories: [Premier League, Reviews, Performances]
-  - "player-performances"
-  - "premier-soccer"
-  - "review"
 ---
 There have been some absolutely epic transfers in the Premier League and one other regarding Lionel Messi. The Premier league was already so competitive but now it has gone to the extreme with these new signings for the big clubs. But, there are still 3 more days for teams to receive and give away players as the deadline is 6:00 PM EST on August 30th. 
 

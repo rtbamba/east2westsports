@@ -2,9 +2,6 @@
 title: "EPL Week 3 Recap- Arsenal keep flying, Chelsea stumble at Leeds, Newcastle tie vs Man City, Liverpool fall to Red Devils"
 date: 2022-08-25
 categories: [Premier League, Reviews, Performances]
-  - "player-performances"
-  - "premier-soccer"
-  - "review"
 ---
 We got to witness another thrilling weekend of the Premier League and all big teams caught my eye. Tottenham opened up Saturday by a slim 1-0 win over the Wolves thanks to Harry Kane and Manchester United finished Gameweek 3 by defeating Liverpool in front of a 75,000 fan Theatre of Dreams. Per usual, the weekend was full of surprises and did not disappoint at all. 
 

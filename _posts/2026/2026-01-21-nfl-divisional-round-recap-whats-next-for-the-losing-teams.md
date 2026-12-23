@@ -2,8 +2,6 @@
 title: "NFL Divisional Round Recap- What's next for the losing teams?"
 date: 2026-01-21
 categories: [NFL, Reviews, Performances]
-  - "nfl"
-  - "review"
 ---
 The NFL playoffs keep on chugging, and four more teams crash out of the playoffs after a fantastic Divisional Round weekend. The Bills and the Bears both put up terrific fights this weekend, but ultimately, they were short, while the other two losers, the Texans and the 49ers, had poor performances in pretty miserable defeats. There is a lot to discuss regarding these four teams, and they now have an offseason to look forward to. 
 

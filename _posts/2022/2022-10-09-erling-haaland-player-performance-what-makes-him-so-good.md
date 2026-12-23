@@ -2,8 +2,6 @@
 title: "Erling Haaland Player Performance- What makes him so good?"
 date: 2022-10-09
 categories: [Premier League, Performances]
-  - "player-performances"
-  - "premier-soccer"
 ---
 It hasn’t even been a full year for how long Erling Haaland has been at Man City but it already looks like a very lopsided Golden Boot race. The Norwegian has already made his mark in the league and is on his way to shattering records. Every time he’s on the pitch, you almost know that he’ll score. That transfer from Borussia Dortmund to City added another threat to an already super team for Pep. Haaland is a very smart player and his football IQ is top class. 
 

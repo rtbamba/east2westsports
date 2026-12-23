@@ -2,8 +2,6 @@
 title: "2021 NHL Playoffs East Conference Final- New York Islanders vs Tampa Bay Lightning"
 date: 2021-06-12
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
  The East Conference Final is between the New York Islanders and the Tampa Bay Lightning, again. Last year, when they played each other in the same stage, the Bolts won the series in 6 games and went on to defeat the Dallas Stars to win the Stanley Cup. Tampa Bay eliminated 1 seed Carolina Hurricanes in 5 games while the Isles won against the Boston Bruins in 6 games. The Islanders won both series in this playoffs at the Old Barn, Nassau Coliseum which will move to Belmont next year. This big series kicks off from Amalie Arena in Tampa Bay, Florida on a Sunday 3:00 PM EST afternoon. 
 

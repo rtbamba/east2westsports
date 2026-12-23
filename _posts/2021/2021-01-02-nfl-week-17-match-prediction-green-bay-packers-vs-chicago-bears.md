@@ -2,8 +2,6 @@
 title: "NFL Week 17 Match Prediction- Green Bay Packers vs Chicago Bears"
 date: 2021-01-02
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 A giant NFC North battle will take place in Soldier Field, Chicago. It's the Green Bay Packers against the Chicago Bears as a lot is a stake for both teams. Chicago has been playing outstanding and need to win to clinch a playoff berth. They are on a three game winning streak and have played spectacularly well in those games. David Montgomery has topped more than 100 yards per game in his last 5 games and has been playing the best he can. Mitchell Trubisky has also been a big part of winning. When he replaced Nick Foles he really played fabulous and has been producing the things that the Bears need, which is wins. He really joined this team together and needs to put up a good performance in this last regular season game for them. On the Packers side, they can win this game and clinch the top seed for the NFC conference or lose and require the New Orlean Saints to lose also. They just came out of a 40-14 dominant win against the Tennessee Titans and are on a 5 game winning streak. The Bears defense will have to watch out for Davante Adams and Aaron Rodgers because they are a very dangerous duo.They are like Patrick Mahomes and Tyreek Hill. This team is super dangerous and the Bears pass rushers can't give Rodgers too much time or else he will find someone. Khalil Mack needs to get to him. It will be an exciting divisional clash and it will be good one.
 

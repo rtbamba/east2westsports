@@ -2,9 +2,6 @@
 title: "EPL Matchweek 11 Recap"
 date: 2022-10-19
 categories: [Premier League, Reviews, Performances]
-  - "player-performances"
-  - "premier-soccer"
-  - "review"
 ---
 In America’s Premier League fan fest weekend, we had two big matches on Sunday. The Red Devils squared off against Eddie Howe’s Newcastle United while the champions City faced the Reds in the clash of titans. I think these two matches were important for the standing and team momentum.
 

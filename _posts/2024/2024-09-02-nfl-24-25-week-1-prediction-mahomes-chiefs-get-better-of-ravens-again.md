@@ -2,8 +2,6 @@
 title: "NFL 24-25 Week 1 Prediction- Mahomes’ Chiefs get better of Ravens again"
 date: 2024-09-02
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 The NFL is back after what felt like a long offseason to all the fans and we get a screamer of an opening game. The defending champs, the Chiefs, are taking on the Ravens on Thursday Night, a rematch of last year’s AFC Championship game. In the offseason, the Ravens added the mighty Derrick Henry to strengthen their run game even more while the Chiefs revamped their wide receivers by adding the likes of Marquise Brown, Xavier Worthy, JuJu Smith-Schuster, and cutting Kadarius Toney. It’s a fresh start for both these teams and I think we’re in for a pulsating primetime encounter between these two AFC giants. 
 

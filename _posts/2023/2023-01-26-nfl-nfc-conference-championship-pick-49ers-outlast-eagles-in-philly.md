@@ -2,9 +2,6 @@
 title: "NFL NFC Conference Championship Pick- 49ers outlast Eagles in Philly"
 date: 2023-01-26
 categories: [NFL, Predictions, Performances]
-  - "nfl"
-  - "player-performances"
-  - "predictions"
 ---
 Two teams remain in the NFC and it’s the battle of heavyweights between the 49ers and the Eagles. San Francisco’s defense showed up to win against Dallas while Philadelphia empathically crushed the Giants. It’s easily the best playoff matchup in the NFC and this game could definitely be one of this year’s best. 
 

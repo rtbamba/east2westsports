@@ -2,8 +2,6 @@
 title: "2022 NHL Playoffs 1st Round Prediction- Tampa Bay Lightning vs Toronto Maple Leafs"
 date: 2022-05-01
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 This Lightning vs Maple Leafs series has the potential to be the best of the first round. Two teams who finished with a lot of points play each other in what should be a fun series to watch. Auston Matthews has been the best goalscorer while Steven Stamkos still is producing at the age of 31. This series kicks off at 7:30 PM on Monday from Scotiabank Arena in Toronto. 
 

@@ -2,8 +2,6 @@
 title: "NFL NFC Wild Card Match Prediction- Tampa Bay Buccaneers vs Washington Football Team"
 date: 2021-01-05
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 tags: 
   - "tampa-bay-buccaneers-vs-washington-football-team"
   - "wild-card-predictions"

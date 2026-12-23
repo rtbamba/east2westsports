@@ -2,8 +2,6 @@
 title: "Baltimore Ravens: Offensive Boom; Defensive Doom"
 date: 2024-11-06
 categories: [NFL, Performances]
-  - "nfl"
-  - "player-performances"
 ---
 The Baltimore Ravens are clearly a team that revolves around their quarterback. Lamar Jackson is the center of everything good they do and his brilliance has the Ravens 6-3. Derrick Henry and him have steamrolled oppositions together and have grown into one of the NFL’s fiercest duos. The way Henry and Jackson are playing, they could be fighting it out for the MVP and this combo has been an overarching factor to why the Ravens are 6-3. The Ravens play two key divisional games against Cincinnati and Pitssburgh in the coming weeks and it should be mostly smooth sailing if they get through those teams successfully. 
 

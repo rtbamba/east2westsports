@@ -2,8 +2,6 @@
 title: "NFL 23-24 Team Performance- Are the Cleveland Browns a serious team?"
 date: 2023-12-21
 categories: [NFL, Performances]
-  - "nfl"
-  - "player-performances"
 ---
 One of the most surprising playoff teams are the Cleveland Browns and they’re right in the thick of the AFC Playoff race. They’re the 5th seed right now and if the season ended today, they’d play the Jags in the playoffs (ESPN playoff standings). This team has had 4 starting quarterbacks this year but they’re still 9-5. After Deshaun Watson got hurt, we all thought they were done but 38 year old Joe Flacco has taken the reign in the last couple of games and they’re in a great position with 3 games left. 
 

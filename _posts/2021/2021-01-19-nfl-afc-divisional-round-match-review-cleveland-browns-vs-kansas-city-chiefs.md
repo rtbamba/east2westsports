@@ -2,8 +2,6 @@
 title: "NFL AFC Divisional Round  Match Review- Cleveland Browns vs Kansas City Chiefs"
 date: 2021-01-19
 categories: [NFL, Reviews]
-  - "nfl"
-  - "review"
 ---
 This Divisional Round playoff game was crucial all the way to the end. The Chiefs won in a way you would not believe in a million years. The Browns stayed in the game all the way but were outplayed by the defending Super Bowl Champions. It was an intriguing game, suspense after suspense. The rematch between Baker Mayfield and Patrick Mahomes was a close one again but this time Mahomes got his revenge. The Chiefs now host their third straight AFC Conference championship game and are one game from the Super Bowl. 
 

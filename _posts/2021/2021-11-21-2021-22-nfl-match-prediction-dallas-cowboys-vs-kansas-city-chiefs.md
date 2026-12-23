@@ -2,8 +2,6 @@
 title: "2021-22 NFL Match Prediction- Dallas Cowboys vs Kansas City Chiefs"
 date: 2021-11-21
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 In a very pivotal Week 11 matchup, Dak Prescott and the Cowboys visit the Chiefs who ride a three game win streak. Dak has had an exceptional year and has them in 1st in the NFC East. The Chiefs on the other side, blew out Las Vegas in Primetime 41-14 last week. Mahomes threw 5 touchdowns with a side of 400+ passing yards. This game in Arrowhead is going to be a quarterback matchup and undoubtedly a thriller on Sunday afternoon. 
 

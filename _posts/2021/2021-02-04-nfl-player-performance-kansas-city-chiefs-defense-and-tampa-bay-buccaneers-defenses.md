@@ -2,8 +2,6 @@
 title: "NFL Player Performance- Kansas City Chiefs defense and Tampa Bay Buccaneers Defenses"
 date: 2021-02-04
 categories: [NFL, Performances]
-  - "nfl"
-  - "player-performances"
 ---
 The  Buccaneers and the Chiefs both have star offenses which can do amazing things but the defenses for both squads is something to watch out for. They have gotten plenty of turnovers and are also tremendous. The Buccaneers have a great pass rush and they bring blitz to the quarterback while the Chiefs are a very aggressive team which hits hard. Let’s look at some key defensive players for both teams.
 

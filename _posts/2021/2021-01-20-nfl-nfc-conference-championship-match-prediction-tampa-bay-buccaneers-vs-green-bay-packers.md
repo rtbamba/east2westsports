@@ -2,8 +2,6 @@
 title: "NFL NFC Conference  Championship Match Prediction - Tampa Bay  Buccaneers vs Green Bay Packers"
 date: 2021-01-20
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 The best two teams in the NFC square off in this Conference final game. The winner gets a trip to Raymond James Stadium in Tampa Bay, Florida for the 55th Super Bowl. Tom Brady vs Aaron Rodgers two of the best quarterbacks this season. Both teams have scored 30+ in their playoff games and we should be in for a lovely battle. The first of the two Conference games kicks off from Lambeau Field in Green Bay, Wisconisn.
 

@@ -2,8 +2,6 @@
 title: "2024 NHL Playoffs- Connor McDavid’s Oilers finally in Stanley Cup Final"
 date: 2024-06-08
 categories: [NHL, NFL, Reviews, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 After a wait which felt like forever for Oilers’ die hard fans, they’re finally in the Stanley Cup Final. The noise inside Rogers Place was deafening as the clock ran out in Game 6 and the Oilers sent the Stars back home. In the final two games of that gritty series vs Dallas, everything clicked for Edmonton and now they get to play one final best of seven series in the biggest stage there is in hockey. It’s been 18 years since they’ve been in the Cup Final and it was pure joy for everyone in that stadium.
 

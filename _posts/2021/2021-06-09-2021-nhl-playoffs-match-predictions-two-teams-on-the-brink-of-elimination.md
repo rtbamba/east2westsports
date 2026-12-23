@@ -2,8 +2,6 @@
 title: "2021 NHL Playoffs Match Predictions- Two Teams on the Brink of Elimination"
 date: 2021-06-09
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 The Montreal Canadiens and the Tampa Bay Lightning already clinched the Conference Finals but 4 teams are still in the hunt for those remaining two spots. The New York Islanders lead the Boston Bruins 3 games to 2 and the Vegas Golden Knights also lead the Colorado Avalanche 3-2. The Islanders won at TD Garden in Boston in Game 5 and have a chance to close out the series at home. Vegas has won the last 3 and now also have a chance to knock out the best team in the league.
 

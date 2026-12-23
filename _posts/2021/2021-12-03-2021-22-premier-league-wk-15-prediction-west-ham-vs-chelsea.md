@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Wk. 15 Prediction- West Ham vs Chelsea"
 date: 2021-12-03
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 In a massive London derby at London Stadium, Romelu Lukaku and Chelsea visit fourth place West Ham United. West Ham only have one point in the last three games after that thrilling victory over the Reds at home. They gave up a late equalizer to ten man Brighton in the midweek and are trying to bounce back with a win against the league leaders. Chelsea got shaken up a little bit by Watford at Vicarage Road but still managed to win 2-1 thanks to Hakim Ziyech's go-ahead goal. We’re going to be in for a fun match bright and early to kick off Matchweek 15 in this jam-packed Premier League month.
 

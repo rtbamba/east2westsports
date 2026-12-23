@@ -2,8 +2,6 @@
 title: "NFL AFC Wild Card Match Prediction- Indianapolis Colts vs Buffalo Bills"
 date: 2021-01-04
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 tags: 
   - "indianapolis-colts-vs-buffalo-bills"
   - "wild-card-predictions"

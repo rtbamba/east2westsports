@@ -2,8 +2,6 @@
 title: "English Premier League Week 32 Match Prediction- Everton vs Tottenham"
 date: 2021-04-16
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 Tottenham, who gave up a 1-0 lead to Manchester United to lose 3-1, travel to Goodison Park to play Everton on a Friday afternoon. It's a short week for the Toffees because they played on Monday and now four days later. Both teams are coming off bad results and are trying to bounce back into the top 5 race in this epic TGIF match. Dominic Calvert-Lewin and Richarlison of Everton take on Harry Kane and Son Heung-Min as both these teams have spectacular duos. 
 

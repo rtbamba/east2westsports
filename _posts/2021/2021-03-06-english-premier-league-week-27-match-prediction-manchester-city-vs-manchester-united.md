@@ -2,8 +2,6 @@
 title: "English Premier League Week 27 Match Prediction- Manchester City vs Manchester United"
 date: 2021-03-06
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 It’s Manchester Derby Weekend from Etihad Stadium in Manchester City! These two teams have played 184 times in all competitions with United winning 76 of them, losing 55, and tying 53. We have watched some great ones which change in a blink and have plenty of action. In the last couple Premier League meetings, United have played really well but City in other competitions have beaten United many times. The top 2 teams of the league go head to head on a late Sunday morning. Fans in these big games have such a delightful impact on the home team and make it tough for the away side but that won’t apply to this game as fans can’t come because of COVID-19 restrictions but it will still be a very enjoyable game.
 

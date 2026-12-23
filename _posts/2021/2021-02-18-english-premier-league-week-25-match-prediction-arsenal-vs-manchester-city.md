@@ -2,8 +2,6 @@
 title: "English Premier League Week 25 Match Prediction- Arsenal vs Manchester City"
 date: 2021-02-18
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 It's time for Arsenal vs Manchester City on a Sunday late morning in Week 25 of 38 of the Premier League. Both teams have been playing marvelously in their last 10 games and have moved up the table considerably. Manchester City holds the aces in the table with 53 points and a 15 game unbeaten run in the Premier League with the last loss coming against Tottenham. On the other hand, Arsenal started rough and there were some rumors that Arteta could get fired but they have improved so much since then which took them to the 10th place. It will be a challenging game for them.
 

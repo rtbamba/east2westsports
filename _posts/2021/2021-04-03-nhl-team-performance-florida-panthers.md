@@ -2,8 +2,6 @@
 title: "NHL Team Performance- Florida Panthers"
 date: 2021-04-03
 categories: [NHL, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 This team from the Central Division is tied for 1st in the NHL and has a 4 game winning streak. The Florida Panthers are a team which probably nobody expected to be sitting in the top of the Central Division. They are tied with the Tampa Bay Lightning for most points in the NHL with 52 which seems pretty unbelievable.
 

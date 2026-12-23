@@ -2,8 +2,6 @@
 title: "2021 UEFA Champions League Final Match Prediction- Manchester City vs Chelsea"
 date: 2021-05-27
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 The last match of the season for both these clubs and it is a good one. The final of the UEFA Champions League between Premier League Champions Manchester City and 4th Place Chelsea. It is a battle between two English teams for the 4th time this season. These two clubs played each other a little less than 3 weeks ago and in that the Blues won 2-1. They also faced off in the FA Cup semi finals and in that game Hakim Ziyech had the game winning goal to send Chelsea to the final. On a Saturday afternoon from Estádio do Dragão in Porto, Portugal. 
 

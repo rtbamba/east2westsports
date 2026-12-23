@@ -2,8 +2,6 @@
 title: "2022-23 PL Prediction- Arsenal tie vs Man City"
 date: 2023-02-13
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 On Wednesday from the Emirates Stadium, the top two teams of the Premier League meet one another for the 1st time this season. Arsenal have led City back into the title race and only 3 points separate them now. Arteta’s men have dropped 5 points in the last two, 7 in their last 5 matches. On the City side, it has not been marvelous as well. They have 2 losses in their last 5 games in the EPL and their financial cheating also clouds around them heading into Wednesday. 
 

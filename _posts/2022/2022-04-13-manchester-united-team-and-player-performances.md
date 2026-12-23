@@ -2,8 +2,6 @@
 title: "Manchester United Team and Player Performances"
 date: 2022-04-13
 categories: [Premier League, Performances]
-  - "player-performances"
-  - "premier-soccer"
 ---
 There’s only a fifth of the Premier League season left and it seems unlikely that Manchester United are going to get a spot in the Champions League for next year. Their form in the last 5 has been far from good and after a loss to Everton, they might be placed in Europe’s 3rd tier competition, the Conference League. They are in 7th place and still have to play Arsenal, Liverpool, and Chelsea which are teams pretty hard to beat. 
 

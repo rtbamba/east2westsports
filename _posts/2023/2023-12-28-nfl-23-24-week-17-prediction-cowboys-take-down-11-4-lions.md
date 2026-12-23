@@ -2,8 +2,6 @@
 title: "NFL 23-24 Week 17 Prediction- Cowboys take down 11-4 Lions"
 date: 2023-12-28
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 In a special edition of Monday Night Football, the Lions visit the Cowboys on Saturday Night. The Lions haven’t had a very tough schedule this season and this game is the hardest of their season in their buildup to the playoffs. They finally claimed their 1st division title since 1993 and they’re in the thick of the top seed race in the NFC. For the Cowboys, they return home to their fortress after dropping 2 straight to the Bills and Dolphins on the road. Dallas is unbeaten at home this season and they’ll be looking to keep that streak going against Detroit. 
 

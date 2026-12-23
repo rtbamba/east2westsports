@@ -2,8 +2,6 @@
 title: "English Premier League Week 26 Match Prediction- Manchester United vs Chelsea"
 date: 2021-02-27
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 The Manchester United Red Devils come to Stamford Bridge to play the Chelsea Blues. Both teams are in the top 5 of the table and desperately need a win this Sunday morning to stay up with the others and not fall behind. Edinson Cavani is doubtful for the game against his former Paris Saint German coach Thomas Tuchel as well as a few other United players. Chelsea have a pretty healthy team for this game but the only player who is missing is defender Thiago Silva. This game is extremely important for both sides as the top of the table is tightening up. 
 

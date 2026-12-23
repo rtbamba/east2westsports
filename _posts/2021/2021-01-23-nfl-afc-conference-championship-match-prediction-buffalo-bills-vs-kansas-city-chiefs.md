@@ -2,8 +2,6 @@
 title: "NFL AFC Conference Championship Match Prediction- Buffalo Bills vs Kansas City Chiefs"
 date: 2021-01-23
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 The two teams who were expected to make it to this stage. The one and the two seed face off from Arrowhead stadium in Kansas City on a Sunday evening. Josh Allen and the Bills have never had this much success since Jim Kelley and are playing spectacular football currently. Meanwhile, the Chiefs are a game away from two straight Super Bowl appearances and have a quarterback who can do anything. These teams have met previously in the season with the Chiefs winning 26-17 but that was long ago. The Bills have improved loads and have the strength to pull off an upset in Kansas City. It should be an extraordinary game as this game wraps up Conference Final Sunday. 
 

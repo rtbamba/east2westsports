@@ -2,8 +2,6 @@
 title: "NFL NFC Wild Card Match Prediction- Los Angeles Rams vs Seattle Seahawks"
 date: 2021-01-06
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 tags: 
   - "la-rams-vs-seattle-seahawks"
   - "nfl-wild-card-match-predictions"

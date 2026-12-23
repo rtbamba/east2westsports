@@ -2,8 +2,6 @@
 title: "2021 NHL Playoffs- Montreal Canadiens Team Performance"
 date: 2021-06-24
 categories: [NHL, NFL, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 This year’s biggest underdogs in the NHL Playoffs are the Montreal Canadiens. They are what you would call a “Cinderella” team. From the outside they don’t look like much but the more you watch them, you will see depth and a rock solid defense run by Jeff Petry and Shea Weber. They now lead the series 3 games to 2 and are on the verge of making it to the Final on home ice. At first, I gave them a 0 % chance of beating the Golden Knights but that number has moved up to 50-55 %. This series feels like a 7 games series which will stretch to the last whistle. 
 

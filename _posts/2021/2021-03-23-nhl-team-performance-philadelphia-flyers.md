@@ -2,8 +2,6 @@
 title: "NHL Team Performance- Philadelphia Flyers"
 date: 2021-03-23
 categories: [NHL, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 The Flyers have not been playing that well currently. They lost 9-0 to the Rangers and a few games after that lost 6-1 to the Islanders. Both their goalies are not that sharp and get benched in most of the games. Right now, they are in the 5th place which is one spot below the last playoff spot which the Bruins occupy now. 
 

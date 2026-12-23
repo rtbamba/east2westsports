@@ -2,8 +2,6 @@
 title: "English Premier League Week 27 Match Prediction- Chelsea vs Everton"
 date: 2021-03-08
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 Two teams who are both in the top 5 in the league square off on a Monday afternoon from Stamford Bridge. Chelsea just got a narrow win at Anfield, the home of the champions while the Toffees also closely beat West Brom from a late 65th minute at Richarlison. Both teams are in great form and can score goals in big matches to lead their teams to important wins. Chelsea’s Thomas Tuchel faces Everton’s Carlo Ancelotti as these teams are point split from each other. 
 

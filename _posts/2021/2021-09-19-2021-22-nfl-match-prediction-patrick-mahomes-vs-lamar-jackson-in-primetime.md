@@ -2,8 +2,6 @@
 title: "2021-22 NFL Match Prediction- Patrick Mahomes vs Lamar Jackson in Primetime"
 date: 2021-09-19
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 Lamar Jackson and the Baltimore Ravens host Patrick Mahomes and the Chiefs in Primetime on Sunday Night Football. The Chiefs made a comeback vs Cleveland in their opening game while Batlimore lost in Overtime to the Las Vegas Raiders. Lamar Jackson lost two fumbles in that game including one in Overtime which led Las Vegas to the Game winning touchdown.
 

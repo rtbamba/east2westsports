@@ -2,8 +2,6 @@
 title: "NFL 23-24 Week 16 Prediction- Dolphins make statement by beating Cowboys"
 date: 2023-12-19
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 Two 10-4 teams square off on Christmas Eve and both these teams haven’t beaten any good teams. The Cowboys beat the Eagles once but other than that, they’ve struggled against the big teams. The Dolphins on the other hand haven’t beaten any good teams and these last 3 games are big for them so they can establish themselves as real Super Bowl Contenders. This game will be the highlight of Sunday and a lot of people will be watching this afternoon game in Florida.
 

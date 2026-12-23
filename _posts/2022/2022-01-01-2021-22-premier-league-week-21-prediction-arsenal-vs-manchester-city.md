@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Week 21 Prediction- Arsenal vs Manchester City"
 date: 2022-01-01
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 To begin 2022 and the Premier League’s switch from NBCSN to USA Network, the league leaders Manchester City who sit with 50 points face Arsenal in a big battle at the top of the leaderboard. The reverse fixture back in August was a 5-0 killer that City dominated from the beginning. This time the circumstances are very different as Arsenal have created a set lineup and have gotten so much better since their rough beginning. City haven't lost since the end of October in the EPL but might get their streak stopped by Arteta’s crew. 
 

@@ -2,8 +2,6 @@
 title: "NHL Conference Finals Predictions- Hurricanes storm past Canadiens, Avalanche battle against Golden Knights"
 date: 2026-05-19
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 From a field of 16 eager teams wanting to get their hands on the Stanley Cup, the playoffs have slimmed down to the final four. Three of the four divisional winners remain, and the teams remaining are the best of the best. In the East, the Hurricanes have stormed through the first two rounds, as they have not lost a game, but on the other hand, the Canadiens find themselves in the Conference Finals after winning two gutsy Game 7’s. In the Western Conference, it is the Golden Knights and the Avalanche squaring off in the playoffs, for the first time since 2021. They both won their divisions and it is a faceoff of the heavyweights in the West. 
 

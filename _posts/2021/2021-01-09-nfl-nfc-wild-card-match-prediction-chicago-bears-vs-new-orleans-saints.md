@@ -2,8 +2,6 @@
 title: "NFL NFC Wild Card Match Prediction- Chicago Bears vs New Orleans Saints"
 date: 2021-01-09
 categories: [NHL, NFL, Predictions]
-  - "nfl"
-  - "predictions"
 tags: 
   - "nfl-lv-wildcard-predictions"
 ---

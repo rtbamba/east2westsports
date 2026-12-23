@@ -2,8 +2,6 @@
 title: "English Premier League Week 25 Match Prediction- Liverpool vs Everton"
 date: 2021-02-16
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 It’s time for the Merseyside Derby in Premier League Week 25 between the struggling champions Liverpool and 7th place Everton at Anfield mid Saturday. Both teams lost their last game with Liverpool blowing their one goal advantage at Leicester 3-1 while Everton got stunned by 18th place Fulham at home 2-0. Liverpool have 6 points in their last 5 games and are on a 3 game losing streak right now while Everton have 5 points in their last 5 games and are playing fine currently. It should be an interesting game early afternoon from the home of the champions.
 

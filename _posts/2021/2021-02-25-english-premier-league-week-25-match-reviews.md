@@ -2,8 +2,6 @@
 title: "English Premier League Week 25 Match Reviews"
 date: 2021-02-25
 categories: [Premier League, Reviews]
-  - "premier-soccer"
-  - "review"
 ---
 There were a lot of important games in Week 25 of the Premier League and I am going to give a quick review about a few of the great ones. These games were right to the wire and made a big difference in the table. 
 

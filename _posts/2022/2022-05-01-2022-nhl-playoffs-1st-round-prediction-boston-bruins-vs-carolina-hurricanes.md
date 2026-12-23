@@ -2,8 +2,6 @@
 title: "2022 NHL Playoffs 1st Round Prediction- Boston Bruins vs Carolina Hurricanes"
 date: 2022-05-01
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 The first game of the 2022 Stanley Cup playoffs is between two eastern heavyweights. The Carolina Hurricanes have been stellar all season and have done everything right before the playoffs. The Bruins are coming in as underdogs but they are not short of star power on their lineup. This series should be a good one as it kicks off Monday evening from PNC Arena. 
 

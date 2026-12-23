@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Week 21 Prediction- Chelsea vs Liverpool"
 date: 2022-01-02
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 It’s Round Two of Chelsea vs Liverpool as a win for either team would put them back in the title race. Liverpool are dealing with some COVID-19 issues and won’t have Alisson, Firmino, Matip, and manager Jurgen Klopp for this game against the Blues. Chelsea on the other hand won’t have Reece James because of injury and Romelu Lukaku who is not in the squad because of his unhappiness at Chelsea. Both teams are coming off dropped points in the weekend and are trying to get some momentum back. 
 

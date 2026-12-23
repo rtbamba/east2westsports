@@ -2,8 +2,6 @@
 title: "NFL AFC Divisional Rounds Match Prediction- Cleveland Browns vs Kansas City Chiefs"
 date: 2021-01-14
 categories: [NFL, Predictions, Performances]
-  - "nfl"
-  - "predictions"
 tags: 
   - "browns-vs-chiefs"
   - "nfl-divisional-round-match-predictions"

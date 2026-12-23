@@ -2,8 +2,6 @@
 title: "NFL 2024-25 Wild Card Prediction- Chargers prevail over Texans"
 date: 2025-01-09
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 After an awesome NFL 2024 regular season, it’s time for the best part of the year. Playoffs. 14 teams remain out of 32 and to kick off Super Wild Card Weekend, it’s an AFC battle between the Los Angeles Chargers and the Houston Texans. For the Bolts, their destiny changed with a snap of a finger when they brought in the Michigan head coach Jim Harbaugh who is nothing short of wondrous. On the other side, the Texans achieved 10 wins this season for a second consecutive time but it hasn’t been as convincing this time. The quest for the Lombardi Trophy has officially begun but the first step for either of these teams is to advance into the Divisional Round. 
 

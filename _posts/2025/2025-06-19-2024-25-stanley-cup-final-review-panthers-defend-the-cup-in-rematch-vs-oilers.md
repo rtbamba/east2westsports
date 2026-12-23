@@ -2,8 +2,6 @@
 title: "2024-25 Stanley Cup Final Review- Panthers Defend the Cup in Rematch vs Oilers"
 date: 2025-06-19
 categories: [NHL, Reviews]
-  - "nhl"
-  - "review"
 ---
 This past Tuesday night, the Florida Panthers hoisted another Stanley Cup Trophy on home soil 358 days after their last Cup Final win. Thanks to them, the Edmonton Oilers are back-to-back runner-ups which adds to the heartbreak of Connor McDavid and Edmonton’s fans up north. Through the first two games of the series, it was shaping up to be an all-timer, with consecutive overtime games. While we got a fantastic series, the Panthers ran all over Edmonton when the Oilers did not bring their “A” game. Both games Edmonton won were in OT but three of the four games that Florida won were blowouts with a combined goal difference of [12](https://www.nhl.com/schedule/playoff-series/2025/series-o/panthers-vs-oilers). It was an end-to-end series and I hope you savored it because it’s the last of hockey until the new season begins in October. 
 

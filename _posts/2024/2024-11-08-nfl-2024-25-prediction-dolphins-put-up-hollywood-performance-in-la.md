@@ -2,8 +2,6 @@
 title: "NFL 2024-25 Prediction- Dolphins put up Hollywood performance in LA"
 date: 2024-11-08
 categories: [NFL, Predictions, Performances]
-  - "nfl"
-  - "predictions"
 ---
 Monday Night of Week 10 is a high powered matchup between the Miami Dolphins and the Los Angeles, two teams who need a win in this game. Miami’s team is in shambles right now as they’re 2-6 and their season is on the edge while the Rams are in the thick of it in the NFC West after a thrilling game winning 39 yard touchdown in overtime by Matthew Stafford to Demarcus Robinson. Both teams would love a win in this one and it should be a captivating finale to Week 10 of the NFL. 
 

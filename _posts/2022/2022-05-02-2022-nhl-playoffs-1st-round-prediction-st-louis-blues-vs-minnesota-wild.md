@@ -2,8 +2,6 @@
 title: "2022 NHL Playoffs 1st Round Prediction- St. Louis Blues vs Minnesota Wild"
 date: 2022-05-02
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 This western conference series should be one of the best the 1st round has to offer. Two teams who play fast hockey and finished right next to each other on the standings. The Minnesota Wild look like a totally different team this season. They look like they have the hunger and spirit to go all the way. The Blues on the other hand have gotten a lot of good things from Vlad Tarasanko and Jordan Kyrou. These two players could cause problems for the Wild. This series between two teams who don't like each other should be a good one.
 

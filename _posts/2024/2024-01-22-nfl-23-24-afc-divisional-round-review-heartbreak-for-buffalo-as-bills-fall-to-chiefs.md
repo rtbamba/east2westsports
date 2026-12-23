@@ -2,8 +2,6 @@
 title: "NFL 23-24 AFC Divisional Round Review- Heartbreak for Buffalo as Bills fall to Chiefs"
 date: 2024-01-22
 categories: [NFL, Reviews]
-  - "nfl"
-  - "review"
 ---
  It was another Bills vs Chiefs playoff game and this one was a classic which went down to the final kick. It was a seesaw game between these two great football teams and another outstanding quarterback duel. It went down to the wire and the Chiefs won because of a late missed field goal attempt by Tyler Bass in the howling Buffalo wind. The Bills fell at the hands of the Chiefs once again and Kansas City will travel to Baltimore next weekend to face the top seed Ravens. 
 

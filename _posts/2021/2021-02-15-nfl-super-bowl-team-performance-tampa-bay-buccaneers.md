@@ -2,8 +2,6 @@
 title: "NFL Super Bowl Team Performance- Tampa Bay Buccaneers"
 date: 2021-02-15
 categories: [NFL, Performances]
-  - "nfl"
-  - "player-performances"
 ---
 The Tampa Bay Buccaneers are the Super Bowl LV (55) champions! It was a big team effort that led them to becoming the champs. Both sides of the football did their part in the tall task to beat the defending Super Bowl Champs the Kansas City Chiefs by a dominant score. A few  players stood out to me in their win and their performance is definitely praiseworthy.
 

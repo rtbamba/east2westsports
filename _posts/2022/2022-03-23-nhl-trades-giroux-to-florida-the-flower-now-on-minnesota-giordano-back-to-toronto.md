@@ -2,8 +2,6 @@
 title: "NHL Trades- Giroux to Florida, The ”Flower” now on Minnesota, Giordano back to Toronto"
 date: 2022-03-23
 categories: [NHL, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 A lot has gone down at the trade deadline and a lot of teams in contention for the Cup have bulked up on players. Eichel left to Vegas, Toffoli departed to the Flames, Giordano went to the Leafs, Fleury is now in the Wild, Giroux left Philly to the Florida Panthers, Lindholm got signed by the Bruins from the Ducks, Chiarot left Montreal, and Brandon Hagel went to the defending champions.
 

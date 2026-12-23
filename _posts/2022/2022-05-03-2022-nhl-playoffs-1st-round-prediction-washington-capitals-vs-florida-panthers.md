@@ -2,8 +2,6 @@
 title: "2022  NHL Playoffs 1st Round Prediction- Washington Capitals vs Florida Panthers"
 date: 2022-05-03
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 The President’s trophy winners host the Washington Capitals in the 1st round of the playoffs. The Panthers are coming in as huge favorites and why would they not be. They have a stacked lineup and are going to create a lot of problems for the Washington defense. The Caps have been the underdogs before so don’t count them out from beating the Panthers. This will be a hard fought series which kicks off Tuesday evening from the FLA Live Arena in Sunrise, Florida. 
 

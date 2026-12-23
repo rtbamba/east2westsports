@@ -2,8 +2,6 @@
 title: "NFL AFC Wild Card Match Review(For 1st half)- Cleveland Browns vs Pittsburgh Steelers"
 date: 2021-01-13
 categories: [NFL, Reviews]
-  - "nfl"
-  - "review"
 tags: 
   - "browns-vs-steelers"
   - "nfl-wild-card-match-reviews"

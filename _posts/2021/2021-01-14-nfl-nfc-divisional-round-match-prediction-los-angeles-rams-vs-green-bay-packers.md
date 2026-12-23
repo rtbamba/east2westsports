@@ -2,8 +2,6 @@
 title: "NFL NFC Divisional Round     Match Prediction- Los Angeles Rams vs Green Bay Packers"
 date: 2021-01-14
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 tags: 
   - "nfl-divisional-round-match-predictions"
   - "rams-vs-packers"

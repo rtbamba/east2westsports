@@ -2,8 +2,6 @@
 title: "2021 NHL Playoffs Game 1 of the 1st Round- Tampa Bay Lightning vs Florida Panthers"
 date: 2021-05-14
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 These two teams from the Central have been great all season. The defending Stanley Cup Champions the Tampa Bay Lightning face a 2nd place Florida Panthers who’ve been marvelous this season. The Panthers ended their season strong with a 6 game winning streak while the Lightning finished with an unsettling 3 game losing streak. From BB&T Arena in Florida on Sunday at 7:30 PM EST, the Panthers trying to upset the champions. 
 

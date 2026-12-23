@@ -2,8 +2,6 @@
 title: "English Premier League Team Performance- Liverpool"
 date: 2021-03-09
 categories: [Premier League, Performances]
-  - "player-performances"
-  - "premier-soccer"
 ---
 I am sure Premier League fans out there are wondering what happened to the champions Liverpool? I am stunned by their recent form and the teams they are losing to. This year they lost 1-0 to both Fulham and Burnley at home but last year they probably would have beaten both of them at least 2-0. What did happen to the team which had 3 losses last season but now has 9 this year? 
 

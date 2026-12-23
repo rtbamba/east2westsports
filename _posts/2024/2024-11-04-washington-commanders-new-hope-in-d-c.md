@@ -2,8 +2,6 @@
 title: "Washington Commanders: New Hope in D.C"
 date: 2024-11-04
 categories: [NFL, Performances]
-  - "nfl"
-  - "player-performances"
 ---
  It’s been a long and treacherous last couple years for football fans in Washington D.C and Virginia. The Washington Commanders haven’t had a winning record since the 2016-2017 NFL season and for the most part, it’s been a competition between them and the New York Giants for last place in the NFC East Division. This city was expecting more of the same heading into this season but Washington’s tide turned after they selected quarterback Jayden Daniels with the second overall pick of the draft this past offseason. The LSU Heisman trophy winner has rejuvenated this franchise and for the first time in a long time, there is hope within the fanbase. 
 

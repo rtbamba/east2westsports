@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Match Review- West Ham United vs Manchester United"
 date: 2021-09-19
 categories: [Premier League, Reviews]
-  - "premier-soccer"
-  - "review"
 ---
 Man United visited London Stadium today to play the Hammers in Matchweek 5 of the Premier League. The game was end to end and finished with stoppage time drama. 
 

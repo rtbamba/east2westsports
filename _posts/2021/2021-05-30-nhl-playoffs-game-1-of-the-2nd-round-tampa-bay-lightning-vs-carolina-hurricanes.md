@@ -2,8 +2,6 @@
 title: "NHL Playoffs Game 1 of the 2nd Round- Tampa Bay Lightning vs Carolina Hurricanes"
 date: 2021-05-30
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 The Central Division’s final 2 teams face off against each other on a Sunday evening from PNC Arena in Raleigh, North Carolina. The 1st and 3rd seeds of the Central are the Carolina Hurricanes and the Tampa Bay Lightning. The Lightning beat the Florida Panthers in 6 games to reach here while the Canes also won in 6 games against the Nashville Predators. Carolina were 3-0 at home in front of their fans which made quite a bit of noise. Tampa Bay welcomed Nikita Kucherov and Steven Stamkos back from injury. These two have had a flying start to this year’s playoffs themselves and made others around them better. This series should be lots of fun as it kicks off Game 1 at 5:00 PM EST on Sunday. 
 

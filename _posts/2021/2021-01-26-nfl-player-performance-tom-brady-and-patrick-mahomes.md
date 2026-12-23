@@ -2,8 +2,6 @@
 title: "NFL Player Performance- Tom Brady and Patrick Mahomes"
 date: 2021-01-26
 categories: [NFL, Performances]
-  - "nfl"
-  - "player-performances"
 ---
 The two quarterbacks left standing in this season, battle for the 5th time in the Super Bowl. The series is tied 2-2 between these two legends and this is probably the last time they will play against each other. Tom Brady the G.O.A.T vs the rising superstar Patrick Mahomes. 
 

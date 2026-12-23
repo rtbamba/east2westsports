@@ -2,9 +2,6 @@
 title: "NFL NFC Divisional Round Predictions- Eagles fly vs Giants, Brock Purdy wins vs Cowboys"
 date: 2023-01-21
 categories: [NFL, Predictions, Performances]
-  - "nfl"
-  - "player-performances"
-  - "predictions"
 ---
 The NFC games should be special and should be close. We get to watch an Eagles vs Giants division battle on Saturday Night and a rematch of last year’s Wild Card game between the Cowboys and the 49ers. It should be a breathtaking 2 games and I’m really looking forward to both of them.
 

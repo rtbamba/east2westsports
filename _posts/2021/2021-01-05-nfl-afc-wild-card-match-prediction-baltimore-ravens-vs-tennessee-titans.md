@@ -2,8 +2,6 @@
 title: "NFL AFC Wild Card Match Prediction- Baltimore Ravens vs Tennessee Titans"
 date: 2021-01-05
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 tags: 
   - "baltimore-ravens-vs-tennessee-titans"
   - "nfl"

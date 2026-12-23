@@ -2,8 +2,6 @@
 title: "NFL 23-24 Week 15 Game Prediction- Bills upset Cowboys"
 date: 2023-12-17
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 We’re getting down to the business end of the NFL season and Week 15 is already here. One of the biggest games of the week is the Bills against the Cowboys and I’m sure a lot of people will be watching that game. The Cowboys are in the hunt for the #1 seed in the NFC while Buffalo is in a now or never situation in a tight race for the playoffs so this game from Highmark Stadium is going to be about who wants it more between these two extremely talented teams. 
 

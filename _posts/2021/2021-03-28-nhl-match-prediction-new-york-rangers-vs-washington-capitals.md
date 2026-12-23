@@ -2,8 +2,6 @@
 title: "NHL Match Prediction- New York Rangers vs Washington Capitals"
 date: 2021-03-28
 categories: [NHL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 A Sunday game from Capitol One Arena from our nations Capital, Washington D.C. The NY Rangers visit the Caps in an East division showdown at noon. The Caps recently won both games vs the Devils, the most recent one being a 4-0 win as Ilya Samsonov grabbed a shutout. The Rangers last two games have been very different from one another. The 1st one vs the Flyers was a thumping 8-3 win as Mikka Zibenajad got a hat trick and 3 assists. The next one was 1-2 loss as Philadelphia made a 1 goal defecit comeback. The Caps can go 2 points ahead of the Islanders with a home win here or the Rangers can tie the Flyers on points with a win today. 
 

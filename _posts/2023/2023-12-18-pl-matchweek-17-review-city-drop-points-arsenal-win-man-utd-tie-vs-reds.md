@@ -2,8 +2,6 @@
 title: "PL Matchweek 17 Review- City drop points, Arsenal win, Man Utd tie vs Reds"
 date: 2023-12-18
 categories: [Premier League, Reviews]
-  - "premier-soccer"
-  - "review"
 ---
 The Premier League never fails to surprise us and this weekend was no different. At the top end of the table, City dropped more points, Arsenal coolly defeated Brighton, Aston Villa beat Brentford narrowly, and Liverpool played out a 0-0 at Anfield against a stubborn Manchester United. At the end of week, Arsenal lead the table but they play a big match against Liverpool next week between 1st and 2nd. 
 

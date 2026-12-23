@@ -2,8 +2,6 @@
 title: "NFL Week 18 Predictions- Bucs grind out a win, 49ers roll to 1 seed, Ravens take down Steelers"
 date: 2025-12-31
 categories: [NHL, NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
  It is a new year, and that means playoff football is just around the corner. This late in the season, many games are meaningless, but this year, three games hold importance in the Week 18 slate of games. Two playoff spots are left, one in each conference, and the top seed in each conference is not determined yet. In the NFC South, the Panthers and Bucs have a head-to-head for the fourth seed, with the loser’s season over. On Saturday night, in perhaps the most enthralling matchup of the season, the Seahawks play the 49ers for the right to have a first-round bye and home-field advantage for the playoffs, with the loser dropping to the fifth seed. The AFC North also has a massive matchup between rivals, the Steelers and Ravens, in a win and in game for both these teams. These three games highlight the Week 18 games and should make this weekend of football incredible, with games both on Saturday and Sunday. 
 

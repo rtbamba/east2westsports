@@ -2,8 +2,6 @@
 title: "2021-22 NFL Week 14 Prediction- Dallas Cowboys vs Washington Football Team"
 date: 2021-12-11
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 In a big NFC East Showdown, Dak Prescott and the Cowboys visit Taylor Heinicke and the Washington Football Team at FedEx Field. The WFT surprisingly have the longest win streak in the NFC currently. In this span, they have beaten Tom Brady, Cam Newton, Russell Wilson, and Derek Carr. They face another big test against Dak Prescott’s team. 
 

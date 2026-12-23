@@ -2,9 +2,6 @@
 title: "2022 Stanley Cup Final Prediction- Tampa Bay Lightning vs Colorado Avalanche"
 date: 2022-06-14
 categories: [NHL, Predictions, Performances]
-  - "nhl"
-  - "player-performances"
-  - "predictions"
 ---
 In the 2022 Stanley Cup Final, the Avalanche face the Lightning. Tampa Bay is hoping for 3 in a row while the Avs are trying to cap off a remarkable season by winning this amazing trophy. Both teams trying to write their name is history. The Lightning are looking to become a dynasty while the Avs are trying to erase former playoff disappointment and win the Cup for the 1st time since GM Joe Sakic won it for them in 2001. The action begins Wednesday from Ball Arena in Denver.
 

@@ -2,9 +2,6 @@
 title: "2022 AFC Divisional Round Predictions- Titans beat Cincinnati, Bills silence Chiefs"
 date: 2022-01-22
 categories: [NFL, Predictions, Performances]
-  - "nfl"
-  - "player-performances"
-  - "predictions"
 ---
 After an exciting Wild Card Weekend in the AFC, the Bengals, Titans, Chiefs, and Bills are through to the Divisional Round. The Bengals edged out Las Vegas while the Bills and Chiefs both crushed their opponents. The action begins Saturday afternoon and concludes Sunday evening.
 

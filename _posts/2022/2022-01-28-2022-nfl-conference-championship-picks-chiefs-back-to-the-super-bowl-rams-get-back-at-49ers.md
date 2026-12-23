@@ -2,9 +2,6 @@
 title: "2022 NFL Conference Championship Picks- Chiefs back to the Super Bowl, Rams get back at 49ers"
 date: 2022-01-28
 categories: [NFL, Predictions, Performances]
-  - "nfl"
-  - "player-performances"
-  - "predictions"
 ---
 Only four teams remain in the hunt for the Super Bowl. The Bengals after their huge win against Tennessee, the Chiefs after a thrilling win, the Rams after finishing the Bucs, and the 49ers in the snow filled Green Bay. Sunday will be action packed as we start with the Bengals vs. Chiefs game and end with the 49ers and Rams game. 
 

@@ -2,8 +2,6 @@
 title: "Philadelphia Eagles Team Review"
 date: 2023-11-05
 categories: [NFL, Reviews, Performances]
-  - "nfl"
-  - "player-performances"
 ---
 The Philadelphia Eagles have worked their way to be the best team in the league and their 7-1 record is the best in the NFL. They’ve been led by Jalen Hurts and A.J Brown who have been shredding defense. Philly plays the Cowboys at home before their bye week so they’ll be looking to take down their division rivals before their rest week. 
 

@@ -2,8 +2,6 @@
 title: "2021 MLB NLCS Postseason Prediction- Atlanta Braves vs Los Angeles Dodgers"
 date: 2021-10-18
 categories: [Predictions, Performances]
-  - "mlb"
-  - "predictions"
 ---
 It’s another elite pitching matchup in the National League Championship Series. This time it’s Charlie Morton against Walker Buehler of the Dodgers. This series has not gone as expected and has had some 9th inning twists. The Braves won both games and home due to clutch walk off RBI singles in the 9th inning. In Game 2, Eddie Rosario delivered a two out game winning single to give the Braves a comfortable 2 game lead. The Dodgers need Buehler to put up a good performance like Scherzer did in game 2. The Dodgers also need to use their home field advantage to win this game to cut the Braves lead in half.
 

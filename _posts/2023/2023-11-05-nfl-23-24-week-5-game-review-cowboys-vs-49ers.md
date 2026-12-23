@@ -2,8 +2,6 @@
 title: "NFL 23-24 Week 5 Game Review- Cowboys vs 49ers"
 date: 2023-11-05
 categories: [NFL, Reviews, Performances]
-  - "nfl"
-  - "review"
 ---
 The Sunday Night game for Week 5 was between 2 really good teams but it was a pretty disappointing game. There was so much anticipation building up between the Cowboys and 49ers but it was a real lackluster performance by Dallas. They got crushed 42-10 and the 4th quarter felt like a preseason game. Both teams had their backups in and it was a finished game by the time the last quarter rolled in. 
 

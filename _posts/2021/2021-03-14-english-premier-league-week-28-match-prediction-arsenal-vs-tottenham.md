@@ -2,8 +2,6 @@
 title: "English Premier League Week 28 Match Prediction- Arsenal vs Tottenham"
 date: 2021-03-14
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 We are all set for the North London Derby from Emirates Stadium between Arsenal and Tottenham. Two teams who are neighbors and developed a big rivalry when the Gunners moved close to Tottenham’s old stadium. Most recently, Arsenal tied to Burnley in what should have been a win but wasn’t. The Spurs on the other hand just came out of a great win against Crystal Palace when both Gareth Bale and Harry Kane scored a brace. This game should be an enjoyable watch.
 

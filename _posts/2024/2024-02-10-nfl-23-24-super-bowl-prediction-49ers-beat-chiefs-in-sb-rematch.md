@@ -2,8 +2,6 @@
 title: "NFL 23-24 Super Bowl Prediction- 49ers beat Chiefs in SB rematch"
 date: 2024-02-10
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 The finale of the NFL is upon us and it’s a superstar showdown. Patrick Mahomes is in yet another Super Bowl and he’ll be looking to win back to back trophies for his Chiefs. Kansas City were brilliant last week against the top seeded Ravens and it was an incredible job by their defense. For the 49ers, they started extremely slow last week against Detroit but they ramped it up over the course of the game and finished on a good note. These two teams played in 2020 in the Super Bowl and we’ll see who’ll win this rematch. 
 

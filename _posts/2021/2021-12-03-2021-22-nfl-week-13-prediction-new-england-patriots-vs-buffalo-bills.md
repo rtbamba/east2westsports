@@ -2,8 +2,6 @@
 title: "2021-22 NFL Wk. 13 Prediction- New England Patriots vs Buffalo Bills"
 date: 2021-12-03
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 Week 13 of this NFL season has one match that stands out. The Patriots vs the Bills on Monday Night Football. Mac Jones of the Pats was drafted 15th overall but has undoubtedly played better than all the rookie quarterbacks drafted before him. He has only thrown 8 picks which is less than Tom Brady and Patrick Mahomes. He has also thrown the 10th most yards in this league among quarterbacks. The Pats look good this season and are coming to play at Highmark Stadium in Buffalo on Monday. 
 

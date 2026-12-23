@@ -2,8 +2,6 @@
 title: "2021 NHL Playoff Player Performances- A Star Player From Each Team Remaining"
 date: 2021-06-15
 categories: [NHL, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 There are 4 teams left in their quest for the Stanley Cup. 1 from Montreal, 1 from New York, 1 from Tampa Bay, and 1 from Las Vegas. There have been memorable plays, players, and teams this year. We’ve had a little bit of everything in this campaign. 1 player from each of the remaining 4 teams have stood out to me till now from each team. 
 

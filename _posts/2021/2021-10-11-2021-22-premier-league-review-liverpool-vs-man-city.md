@@ -2,8 +2,6 @@
 title: "2021-22 Premier League Review- Liverpool vs Man City"
 date: 2021-10-11
 categories: [Premier League, Reviews]
-  - "premier-soccer"
-  - "review"
 ---
 The last match of the weekend and the last match before the international break was Liverpool vs Man City. This match was delivered as advertised on television and paper. The skill level on these two teams are incomparable to any other team in the league. Salah was a king on the pitch that day, Ederson had some great passes and almost assists, and the passing from City was marvelous. 
 

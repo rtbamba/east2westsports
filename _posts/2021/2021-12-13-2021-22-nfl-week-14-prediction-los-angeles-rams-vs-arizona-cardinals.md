@@ -2,8 +2,6 @@
 title: "2021-22 NFL Week 14 Prediction- Los Angeles Rams vs Arizona Cardinals"
 date: 2021-12-13
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 To close out Week 14 of the NFL season, the Los Angeles Rams visit 1st place division and conference leaders, the Arizona Cardinals. The Cards are coming off a big win against the Bears, a game where Kyler Murray dominated in his return from injury. The Rams shattered the Jags 37-7 at Sofi last weekend which was a good way to bounce back from their previous losses. A division battle between two NFC heavyweights at State Farm Stadium is a perfect way to close out Week 14 of this NFL season. 
 

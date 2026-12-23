@@ -2,8 +2,6 @@
 title: "NFL NFC Divisional Round Match Prediction- Tampa Bay Buccaneers vs New Orleans Saints"
 date: 2021-01-16
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 tags: 
   - "buccaneers-vs-saints"
   - "nfl-divisional-round-match-predictions"

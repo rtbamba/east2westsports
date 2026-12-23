@@ -2,8 +2,6 @@
 title: "NFL 23-24 Week 17 Prediction- Ravens clinch top seed with win vs Dolphins"
 date: 2023-12-30
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 The top two teams in the AFC play against each other this Sunday and there is a lot at stake. The Baltimore Ravens, arguably the hottest team in the league, can clinch the top seed with a win against Miami which means they get a 1st round bye and home field advantage throughout the playoffs. If Miami wins this, they become tied with the Ravens and if they also win next week’s game vs Buffalo, they will get the 1st seed. There are a lot of implications and we’re in a treat from Baltimore on Sunday afternoon. 
 

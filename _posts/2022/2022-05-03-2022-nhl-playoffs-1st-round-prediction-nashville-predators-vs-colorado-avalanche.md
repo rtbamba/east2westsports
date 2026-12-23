@@ -2,8 +2,6 @@
 title: "2022 NHL Playoffs 1st Round Prediction- Nashville Predators vs Colorado Avalanche"
 date: 2022-05-03
 categories: [NHL, NFL, Predictions]
-  - "nhl"
-  - "predictions"
 ---
 In this Central Division matchup between the Preds and the Avs, we’ll have the privilege of watching the two best offensive defenseman. Roman Josi of Nashville has 95 points and is the frontrunner for the Norris trophy which goes to the best defenseman. Cale Makar of Colorado on the other hand has 86 points and has made some sparkling plays this year. My personal favorite is the goal in overtime where he went top cheddar on the backhand to beat Fleury in Chicago. 
 

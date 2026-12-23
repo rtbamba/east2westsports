@@ -2,8 +2,6 @@
 title: "NFL Super Bowl Prediction- Eagles defeat Chiefs in a Classic"
 date: 2023-02-11
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 The last game of the NFL is soon upon us and it should be a thriller. The top two teams of the league battle it out in the Super Bowl on Sunday Night. The Eagles crushed the 49ers two weeks ago while the Chiefs edged the Bengals. It should be an amazing encounter between two terrific teams. 
 

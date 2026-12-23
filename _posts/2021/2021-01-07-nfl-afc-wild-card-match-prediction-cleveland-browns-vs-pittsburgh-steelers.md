@@ -2,8 +2,6 @@
 title: "NFL AFC Wild Card Match Prediction-Cleveland Browns vs Pittsburgh Steelers"
 date: 2021-01-07
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 These teams play again with each other. They played each other LAST WEEK and square off in this AFC North Wild Card match. The Cleveland Browns won that game as the Steelers rested Ben Roethlisberger. They just managed to clinch a playoff spot as that division had 3/4ths of the division going to the Wild Card. The Steelers had sacked Baker Mayfield 4 times but couldn't get him to lose a fumble or throw an interception as they are very good at doing so. In the first matchup between these teams in the season the Steelers destroyed the Browns 38-7. In that game Mayfield threw two picks and got sacked plenty. This game will be an interesting AFC Division battle and I am curious to see who will win.
 

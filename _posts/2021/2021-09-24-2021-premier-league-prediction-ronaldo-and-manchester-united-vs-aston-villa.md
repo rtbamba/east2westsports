@@ -2,8 +2,6 @@
 title: "2021 Premier League Prediction- Ronaldo and Manchester United vs Aston Villa"
 date: 2021-09-24
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 Manchester United host Aston Villa at the Theatre of Dreams on Saturday morning. Both teams claimed victories in their previous game. Villa put on a 2nd half show at Villa Park to win 3-0. Man United won at London Stadium after Lingard’s 89th minute stunner and David De Gea’s amazing penalty save to win 2-1. Villa had a really good 2nd half vs Everton but will be tested vs Christiano Ronaldo’s United at Old Trafford.
 

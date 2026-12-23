@@ -2,8 +2,6 @@
 title: "NFL Super Bowl LV Match Prediction- Kansas City Chiefs vs Tampa Bay Buccaneers"
 date: 2021-02-04
 categories: [NFL, Predictions]
-  - "nfl"
-  - "predictions"
 ---
 The last two teams left standing of 32 in the league, the Kansas City Chiefs and the Tampa Bay Buccaneers. Two quarterbacks who’ve had great seasons and truly deserve to be at this stage on February 7th in Tampa Bay. The Buccaneers are making NFL History for being the first team to host the Super Bowl in their home stadium as the Chiefs are looking to win 2 straight Super Bowls with their stacked team. This was a matchup no doubt that people expected to happen this year and here we are now, Patrick Mahomes vs Tom Brady. This should be an action-packed game like how the last meeting between these two teams was in Week 12.
 

@@ -2,8 +2,6 @@
 title: "NFL 23-24 Week 15 Review- Bills crush Cowboys, CMC goes off"
 date: 2023-12-18
 categories: [NFL, Reviews, Performances]
-  - "nfl"
-  - "review"
 ---
 Week 15 is over and the excitement for the playoffs is beginning. The wild card race is getting extremely tight and these last 3 weeks are going to be unpredictable. This week was headlined by the Bills stomping the Cowboys and by the 49ers who scored 45 on Arizona in an offensive outburst. On Saturday though, Jake Browning lead the Bengals to another win in the afternoon while in primetime, Jared Goff’s dominant Detroit Lions halted Denver’s momentum in a blowout win. From OT’S to a mostly empty Panthers stadium in rainy Carolina, this week had everything. 
 

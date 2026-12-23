@@ -2,9 +2,6 @@
 title: "Premier League Matchweek 9 Derby Previews"
 date: 2022-10-01
 categories: [Premier League, Predictions, Reviews, Performances]
-  - "player-performances"
-  - "predictions"
-  - "premier-soccer"
 ---
 After a long international break and a bunch of postponed games, we are back in the Premier league. This weekend is a perfect way to get back in the action as the North London Derby in store and so to the Manchester Derby. It looks like the Spurs are finding their way and it seems like Son is in form again. Arsenal look spectacular and it says something that they’re in first place. Haaland is scoring goals at record pace while De Bruyne is tagging assists like the  Flash. On the other hand, Man United are perking and it seems like Marcus Rashford is back to being himself. United are on a 4 game winning streak and they look solid. 
 

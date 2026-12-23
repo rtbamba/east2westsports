@@ -2,8 +2,6 @@
 title: "NHL Team Performance- Pittsburgh Penguins"
 date: 2021-03-26
 categories: [NHL, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 The Penguins are in the 3rd place in the East right now but have had setbacks due to a lot of injuries. It is kind of annoying when an important win gets shadowed by an injury/injuries. The Pens have got a lot of those this season.
 

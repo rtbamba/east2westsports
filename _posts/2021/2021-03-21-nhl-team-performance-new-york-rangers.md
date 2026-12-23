@@ -2,8 +2,6 @@
 title: "NHL Team Performance- New York Rangers"
 date: 2021-03-21
 categories: [NHL, Performances]
-  - "nhl"
-  - "player-performances"
 ---
 A team from the East Division stands out to me. The New York Rangers have been playing better now and even though they are in 6th place right now, I think they will contest the Bruins, Flyers, and Penguins for the 3 and 4th playoff spot. There are few noteworthy players in this team.
 

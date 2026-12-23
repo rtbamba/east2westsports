@@ -2,8 +2,6 @@
 title: "English Premier League Week 28 Match Prediction- Manchester United vs West Ham"
 date: 2021-03-14
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 The 2nd to last game of this Premier League Weekend is Manchester United vs West Ham from the Theatre of Dreams, Old Trafford on a Sunday afternoon. Both teams won 2-0 last week and are looking good. United got a big injury boost for this game as Marcus Rashford has been fit to play and is in the squad for this match. Jesse Lingard plays against his former team for the first time and will be looking to lead West Ham to get an essential win for the Hammers. 
 

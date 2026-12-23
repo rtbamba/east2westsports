@@ -2,8 +2,6 @@
 title: "English Premier League Week 30 Match Prediction- Arsenal vs Liverpool"
 date: 2021-04-03
 categories: [Premier League, Predictions]
-  - "predictions"
-  - "premier-soccer"
 ---
 Both Arsenal and Liverpool are fighting to be in the top 5 of the Premier League. Arsenal have started winning again and not been dropping points as much but Liverpool still haven’t been like themselves recently. It is a big match in the Premier League year for both these big clubs so let’s see which club will prevail. A win for Arsenal can give them a glimmer of hope for the top 5 and a win for Jurgen Klopp’s squad can take the Reds into 5th place. 
 
