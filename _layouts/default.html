@@ -19,6 +19,22 @@
     </div>
   </div>
 
+  <div class="ticker-wrap" aria-label="Latest Headlines">
+    <div class="ticker-label">LATEST</div>
+    <div class="ticker-track">
+      <div class="ticker-content">
+        {% for post in site.posts limit:6 %}
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <span class="ticker-sep">&bull;</span>
+        {% endfor %}
+        {% for post in site.posts limit:6 %}
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <span class="ticker-sep">&bull;</span>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
   <header class="masthead">
     <div class="masthead-inner">
       <div class="masthead-row">
