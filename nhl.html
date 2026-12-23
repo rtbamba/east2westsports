@@ -1,0 +1,23 @@
+---
+layout: default
+title: NHL
+permalink: /nhl/
+---
+<section class="hero">
+  <h1>NHL</h1>
+  <p>NHL news, game breakdowns, and playoff coverage.</p>
+</section>
+<section class="post-grid">
+  {% for post in site.posts %}
+    {% assign cats = post.categories | join: " " | downcase %}
+    {% assign tags = post.tags | join: " " | downcase %}
+    {% if cats contains "nhl" or tags contains "nhl" or cats contains "hockey" or tags contains "hockey" %}
+      <article class="card">
+        <div class="card-meta"><span>{{ post.date | date: "%b %d, %Y" }}</span></div>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        <p class="card-excerpt">{{ post.excerpt | strip_html | truncatewords: 24 }}</p>
+        <a class="read-more" href="{{ post.url | relative_url }}">Read article →</a>
+      </article>
+    {% endif %}
+  {% endfor %}
+</section>
