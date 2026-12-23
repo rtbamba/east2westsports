@@ -92,5 +92,97 @@
       });
     })();
   </script>
+  <button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Scroll to top" title="Back to top">&uarr;</button>
+
+  <script>
+    (function () {
+      // #1 Reading Progress Bar
+      const bar = document.getElementById("reading-progress");
+      // #4 Scroll-to-Top Button
+      const topBtn = document.getElementById("scroll-top-btn");
+
+      window.addEventListener("scroll", () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (bar && docHeight > 0) {
+          bar.style.width = Math.min(100, (scrollTop / docHeight) * 100) + "%";
+        }
+        if (topBtn) {
+          topBtn.classList.toggle("visible", scrollTop > 400);
+        }
+      });
+
+      if (topBtn) {
+        topBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      // #5 Copy Link Button
+      const copyBtn = document.getElementById("copy-link-btn");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(window.location.href);
+            copyBtn.textContent = "COPIED ✓";
+            copyBtn.classList.add("copied");
+            setTimeout(() => {
+              copyBtn.textContent = "COPY LINK";
+              copyBtn.classList.remove("copied");
+            }, 2000);
+          } catch (e) {}
+        });
+      }
+
+      // #2 Instant Live Search
+      const searchInput = document.getElementById("live-search-input");
+      const searchResults = document.getElementById("live-search-results");
+      const searchCount = document.getElementById("live-search-count");
+      if (searchInput && searchResults) {
+        let posts = [];
+        fetch("{{ '/search.json' | relative_url }}")
+          .then((r) => r.json())
+          .then((data) => { posts = data; });
+
+        searchInput.addEventListener("input", () => {
+          const q = searchInput.value.trim().toLowerCase();
+          if (!q) {
+            searchResults.style.display = "none";
+            searchResults.innerHTML = "";
+            if (searchCount) searchCount.textContent = "";
+            return;
+          }
+          const matches = posts.filter((p) =>
+            (p.title + " " + p.date + " " + (p.categories || []).join(" ")).toLowerCase().includes(q)
+          );
+          if (searchCount) searchCount.textContent = `${matches.length} result${matches.length === 1 ? "" : "s"}`;
+          searchResults.style.display = "grid";
+          searchResults.innerHTML = matches.slice(0, 24).map((p) => `
+            <article class="card">
+              <div class="card-meta"><span>${p.date}</span></div>
+              <h2><a href="${p.url}">${p.title}</a></h2>
+              <p class="card-excerpt">${p.excerpt || ""}</p>
+              <a class="read-more" href="${p.url}">Read article →</a>
+            </article>
+          `).join("");
+        });
+      }
+
+      // #4 Smooth Card Reveal on Scroll
+      const cards = document.querySelectorAll(".card");
+      if ("IntersectionObserver" in window && cards.length) {
+        cards.forEach((c) => c.classList.add("reveal-ready"));
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("revealed");
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        cards.forEach((c) => io.observe(c));
+      }
+    })();
+  </script>
 </body>
 </html>
