@@ -1,2 +1,7 @@
-title: East 2 West Sports
-theme: minima
+title: Sports Galore
+description: NFL analysis, predictions, match reviews, and standout performances.
+url: https://east2westsports.com
+baseurl: ""
+
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
