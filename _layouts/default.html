@@ -55,7 +55,20 @@
     {{ content }}
   </main>
 
-  <footer class="site-footer">
+<footer class="site-footer">
+    <div class="footer-archive">
+      <div class="archive-heading">ARCHIVE BY YEAR</div>
+      <div class="archive-years">
+        {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+        {% for year in posts_by_year %}
+          <a class="year-chip" href="{{ '/archive/' | relative_url }}#y{{ year.name }}">
+            <span class="year-num">{{ year.name }}</span>
+            <span class="year-count">{{ year.items | size }}</span>
+          </a>
+        {% endfor %}
+      </div>
+    </div>
+
     <div class="footer-inner">
       <div class="footer-brand">SPORTS <span class="gold">GALORE</span></div>
       <div class="footer-sub">East2West Sports &middot; By Raghav Tandon &middot; &copy; {{ site.time | date: "%Y" }}</div>
