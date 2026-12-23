@@ -8,6 +8,12 @@ permalink: /archive/
   <p>Every article published on Sports Galore, organized by year.</p>
 </section>
 
+<div class="live-search-wrap">
+  <input id="live-search-input" class="live-search-input" type="search" placeholder="Search 200+ articles by title, team, sport, or year..." autocomplete="off" />
+  <div id="live-search-count" class="live-search-count"></div>
+</div>
+<section id="live-search-results" class="post-grid" style="display: none;"></section>
+
 {% assign postsByYear = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 {% for year in postsByYear %}
   <h2 class="archive-year">{{ year.name }}</h2>
