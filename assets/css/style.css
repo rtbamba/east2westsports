@@ -638,3 +638,204 @@ article.post p {
   border-color: var(--gold);
   color: var(--gold);
 }
+
+/* ---- Scrolling Broadcast Ticker ---- */
+.ticker-wrap {
+  display: flex;
+  align-items: center;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.ticker-label {
+  background: var(--text);
+  color: var(--bg);
+  padding: 7px 14px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.ticker-track {
+  overflow: hidden;
+  white-space: nowrap;
+  flex-grow: 1;
+}
+
+.ticker-content {
+  display: inline-block;
+  padding: 7px 0;
+  animation: ticker-scroll 34s linear infinite;
+}
+
+.ticker-wrap:hover .ticker-content {
+  animation-play-state: paused;
+}
+
+.ticker-content a {
+  color: var(--muted);
+  transition: color 0.15s ease;
+}
+
+.ticker-content a:hover {
+  color: var(--gold);
+}
+
+.ticker-sep {
+  color: var(--gold);
+  margin: 0 18px;
+}
+
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ---- Featured Cover Story Hero ---- */
+.featured-hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--gold);
+  padding: 40px 36px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.featured-badge {
+  display: inline-block;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  background: var(--gold);
+  color: #0b0c0e;
+  padding: 4px 10px;
+  margin-bottom: 18px;
+}
+
+.featured-title {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.14;
+  margin: 0 0 16px;
+  max-width: 900px;
+}
+
+.featured-title a:hover {
+  color: var(--gold);
+}
+
+.featured-excerpt {
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 720px;
+  margin: 0 0 28px;
+}
+
+.featured-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+
+.featured-meta {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.featured-cta {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  background: var(--gold);
+  color: #0b0c0e;
+  padding: 9px 18px;
+  transition: opacity 0.15s ease;
+}
+
+.featured-cta:hover {
+  opacity: 0.88;
+}
+
+/* ---- Section Bar ---- */
+.section-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--border);
+}
+
+.section-title {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-left: 4px solid var(--gold);
+  padding-left: 10px;
+}
+
+.section-link {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+}
+
+/* ---- Upgraded Card Hover Sweep & Category Pill ---- */
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: var(--gold);
+  transition: width 0.25s ease;
+}
+
+.card:hover::before {
+  width: 100%;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-cat {
+  background: var(--gold-dim);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 1px 8px;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+}
