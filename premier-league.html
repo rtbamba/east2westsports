@@ -1,0 +1,23 @@
+---
+layout: default
+title: Premier League
+permalink: /premier-league/
+---
+<section class="hero">
+  <h1>Premier League</h1>
+  <p>Premier League coverage, match reviews, and analysis.</p>
+</section>
+<section class="post-grid">
+  {% for post in site.posts %}
+    {% assign cats = post.categories | join: " " | downcase %}
+    {% assign tags = post.tags | join: " " | downcase %}
+    {% if cats contains "premier" or tags contains "premier" or cats contains "epl" or tags contains "epl" %}
+      <article class="card">
+        <div class="card-meta"><span>{{ post.date | date: "%b %d, %Y" }}</span></div>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        <p class="card-excerpt">{{ post.excerpt | strip_html | truncatewords: 24 }}</p>
+        <a class="read-more" href="{{ post.url | relative_url }}">Read article →</a>
+      </article>
+    {% endif %}
+  {% endfor %}
+</section>
