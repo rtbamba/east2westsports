@@ -1,24 +1,38 @@
 ---
 layout: default
-title: Home
 ---
-<section class="hero">
-  <h1>Latest Sports Coverage</h1>
-  <p>NFL updates, predictions, match reviews, and standout performances.</p>
+{% assign featured = site.posts.first %}
+{% if featured %}
+<section class="featured-hero">
+  <div class="featured-badge">FEATURED STORY</div>
+  <h1 class="featured-title">
+    <a href="{{ featured.url | relative_url }}">{{ featured.title }}</a>
+  </h1>
+  <p class="featured-excerpt">{{ featured.excerpt | strip_html | truncatewords: 34 }}</p>
+  <div class="featured-footer">
+    <span class="featured-meta">{{ featured.date | date: "%B %d, %Y" }}{% if featured.categories.size > 0 %} &middot; {{ featured.categories | join: ", " }}{% endif %}</span>
+    <a class="featured-cta" href="{{ featured.url | relative_url }}">READ FULL STORY &rarr;</a>
+  </div>
 </section>
+{% endif %}
+
+<div class="section-bar">
+  <span class="section-title">LATEST COVERAGE</span>
+  <a class="section-link" href="{{ '/archive/' | relative_url }}">VIEW ALL 200+ &rarr;</a>
+</div>
 
 <section class="post-grid">
-  {% for post in site.posts limit:6 %}
+  {% for post in site.posts offset:1 limit:6 %}
     <article class="card">
       <div class="card-meta">
         <span>{{ post.date | date: "%b %d, %Y" }}</span>
-        {% for cat in post.categories limit: 2 %}
-          <span class="tag">{{ cat }}</span>
-        {% endfor %}
+        {% if post.categories.size > 0 %}
+          <span class="card-cat">{{ post.categories | first }}</span>
+        {% endif %}
       </div>
       <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-      <p class="card-excerpt">{{ post.excerpt | strip_html | truncatewords: 24 }}</p>
-      <a class="read-more" href="{{ post.url | relative_url }}">Read article →</a>
+      <p class="card-excerpt">{{ post.excerpt | strip_html | truncatewords: 22 }}</p>
+      <a class="read-more" href="{{ post.url | relative_url }}">Read article &rarr;</a>
     </article>
   {% endfor %}
 </section>
