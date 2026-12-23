@@ -1,57 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
-  <script>
-    (function () {
-      const saved = localStorage.getItem('theme') || 'light';
-      document.documentElement.setAttribute('data-theme', saved);
-    })();
-  </script>
-</head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      <nav class="nav">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/nfl/' | relative_url }}">NFL</a>
-        <a href="{{ '/predictions/' | relative_url }}">Predictions</a>
-        <a href="{{ '/reviews/' | relative_url }}">Reviews</a>
-        <a href="{{ '/performances/' | relative_url }}">Performances</a>
-        <a href="{{ '/archive/' | relative_url }}">Archive</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
-        <button id="theme-toggle" class="theme-btn" type="button">🌙 Dark</button>
-      </nav>
-    </div>
-  </header>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-title" href="{{ '/' | relative_url }}">Sports Galore</a>
+    <p class="site-subtitle">BY RAGHAV TANDON</p>
+  </div>
 
-  <main class="container">
-    {{ content }}
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      © {{ "now" | date: "%Y" }} {{ site.title }} · Powered by GitHub Pages & Pages CMS
-    </div>
-  </footer>
-
-  <script>
-    const btn = document.getElementById('theme-toggle');
-    function updateBtn(theme) {
-      btn.textContent = theme === 'dark' ? '☀️ Light' : '🌙 Dark';
-    }
-    updateBtn(document.documentElement.getAttribute('data-theme'));
-    btn.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-      updateBtn(next);
-    });
-  </script>
-</body>
-</html>
+  <nav class="nav">
+    <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>About Me</a>
+    <a href="{{ '/nfl/' | relative_url }}" {% if page.url == '/nfl/' %}class="active"{% endif %}>NFL</a>
+    <a href="{{ '/predictions/' | relative_url }}" {% if page.url == '/predictions/' %}class="active"{% endif %}>Predictions</a>
+    <a href="{{ '/reviews/' | relative_url }}" {% if page.url == '/reviews/' %}class="active"{% endif %}>Reviews</a>
+    <a href="{{ '/performances/' | relative_url }}" {% if page.url == '/performances/' %}class="active"{% endif %}>Performances</a>
+    <a href="{{ '/premier-league/' | relative_url }}" {% if page.url == '/premier-league/' %}class="active"{% endif %}>Premier League</a>
+    <a href="{{ '/nhl/' | relative_url }}" {% if page.url == '/nhl/' %}class="active"{% endif %}>NHL</a>
+    <a href="{{ '/archive/' | relative_url }}" class="search-link" aria-label="Search Archive" title="Search / Archive">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </a>
+  </nav>
+</header>
