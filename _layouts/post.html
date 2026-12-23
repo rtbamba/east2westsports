@@ -1,15 +1,46 @@
 ---
 layout: default
 ---
-<article class="article-wrap">
-  <div class="card-meta">
-    <span>{{ page.date | date: "%B %d, %Y" }}</span>
-    {% for cat in page.categories %}
-      <span class="tag">{{ cat }}</span>
-    {% endfor %}
-  </div>
-  <h1>{{ page.title }}</h1>
-  <div class="article-content">
+{% assign words = content | number_of_words %}
+{% assign read_time = words | divided_by: 200 | plus: 1 %}
+
+<article class="post-article">
+  <header class="post-header">
+    {% if page.categories and page.categories.size > 0 %}
+      <div class="post-badges">
+        {% for cat in page.categories %}
+          <span class="post-badge">{{ cat }}</span>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <h1 class="post-title">{{ page.title }}</h1>
+
+    <div class="post-meta">
+      <span class="meta-author">By Raghav Tandon</span>
+      <span class="meta-dot">&middot;</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time>
+      <span class="meta-dot">&middot;</span>
+      <span>{{ read_time }} min read</span>
+    </div>
+  </header>
+
+  <div class="post-body">
     {{ content }}
   </div>
+
+  <nav class="post-nav">
+    {% if page.previous.url %}
+      <a class="post-nav-link prev" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav-label">&larr; Previous Article</span>
+        <span class="post-nav-title">{{ page.previous.title }}</span>
+      </a>
+    {% endif %}
+    {% if page.next.url %}
+      <a class="post-nav-link next" href="{{ page.next.url | relative_url }}">
+        <span class="post-nav-label">Next Article &rarr;</span>
+        <span class="post-nav-title">{{ page.next.title }}</span>
+      </a>
+    {% endif %}
+  </nav>
 </article>
