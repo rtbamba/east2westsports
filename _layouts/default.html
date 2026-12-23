@@ -1,22 +1,41 @@
-<header class="site-header">
-  <div class="header-inner">
-    <a class="site-title" href="{{ '/' | relative_url }}">Sports Galore</a>
-    <p class="site-subtitle">BY RAGHAV TANDON</p>
-  </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% if page.title %}{{ page.title }} | {% endif %}Sports Galore</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=2" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="{{ '/' | relative_url }}">Sports Galore</a>
+      <p class="site-subtitle">BY RAGHAV TANDON</p>
+    </div>
 
-  <nav class="nav">
-    <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>About Me</a>
-    <a href="{{ '/nfl/' | relative_url }}" {% if page.url == '/nfl/' %}class="active"{% endif %}>NFL</a>
-    <a href="{{ '/predictions/' | relative_url }}" {% if page.url == '/predictions/' %}class="active"{% endif %}>Predictions</a>
-    <a href="{{ '/reviews/' | relative_url }}" {% if page.url == '/reviews/' %}class="active"{% endif %}>Reviews</a>
-    <a href="{{ '/performances/' | relative_url }}" {% if page.url == '/performances/' %}class="active"{% endif %}>Performances</a>
-    <a href="{{ '/premier-league/' | relative_url }}" {% if page.url == '/premier-league/' %}class="active"{% endif %}>Premier League</a>
-    <a href="{{ '/nhl/' | relative_url }}" {% if page.url == '/nhl/' %}class="active"{% endif %}>NHL</a>
-    <a href="{{ '/archive/' | relative_url }}" class="search-link" aria-label="Search Archive" title="Search / Archive">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-      </svg>
-    </a>
-  </nav>
-</header>
+    <nav class="nav">
+      <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>About Me</a>
+      <a href="{{ '/nfl/' | relative_url }}" {% if page.url == '/nfl/' %}class="active"{% endif %}>NFL</a>
+      <a href="{{ '/predictions/' | relative_url }}" {% if page.url == '/predictions/' %}class="active"{% endif %}>Predictions</a>
+      <a href="{{ '/reviews/' | relative_url }}" {% if page.url == '/reviews/' %}class="active"{% endif %}>Reviews</a>
+      <a href="{{ '/performances/' | relative_url }}" {% if page.url == '/performances/' %}class="active"{% endif %}>Performances</a>
+      <a href="{{ '/premier-league/' | relative_url }}" {% if page.url == '/premier-league/' %}class="active"{% endif %}>Premier League</a>
+      <a href="{{ '/nhl/' | relative_url }}" {% if page.url == '/nhl/' %}class="active"{% endif %}>NHL</a>
+      <a href="{{ '/archive/' | relative_url }}" class="search-link" aria-label="Search Archive" title="Search / Archive">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; {{ site.time | date: "%Y" }} Sports Galore &middot; By Raghav Tandon</p>
+  </footer>
+</body>
+</html>
