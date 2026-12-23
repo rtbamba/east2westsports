@@ -1,7 +1,7 @@
 ---
 title: "Washington Commanders Midseason Recap- A rough 3-5 start to the 2025 season"
 date: 2025-10-29
-categories: [NFL, Reviews, Performances]
+categories: [NFL, Reviews]
 ---
 ![](images/IMG_0845.jpeg)
 

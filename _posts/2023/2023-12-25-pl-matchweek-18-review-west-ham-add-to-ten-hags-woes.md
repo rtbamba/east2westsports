@@ -1,7 +1,7 @@
 ---
 title: "PL Matchweek 18 Match Review- West Ham add to Ten Hag's woes"
 date: 2023-12-25
-categories: [Premier League, Reviews, Performances]
+categories: [Reviews]
 ---
 Matchweek 18 of the Premier League was another disappointing week for Manchester United as they were lifeless but it was a strong performance before Christmas for West Ham. The Hammers moved into 6th while Ten Hag’s men dropped to 8th in the table. In their next matches, United host Aston Villa on Boxing Day while David Moyes’ side travel to the Emirates to play Arsenal on the 28th. 
 

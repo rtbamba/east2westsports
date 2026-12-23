@@ -1,7 +1,7 @@
 ---
 title: "2022 NFC Divisional Round Predictions- Packers get through Niners, Rams startle Buccaneers"
 date: 2022-01-22
-categories: [NFL, Predictions, Performances]
+categories: [NFL, Predictions]
 ---
 The pair of NFC games that are upcoming for the Divisional Round are surely going to be thrilling. The 49ers visit Lambeau Field on Saturday Night and Sunday’s 1st game is between the Rams and the Bucs. I’m excited for both games in this Divisional Round Weekend. 
 

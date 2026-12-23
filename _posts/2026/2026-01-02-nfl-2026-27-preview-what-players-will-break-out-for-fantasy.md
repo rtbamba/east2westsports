@@ -1,7 +1,7 @@
 ---
 title: "NFL 2026-27 Preview- What players will break out for fantasy football?"
 date: 2026-01-02
-categories: [NFL, Predictions, Reviews, Performances]
+categories: [NFL, Predictions]
 ---
  Fantasy Football, for many of us, is what we live and die for during the NFL season. Just a couple of days ago, I secured my first-ever first-place finish and $290 in our league, which marks one of my highlights of 2025. The thrill, the sneaky waiver pickups, and the wins are what I love about fantasy football, and I have already started my research for 2026. This year, there were three players who exceeded expectations and potentially won your league. Jaxon Smith-Njigba was one of those guys, a player who was taken early third round or late second in most of your leagues, but finished as the #1 receiver. Christian McCaffrey, a year after being injured for most of the season, finished the overall #1 in fantasy, and he was drafted in the mid- first round in most of your leagues. Trey McBride, a tight end who had a resurgent season with Jacoby Brissett in Arizona, had one of the greatest tight end seasons ever and was a mid to late second-round pick as well. Drafting in fantasy is all about hitting those breakout players so you can finish the season with a first-place trophy. In 2026, who will those players be? 
 

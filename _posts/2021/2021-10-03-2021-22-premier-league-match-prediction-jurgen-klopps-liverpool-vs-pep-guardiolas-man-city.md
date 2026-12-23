@@ -1,7 +1,7 @@
 ---
 title: "2021-22 Premier League Match Prediction- Jurgen Klopp's Liverpool vs Pep Guardiola's Man City"
 date: 2021-10-03
-categories: [NHL, Premier League, Predictions]
+categories: [Premier League, Predictions]
 ---
 One of the most anticipated games of this year and the highlight game of this weekend, Manchester City visit Anfield to take on Liverpool. Merseyside faces Manchester for the second time this weekend as City tries to play spoilers at Liverpool’s home. City are coming off a loss to PSG in the Champions League but their Premier League last 5 games have been dynamite. They’ve taken 13 out of the 15 points they’ve been given and have really bounced back since the 1st game of the season. Liverpool meanwhile, are the only unbeaten team in the Premier League and have played extremely well till now. They also crushed Porto 5-1 midweek in the Champions League. 
 

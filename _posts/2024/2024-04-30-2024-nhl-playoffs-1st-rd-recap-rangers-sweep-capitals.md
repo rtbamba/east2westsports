@@ -1,7 +1,7 @@
 ---
 title: "2024 NHL Playoffs 1st Rd Recap- Rangers sweep Capitals"
 date: 2024-04-30
-categories: [NHL, NFL, Reviews]
+categories: [NHL, Reviews]
 ---
 The 1st series of the NHL playoffs are complete and it was the best team in hockey, the Rangers, who swept the Capitals who were the lowest ranked of the 16 teams coming into the postseason. I didn’t think this series was very competitive and the Rangers walked through the Caps. Special teams played a huge part in this quick series and New York was significantly better than Washington with the man up or man down. Heading into the 2nd round, the Rangers will get plenty of rest as their chase for the Stanley Cup continues. 
 

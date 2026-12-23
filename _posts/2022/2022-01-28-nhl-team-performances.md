@@ -1,7 +1,7 @@
 ---
 title: "NHL Team Performances"
 date: 2022-01-28
-categories: [NHL, NFL, Performances]
+categories: [NHL, Performances]
 ---
 We’re a little past halfway of the season and I already see some Stanley Cup contenders in the mix. We’ve seen moments of brilliance and I think we’re going to have a really fun playoffs. 
 

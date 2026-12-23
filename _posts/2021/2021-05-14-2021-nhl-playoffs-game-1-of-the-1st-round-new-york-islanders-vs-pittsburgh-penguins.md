@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- New York Islanders vs Pittsburgh Penguins"
 date: 2021-05-14
-categories: [NHL, NFL, Predictions]
+categories: [NHL]
 ---
 The best team against the worst team in the East Division, Sidney Crosby and the Pittsburgh Penguins face Mathew Barzal and the New York Islanders. Last NHL season which was in the bubble, the Isles made it to the Eastern Conference Final but lost. So far this season has been okay for them. The Penguins won back to back Stanley Cups in 2016 and 2017 and this year could be another trophy for them. At noon on Sunday from PPG Paints Arena, Game 1 of the 1st Round in this series kicks off. 
 

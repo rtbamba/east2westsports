@@ -1,7 +1,7 @@
 ---
 title: "English Premier League Week 30 Match Reviews"
 date: 2021-04-06
-categories: [Premier League, Reviews]
+categories: [Premier League]
 ---
 This Premier League Weekend held some upsets and big wins for some teams. I’m going to give a quick review of these important matches this week. 
 

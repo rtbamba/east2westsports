@@ -1,7 +1,7 @@
 ---
 title: "NHL Team Performances"
 date: 2021-03-20
-categories: [NHL, NFL, Performances]
+categories: [NHL, Performances]
 ---
 Some teams in the NHL are looking red-hot right now so I’m going to tell more about them. As many of you probably now, the NHL has shortened the season to 56 games because of the pandemic so we are about halfway through this season. We can already see some teams moving on to the playoffs but upsets could occur and the whole division could shift. This is the time of the season when you want your players to be healthy and fit so you don’t have a late collapse. I’m going to tell you some teams which have slowed down after their quick start and the teams who are starting to find their rhythm. 
 

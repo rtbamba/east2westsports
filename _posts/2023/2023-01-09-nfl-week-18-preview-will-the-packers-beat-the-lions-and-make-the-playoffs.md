@@ -1,7 +1,7 @@
 ---
 title: "NFL Week 18 Preview- Will the Packers beat the Lions and make the playoffs?"
 date: 2023-01-09
-categories: [NFL, Predictions, Reviews, Performances]
+categories: [NFL, Predictions]
 ---
 The final game of the NFL regular season is a NFC North battle between the Lions and the Packers. Since the Seahawks beat the Rams in OT, the Lions are eliminated out of the playoffs.  A month ago, things were ugly in Green Bay. They were 4-8 and Aaron Rodgers was not happy. He was blaming receivers and was extremely upset. Now, they’re a Sunday Night primetime win away from making the playoffs. The Lions on the other hand are a team which are kind of unpredictable. This season they’ve scored 45 points one game and followed that by getting shut out by the Pats. Both of these teams weren’t expected to make the playoffs so we should be in for a fascinating matchup.
 

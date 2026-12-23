@@ -1,7 +1,7 @@
 ---
 title: "A Battle In the NFC East: Will the Cowboys, Commanders, or Giants make the Playoffs?"
 date: 2026-11-25
-categories: [NFL, Predictions]
+categories: [NFL]
 ---
 It has been 11 weeks of the NFL season, and still, nothing is conclusive about the outcome of the NFC East. There are three teams in the mix for a playoff spot, and it is anyone’s division with seven weeks remaining in the regular season. The New York Giants have had a hot start to the season, and despite Jaxson Dart’s season-ending injury, they have battled adversity to hold the division lead. On the other hand, the Washington Commanders began the season 1-4-1, but since then, they have been on a heater, winning three of their last four. Lastly, the Dallas Cowboys find themselves 5-6 after a topsy-turvy season, but they are in the mix too, as quarterback Dak Prescott has been excellent.
 

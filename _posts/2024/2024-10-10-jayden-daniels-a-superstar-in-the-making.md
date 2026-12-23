@@ -1,7 +1,7 @@
 ---
 title: "Jayden Daniels- A Superstar in the Making"
 date: 2024-10-10
-categories: [NFL, Performances]
+categories: []
 ---
 Offensive Rookie of the Year is one of the most coveted awards but we may already have a runaway winner. Washington Commanders quarterback Jayden Daniels has excelled in the NFL so far and his play has the Commanders sitting atop the NFC East. He’s just a rookie but already looks like a seasoned player in the National Football League. Compared to his counterpart Caleb Williams who went first overall, Daniels is ahead of Williams right now and up to this point, Daniels is playing like a true franchise qb. 
 

@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs Montreal Canadiens Player Performances- Nick Suzuki and Cole Caufield"
 date: 2021-06-28
-categories: [NHL, NFL, Performances]
+categories: [NHL, Performances]
 ---
 The Canadiens have two youngsters who have been a big part of their quest for the Cup. Nick Suzuki and Cole Caufield have had an amazing playoff year and will be fantastic players in future years. Cole Caufield has done the scoring while Suzuki has done a little bit of everything. These two have developed some good chemistry with each other and Tyler Toffoli who also plays on the top line. 
 

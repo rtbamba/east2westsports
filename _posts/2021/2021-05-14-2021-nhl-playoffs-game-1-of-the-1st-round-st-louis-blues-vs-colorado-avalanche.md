@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- St. Louis Blues vs Colorado Avalanche"
 date: 2021-05-14
-categories: [NHL, NFL, Predictions]
+categories: [NHL]
 ---
 The best team in the NHL which is the Colorado Avalanche hosts the 2019 Stanley Cup Champions the St. Louis Blues in Game 1 of the 1st round. Nathan MacKinnon and the Avs face Ryan O’ Reilly and the Blues from Pepsi Center in Denver, Colorado on a Monday night 10:00 PM EST. Both teams ended their season with winning streaks but let's see which team keeps the streak going. This series will surely be fun as both these teams certainly know how to score. 
 

@@ -1,7 +1,7 @@
 ---
 title: "English Premier League Week 26 Match Reviews"
 date: 2021-03-07
-categories: [Premier League, Reviews]
+categories: [Premier League]
 ---
 There were 3 Premier League games this weekend which were extremely important in the race for the Top 4. Here is a quick recap of all of these three and where these 6 teams stand now in the table. 
 

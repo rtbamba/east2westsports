@@ -1,7 +1,7 @@
 ---
 title: "NFL AFC Wild Card Predictions- Chargers edge Jags, Bills win vs Miami, Bengals ease past Ravens"
 date: 2023-01-13
-categories: [NFL, Predictions, Performances]
+categories: [NFL, Predictions]
 ---
 After a captivating regular season filled with a lot of drama, the playoffs have arrived. There are some big AFC games which include two division battles and a game between two young quarterbacks. We’ll get to see Dolphins Bills for the 3rd time this season, the Chargers facing the Jags on Saturday night, and the Bengals hosting Baltimore for the 2nd straight game. It should be epic. 
 

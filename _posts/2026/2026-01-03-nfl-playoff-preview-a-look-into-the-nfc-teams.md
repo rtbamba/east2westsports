@@ -1,7 +1,7 @@
 ---
 title: "NFL Playoff Preview- A look into the NFC teams"
 date: 2026-01-03
-categories: [NHL, NFL, Predictions, Reviews, Performances]
+categories: [NFL, Predictions]
 ---
  The NFC playoff picture is all but set, and there are some stacked teams in the mix for the Super Bowl. Not one, not two, but three playoff teams reside in the NFC West, and to me, one of these three teams will win the Super Bowl. In the East, the Eagles have once again comfortably taken the division, but in the North, the Bears have won the division magnificently, with the Packers lurking behind. The South is yet to be decided as the Panthers and the Buccaneers will duel for that final playoff spot. The NFC looks extremely strong, and there will be some phenomenal games in store for us. 
 

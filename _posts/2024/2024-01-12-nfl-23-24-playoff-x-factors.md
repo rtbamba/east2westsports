@@ -1,7 +1,7 @@
 ---
 title: "NFL 23-24 Playoff X Factors"
 date: 2024-01-12
-categories: [NFL, Performances]
+categories: [NFL]
 ---
 The NFL is filled with extremely talented players and that’s what makes this league so great. Each playoff team has lots of playmakers and that’s how games are won or lost. Matchups are big in the playoffs and we’ll see which stars show up in these 6 Wild Card games. 
 

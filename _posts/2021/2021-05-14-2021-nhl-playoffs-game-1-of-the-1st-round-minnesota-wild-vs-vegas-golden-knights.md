@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- Minnesota Wild vs Vegas Golden Knights"
 date: 2021-05-14
-categories: [NHL, NFL, Predictions]
+categories: [NHL]
 ---
 Two of the hottest teams in the league play against each other. The Vegas Golden Knights vs the Minnesota Wild. Both teams have great players and it will surely be an exciting series. The 1st game kicks off on Sunday at 3:00 PM EST from T-Mobile Arena in Las Vegas. Mark Stone vs Kirill Kaprisov in the showdown between these two teams in the 1st Round. 
 

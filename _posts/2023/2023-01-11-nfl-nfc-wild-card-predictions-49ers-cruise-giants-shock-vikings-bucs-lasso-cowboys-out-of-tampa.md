@@ -1,7 +1,7 @@
 ---
 title: "NFL NFC Wild Card Predictions- 49ers cruise, Giants shock Vikings, Bucs lasso Cowboys out"
 date: 2023-01-11
-categories: [NFL, Predictions, Performances]
+categories: [NFL, Predictions]
 ---
 Wild Card weekend is fast approaching and I’m going to look at the NFC side of it. Some highlights include Brock Purdy playing in his 1st career playoff game, Tom Brady facing Dak Prescott on MNF, and the Giants making it into the playoffs for the 1st time since the 2016-17 season. We get to watch a division battle, a football legend in Brady, and one of the best receivers to play, Justin Jefferson. It should be a cracking three games. 
 

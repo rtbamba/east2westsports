@@ -1,7 +1,7 @@
 ---
 title: "Top 10 NHL Players of the Playoffs"
 date: 2022-06-15
-categories: [NHL, NFL, Performances]
+categories: [NHL]
 ---
 We’re nearing the end of a marvelous NHL Playoffs which had some truly memorable and remarkable plays. There were 10 players in this playoff span who I think made the greatest impact for their team. 
 

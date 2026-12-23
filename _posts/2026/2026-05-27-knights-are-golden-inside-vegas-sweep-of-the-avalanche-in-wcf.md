@@ -1,7 +1,7 @@
 ---
 title: "Knights are Golden- Inside Vegas' sweep of the Avalanche in WCF"
 date: 2026-05-27
-categories: [NHL, Reviews, Performances]
+categories: [NHL, Reviews]
 ---
 One of the teams have booked their tickets to the Stanley Cup Final and it is the Vegas Golden Knights who will be watching to see who their opponents will be. In the Western Conference Finals, Vegas dismantled the league’s best Colorado Avalanche and after two consecutive six-game series, the Knights brought out the brooms to sweep out the Avalanche in this one. Colorado had 26 more points than Vegas in the regular season, but that did not look like it in this series as the Golden Knights were dominant, from the first second of Game 1 to the final buzzer of Game 4. 
 

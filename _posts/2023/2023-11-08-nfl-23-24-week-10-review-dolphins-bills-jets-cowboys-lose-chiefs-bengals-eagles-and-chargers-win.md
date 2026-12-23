@@ -1,7 +1,7 @@
 ---
 title: "NFL 23-24 Week 10 Review- Dolphins, Bills, Jets, Cowboys lose, Chiefs, Bengals, Eagles, and Chargers win"
 date: 2023-11-08
-categories: [NFL, Reviews, Performances]
+categories: [NFL, Reviews]
 ---
 Week 10 of the NFL contained some absolutely exhilarating games led by Josh Dobbs and C.J Stroud taking their teams to victory. Dobbs, who just got signed by the Vikings was called upon to fill in for the injured Jaren Hall and he ended up getting the win for Minnesota. While that was happening in Atlanta, C.J Stroud had a stunner of a game in Houston and posted 470 passing yards along with 5 passing touchdowns. Those are some Patrick Mahomes stats right there and this rookie has taken the Texans to a 4-4 record. 
 

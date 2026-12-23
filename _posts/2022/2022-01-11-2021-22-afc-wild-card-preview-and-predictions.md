@@ -1,7 +1,7 @@
 ---
 title: "2022 AFC Wild Card Predictions- Bengals beat Vegas, Bills win in Primetime, Chiefs roll past Pittsburgh"
 date: 2022-01-11
-categories: [NFL, Predictions, Reviews, Performances]
+categories: [NFL, Predictions]
 ---
 Wild Card Weekend is sooner than ever and for the AFC, there were twists from Sunday afternoon to the Sunday Night Game between the Chargers and Raiders. It started with the Colts losing and getting eliminated by Jacksonville who also got the 1st overall pick. Then, Big Ben and the Steelers beat Baltimore to have a chance at the playoffs. Finally, Las Vegas surprised the Chargers with a last second game winning field goal in overtime to lock up the 6th seed in the playoffs. With the Raiders win, the Steelers clinched a spot in the playoffs. 
 

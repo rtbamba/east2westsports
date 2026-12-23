@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs- Artturi Lehkonen sends Vegas home, Montreal to the Stanley Cup Finals"
 date: 2021-06-26
-categories: [NHL, NFL, Reviews]
+categories: [NHL]
 ---
 Game 7 between the Habs and Knights went down to sudden death overtime. Montreal had a 2-1 lead but Alec Martinez evened it up about two minutes into the 3rd period. The Golden Knights were pushing for the rest of the game and Montreal just survived. That game went to overtime for the 3rd time in that series, each team had one win in OT. Before I get to the winner and goalscorer, let me show you how we got there.
 

@@ -1,7 +1,7 @@
 ---
 title: "NHL Playoffs 1st Round Overreactions- Flyers and Lightning to ECF, Avalanche out in 2nd Round"
 date: 2026-04-23
-categories: [NHL, NFL, Predictions]
+categories: [NHL, Predictions]
 ---
 The Stanley Cup Playoffs are well underway and while it has only been a couple of days, there is a lot to take away. In the East, the Flyers are rolling over the Penguins but Sabres-Bruins has been a series that has stood out. In the West, all the series have extremely tight margins, but Stars-Wild is the one that tops the list. This is the best time of the year in the hockey world and there is plenty of entertainment, with three to four games a day.
 

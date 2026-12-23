@@ -1,7 +1,7 @@
 ---
 title: "NFL AFC Divisional Round Picks- Chiefs beat Jags, Bills win thriller"
 date: 2023-01-21
-categories: [NFL, Predictions, Performances]
+categories: [NFL]
 ---
  The AFC has some incredible matchups in the Divisional Round and it should be enthralling. The Jaguars are coming off a thriller last weekend while Patrick Mahomes and Kansas City are back in action after their 1st round bye. In the other game, Josh Allen faces Joe Burrow in a clash of AFC giants. We will surely see a lot of points and drama in these two games. 
 

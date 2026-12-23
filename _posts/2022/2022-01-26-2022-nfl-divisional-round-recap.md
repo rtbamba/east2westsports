@@ -1,7 +1,7 @@
 ---
 title: "2022 NFL Divisional Round Recap"
 date: 2022-01-26
-categories: [NFL, Reviews, Performances]
+categories: [NFL, Reviews]
 ---
 This weekend was perhaps one of the best NFL weekends ever. We witnessed 3 game winning field goals, both top seeds getting eliminated, and a thriller in Kansas City. Al Michaels said “This is officially lunacy,” for the ending of the Rams vs Bucs game. You could say that for this entire weekend. All four games were decided by one score and all had end to end action. 
 

@@ -1,7 +1,7 @@
 ---
 title: "2023 NHL Playoffs 2nd Rd. Preview- Panthers vs Maple Leafs"
 date: 2023-05-02
-categories: [NHL, NFL, Predictions, Reviews]
+categories: [NHL, Predictions]
 ---
  The 2nd Round of the Stanley Cup Playoffs gets underway with the Florida Panthers visiting Scotiabank Arena and the Maple Leafs. Carter Verhaeghe sent the Cats to the 2nd Rd with an OT winner in Game 7 to stun Boston while John Tavares finished off Tampa with an OT winner of his own. It might have been a 2nd Rd matchup we might’ve not expected but it still seems intriguing. 
 

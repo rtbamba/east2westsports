@@ -1,7 +1,7 @@
 ---
 title: "Ranking the biggest disappointments of the 2025 NFL season- What teams underperformed the most?"
 date: 2026-01-07
-categories: [NFL, Performances]
+categories: [NFL]
 ---
 The NFL is a challenging league, as evidenced by the Commanders, who advanced to the NFC Championship last year but finished this year with a 5-12 record. The disparity of the good and bad teams was massive this year, and for half of the league, it was a subpar season. Some teams that flew into this year with great expectations failed to reach the playoffs and will head into 2026 after a discouraging season. Many teams underwhelmed us, but five teams clearly stand out at the top of the list. 
 

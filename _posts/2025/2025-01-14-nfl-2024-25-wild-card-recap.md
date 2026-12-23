@@ -1,7 +1,7 @@
 ---
 title: "NFL 2024-25 Wild Card Recap"
 date: 2025-01-14
-categories: [NFL, Reviews, Performances]
+categories: [NFL, Reviews]
 ---
 For a Wild Card weekend that had built up tremendous hype and excitement, it’s fair to say we were all disappointed. Other than the Sunday Night game between the Commanders and the Buccaneers, the average difference of scores between the other 5 games was a mighty 17.6 points. I think we’re all ready for the Divisional Round to wash way those mediocre Wild Card games. 
 

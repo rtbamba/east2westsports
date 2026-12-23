@@ -1,7 +1,7 @@
 ---
 title: "NFL Trades- AFC Loads Up, Wilson to Broncos, Watson to Browns,  Adams to Vegas"
 date: 2022-03-22
-categories: [NFL, Performances]
+categories: [NFL]
 ---
 The offseason has just begun in the NFL and we’ve already seen some blockbuster moves. From Tom Brady unretiring to Russell Wilson going to the AFC to the Chargers getting some special defensive players, this has turned out to be a very fun offseason already. 
 

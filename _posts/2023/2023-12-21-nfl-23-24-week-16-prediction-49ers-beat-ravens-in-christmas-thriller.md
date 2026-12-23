@@ -1,7 +1,7 @@
 ---
 title: "NFL 23-24 Week 16 Prediction- 49ers beat Ravens in Christmas thriller"
 date: 2023-12-21
-categories: [NFL, Predictions, Reviews]
+categories: [NFL, Predictions]
 ---
 In addition to all the gifts and holiday cheer Christmas brings, we get the two best teams in the league playing against each other in primetime on Christmas Day. It can’t get much better than this and we’re in for superb game between the 11-3 Baltimore Ravens and the 11-3 San Francisco 49ers. This could be the game of the year and a potential Super Bowl preview between these two NFL giants. Lamar Jackson’s Ravens are flying high with a 4 game win streak while the Niners are striking gold with their 6 game win streak in their dominant run. 
 

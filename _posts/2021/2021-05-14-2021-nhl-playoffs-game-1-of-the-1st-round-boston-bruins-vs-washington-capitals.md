@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- Boston Bruins vs Washington Capitals"
 date: 2021-05-14
-categories: [NHL, NFL, Predictions]
+categories: [NHL]
 ---
 The playoffs begin this weekend on Saturday and the first game which has been scheduled is the Boston Bruins vs the Washington Capitals. This is an amazing game and will have a lot of layers to it. This is only the 1st game but still is as important as the other games in the series. The Caps and Boston, from Capital One Arena in Washington D.C at 7:15 PM EST on Saturday. 
 

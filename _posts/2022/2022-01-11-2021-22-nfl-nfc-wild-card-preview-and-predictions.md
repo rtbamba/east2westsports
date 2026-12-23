@@ -1,7 +1,7 @@
 ---
 title: "2022 NFC Wild Card Predictions- Bucs crush Philly, Niners stun Cowboys, Rams win in 0T thriller"
 date: 2022-01-11
-categories: [NFL, Predictions, Reviews, Performances]
+categories: [NFL, Predictions]
 ---
 The NFC was pretty much set before Week 18 but one major game changed some things. With the 49ers beating the Rams, the Niners clinched a playoff spot and made it harder for Sean McVay’s team. If the Rams won, they would have clinched the 2nd seed and played the Eagles but since they lost, they dropped to the 4th seed and will now play the Arizona Cardinals. The Cards are a team they know well and it’s not fun to play a division team in the playoffs. That was the only change to the NFC playoff picture.
 

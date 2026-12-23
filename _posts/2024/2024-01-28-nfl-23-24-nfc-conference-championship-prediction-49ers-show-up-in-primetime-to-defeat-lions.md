@@ -1,7 +1,7 @@
 ---
 title: "NFL 23-24 NFC Conference Championship Prediction- 49ers show up in primetime to defeat Lions"
 date: 2024-01-28
-categories: [NFL, Predictions, Performances]
+categories: [NFL, Predictions]
 ---
 The NFC championship is between two extremely fun teams and they can certainly get our attention. They have so many game changers on offense and I think that we’re in for a high scoring encounter this Sunday night. Last week, the 49ers scraped past a tough Packers team in a less than convincing win but they’ll need a better performance this evening in order to win. The Lions on the other hand gave Ford Field a thrilling final home playoff game and they’re flying into the West Coast with high hopes. It should be a tight game and we’re in for a good game from Levi’s Stadium. 
 

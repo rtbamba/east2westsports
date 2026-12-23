@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- Nashville Predators vs Carolina Hurricanes"
 date: 2021-05-17
-categories: [NHL, NFL, Predictions]
+categories: [NHL]
 ---
 The 2nd game of the Central division is between the 4th seeded Nashville Predators and the 1st seeded Carolina Hurricanes. The Canes won the season series 6-2 but the Preds won the last 2 games of the season which were the last games of the season for both hockey teams. On Sunday afternoon, we saw the 4 seed Islanders beat 1 seed Penguins so we might have another upset. From PNC Arena on a Monday 8:00 PM EST night, the Predators visit Carolina for Game 1.
 

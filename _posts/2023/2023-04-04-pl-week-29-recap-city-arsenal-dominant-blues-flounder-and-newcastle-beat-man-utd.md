@@ -1,7 +1,7 @@
 ---
 title: "PL Week 29 Recap- City & Arsenal dominant, Blues flounder, and Newcastle beat Man Utd"
 date: 2023-04-04
-categories: [Premier League, Reviews, Performances]
+categories: [Premier League, Reviews]
 ---
 Another weekend of the Premier League flew by and it didn’t disappoint. This weekend was highlighted by two manager sackings, a top four race match, an end to end match between the Bees and Seagulls, and a Man City vs Liverpool match we always enjoy. Match week 29 was awesome and it grabbed a lot of headlines. 
 

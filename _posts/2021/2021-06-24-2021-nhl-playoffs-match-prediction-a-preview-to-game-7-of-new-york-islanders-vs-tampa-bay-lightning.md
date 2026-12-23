@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs Match Prediction- A Preview to Game 7 of New York Islanders vs Tampa Bay Lightning"
 date: 2021-06-24
-categories: [NHL, NFL, Predictions, Reviews]
+categories: [NHL, Predictions]
 ---
 The Islanders took Game 6 at Nassau Coliseum which could be their last game there if they don’t win in Game 7. They came back from a 2 nothing hole to win 3-2, 1 minute and 8 seconds into Overtime. The Barn erupted and showed their happiness by throwing beer cans and other things onto the ice. I have no clue why. It was a huge win for them and Barry Trotz faces Tampa Bay at Amalie Arena in Game 7 again. They fought hard and made an exceptional comeback. 
 

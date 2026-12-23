@@ -1,7 +1,7 @@
 ---
 title: "2023 NHL Playoffs 1st Rd. Preview- Rangers vs Devils"
 date: 2023-04-18
-categories: [NHL, NFL, Predictions, Reviews]
+categories: [NHL, Predictions]
 ---
 In the 1st game of Tuesday, the Rangers visit Prudential Center and the Devils. After a horrific season last year, the Devils turned the tables and finished 2nd in the Metropolitan division this season. The Rangers on the other hand are back in the playoffs and will be looking to go even further this time in. We should be in for a thriller of a series between two division rivals. 
 

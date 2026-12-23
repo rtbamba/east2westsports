@@ -1,7 +1,7 @@
 ---
 title: "2023 NHL Stanley Cup Final Preview- Panthers take down Golden Knights in 6"
 date: 2023-06-03
-categories: [NHL, Predictions, Reviews]
+categories: [NHL, Predictions]
 ---
 The much awaited Stanley Cup Final commences on the 1st Saturday in June from America’s Playground, Las Vegas. We’ve had to wait a long time but the show has arrived. The Panthers made it to the Final in fashion as they swept the Metropolitan Division Leaders while the Golden Knights shut out the Stars in a Game 6 blowout. Matthew Tkachuk of Florida netted 3 game winning goals for the Cats in that Hurricanes series while netminder Adin Hill of the Knights recorded two shutouts in that series vs Dallas. I expect a really close and tight series between the Panthers and the Golden Knights. 
 

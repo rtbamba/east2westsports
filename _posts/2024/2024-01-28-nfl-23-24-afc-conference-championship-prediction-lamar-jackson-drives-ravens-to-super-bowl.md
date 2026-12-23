@@ -1,7 +1,7 @@
 ---
 title: "NFL 23-24 AFC Conference Championship Prediction- Lamar Jackson drives Ravens to Super Bowl"
 date: 2024-01-28
-categories: [NFL, Predictions, Performances]
+categories: [NFL, Predictions]
 ---
  We were privileged to see an outstanding quarterback duel last week but the Conference Championship one could be better. Patrick Mahomes flexed his credentials last week against Buffalo but he plays the probable MVP in Lamar Jackson who is leading these sharp Baltimore Ravens. There’ll be fireworks between these players and we’ll see which team will head to the Super Bowl in Las Vegas. 
 

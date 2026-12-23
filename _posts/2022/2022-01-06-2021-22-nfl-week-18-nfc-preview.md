@@ -1,7 +1,7 @@
 ---
 title: "2021-22 NFL Week 18 NFC Preview"
 date: 2022-01-06
-categories: [NFL, Predictions, Reviews, Performances]
+categories: [NFL, Predictions]
 ---
 The NFC Wild Card race is pretty much down to two teams in the 49ers and Saints heading into Week 18. A win for the 49ers would send them to the playoffs but a San Fran loss and a New Orleans win would send Sean Payton’s team to the postseason yet again. There is only one spot left and I’m sure both these teams would like to play some extra football. 
 

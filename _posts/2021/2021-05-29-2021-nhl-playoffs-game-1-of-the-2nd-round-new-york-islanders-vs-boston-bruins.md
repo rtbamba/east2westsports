@@ -1,7 +1,7 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 2nd Round- New York Islanders vs Boston Bruins"
 date: 2021-05-29
-categories: [NHL, NFL, Predictions]
+categories: [NHL]
 ---
 The 1st game of the 2nd Round kicks off from TD Garden, Boston on Saturday at 8:00 PM EST. The New York Islanders visit the Boston Bruins in the East Division matchup. Boston defeated the Washington Capitals in 5 games while the 4th seeded Isles prevailed over the top seeded Pittsburgh Penguins in 6 games. The goalies for both hockey teams were super as Ilya Sorokin of New York went 4-0 in his 4 starts against Sidney Crosby while Tuukka Rask went 4-1 in 5 starts against the Great 8 Alex Ovechkin. This series will be really fun and I’m guessing every game will be close.
 

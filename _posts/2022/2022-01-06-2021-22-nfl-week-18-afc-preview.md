@@ -1,7 +1,7 @@
 ---
 title: "2021-22 NFL Week 18 AFC Preview"
 date: 2022-01-06
-categories: [NFL, Predictions, Reviews, Performances]
+categories: [NFL, Predictions]
 ---
 The NFL season is on fire till now and the last week before the playoffs could bring surprises. There is a conference unclaimed, two playoff spots empty, and one division still up for grabs in the AFC. Week 18 could get interesting so get buckled for a great finale to the regular season. 
 

@@ -1,7 +1,7 @@
 ---
 title: "2023 NHL Playoffs 1st Rd. Preview- Islanders vs Hurricanes"
 date: 2023-04-17
-categories: [NHL, NFL, Predictions, Reviews]
+categories: [NHL, Predictions]
 ---
 To kick off the 2023 Stanley Cup Playoffs, the New York Islanders visit North Carolina and play the Hurricanes. The Canes clinched the division last week and now have the advantage of home ice while the Isles narrowly got the wild card spot for the Eastern conference with some help from the Pens. Game 1 begins on Monday at PNC Arena in Raleigh, NC. 
 

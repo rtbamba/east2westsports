@@ -1,7 +1,7 @@
 ---
 title: "NFL 2026-27 Season Preview- A potential All-Texas Super Bowl?"
 date: 2026-09-03
-categories: [NFL, Predictions, Reviews]
+categories: [NFL, Predictions]
 ---
  There are many professional sports to watch across the globe, but none of them compare to the excitement of watching the NFL. Football season brings packed Sundays of nonstop football, fantasy football, and a never-ending carousel of storylines revolving around the 32 teams. Every team wants to make it into the playoffs, but at the end of the day, there are winners and losers. Football has an 18-week schedule so every game matters, and there is tension in every one of them. The big question, though, is who will win the Super Bowl? 
 

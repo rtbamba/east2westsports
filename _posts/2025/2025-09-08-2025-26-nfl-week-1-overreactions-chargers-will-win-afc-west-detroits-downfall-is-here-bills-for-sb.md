@@ -1,7 +1,7 @@
 ---
 title: "NFL Week 1 Overreactions- Chargers will win AFC West, Detroit’s Downfall is Here, Bills for SB"
 date: 2025-09-08
-categories: [NFL, Predictions, Reviews]
+categories: [NFL, Predictions]
 ---
 Week 1 of the highly anticipated 2025-26 NFL Season is in the books, and from the games across four days, there are many storylines to take away. At 1:00 PM on Sunday Afternoon, NFL RedZone was just about to kick off, and the excitement of tuning into it was unmatched to anything else. The hype and the action that the National Football League brings makes it the best sport in America, unquestionably. From the games spanning Thursday to Monday, there is a lot to talk about. 
 
