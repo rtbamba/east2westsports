@@ -1,0 +1,19 @@
+---
+title: "NFL NFC Conference  Championship Match Prediction - Tampa Bay  Buccaneers vs Green Bay Packers"
+date: 2021-01-20
+categories: 
+  - "nfl"
+  - "predictions"
+---
+
+The best two teams in the NFC square off in this Conference final game. The winner gets a trip to Raymond James Stadium in Tampa Bay, Florida for the 55th Super Bowl. Tom Brady vs Aaron Rodgers two of the best quarterbacks this season. Both teams have scored 30+ in their playoff games and we should be in for a lovely battle. The first of the two Conference games kicks off from Lambeau Field in Green Bay, Wisconisn.
+
+These last two playoff games Tom Brady has played flawless. No turnovers, just points on the board. Brady is one game away from the Super Bowl and is so close to another ring. Every year he ends up in the Super Bowl ( not last year ) whether or not the team changes. He is the difference maker to the Buccaneers and changed the total course of their future. His teammates have also helped him so much in this campaign. He got NFL star Antonio Brown (who most likely is going to miss this game due to a knee injury ) was a key piece of the team late in the season, Chris Godwin who has been used everywhere on the field, Rob Gronkowski, Brady’s teammate when he was on the Patriots has been a big red zone target, and the favorite receiver Mike Evans who takes the deep routes and will be a option 1 for Brady. This is the complete team that the Bucs now have with the arrival of Brady. Not only the offense is having a great season but the defense also. They played marvelous against the Saints with 4 takeaways( 3 picks and 1 fumble) which routed them to the win. They are up against one of the best offenses in the league with flashing players all around and they are going to have to play the same way they played against the Saints last week, faultless. This team has the home field advantage for the Super Bowl but they can’t lose like how the Vikings did in the Conference in 2018. This is probably the best season in the last decade for them and they can’t fail at this stage. 
+
+Oh man, Aaron Rodgers and his team are red hot right now !! The Packers are just bulldozing every team they play and are working so hard. But don’t forget, earlier in the season they lost to Tampa Bay by a stunning 38-10. Aaron Rodgers played horrendously that game with less than 200 yards and 2 interceptions. But that was then, these last few weeks for them have been so pleasant. They have evolved long lengths to become one of the most dangerous teams in this league. I expect a good passing game unlike the other meeting between these two teams. Rodgers has the amazing Davante Adams who has been a big target and should get a contested matchup in this game. The run should also get something going against this rock hard defensive front to weaken them and help Rodgers. I’m excited for this home game for the Packers in the Conference Final who are looking very scary. 
+
+I think the Green Bay Packers will win this NFC Conference Championship by the score of 31-27. The Packers are playing superb and are on a roll which is not going to stop in this game. As good as the Buccaneers are, I believe the defense will fall flat on its face and Tom Brady will get out beaten against Za'Darius Smith and the Packers defense. The defense has played significantly better as the regular season came to a close. Both teams deserve to be at this stage and it should be a great game in this interesting Conference Final Weekend. 
+
+The Super Bowl is within grasp and it all comes down to this, the Tampa Bay Buccaneers vs the Green Bay Packers in the Conference Championship. Can Tom Brady and the Buccaneers win a third time on the road and go back to Tampa for the Super Bowl or will Aaron Rodgers and the Packers finally go to the Super Bowl as Rodger’s career comes to an end? It should be an exciting clash this Sunday afternoon from Wisconsin.
+
+THE END
