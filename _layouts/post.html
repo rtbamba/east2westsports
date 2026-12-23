@@ -1,6 +1,8 @@
 ---
 layout: default
 ---
+<div id="reading-progress" class="reading-progress"></div>
+
 {% assign words = content | number_of_words %}
 {% assign read_time = words | divided_by: 200 | plus: 1 %}
 
@@ -22,6 +24,9 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time>
       <span class="meta-dot">&middot;</span>
       <span>{{ read_time }} min read</span>
+      <button id="copy-link-btn" class="copy-link-btn" type="button" data-url="{{ page.url | absolute_url }}">
+        COPY LINK
+      </button>
     </div>
   </header>
 
