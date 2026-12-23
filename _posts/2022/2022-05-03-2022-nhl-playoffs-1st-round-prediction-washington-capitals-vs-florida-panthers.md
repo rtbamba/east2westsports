@@ -1,11 +1,10 @@
 ---
 title: "2022  NHL Playoffs 1st Round Prediction- Washington Capitals vs Florida Panthers"
 date: 2022-05-03
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 The President’s trophy winners host the Washington Capitals in the 1st round of the playoffs. The Panthers are coming in as huge favorites and why would they not be. They have a stacked lineup and are going to create a lot of problems for the Washington defense. The Caps have been the underdogs before so don’t count them out from beating the Panthers. This will be a hard fought series which kicks off Tuesday evening from the FLA Live Arena in Sunrise, Florida. 
 
  The Washington Capitals will have their hands full vs the Panthers but their team can beat Florida. Ovechkin is back and he’s going to play an important role on the power play. The Caps have to be careful in the defensive zone because Florida forecheck well and they create opportunities off turnovers. In this series, one of the Caps goalies has to step up. There is no room for error in the playoffs and the two goalies have to be sharp. Vanecek and Samsonov both will likely have the chance but one of them has to step up and become the number 1 for the playoffs. The player that I feel is going to change the complexion of this series for the Caps is Tom Wilson. He plays hard hockey and has shown he can be a goalscorer as well. I think he’ll be the game changer for the Caps. D.C plays the best team in the league and lets see how they do in this series. 

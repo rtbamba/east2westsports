@@ -1,11 +1,10 @@
 ---
 title: "NFL 2024-25 Prediction- Dolphins put up Hollywood performance in LA"
 date: 2024-11-08
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "predictions"
 ---
-
 Monday Night of Week 10 is a high powered matchup between the Miami Dolphins and the Los Angeles, two teams who need a win in this game. Miami’s team is in shambles right now as they’re 2-6 and their season is on the edge while the Rams are in the thick of it in the NFC West after a thrilling game winning 39 yard touchdown in overtime by Matthew Stafford to Demarcus Robinson. Both teams would love a win in this one and it should be a captivating finale to Week 10 of the NFL. 
 
  Is it too early to say it’s a lost season for Miami? They’re currently 2-6 in the league and third place in the AFC East. I’d imagine they’d need at least six to seven wins to make the playoffs out of their nine remaining games but looking at their schedule, it’s very possible. Their schedule after their visit to LA is pretty easy, they play the Raiders, Patriots, Packers, Jets, Texans, 49ers, Browns, and Jets. If they go 2-1 when they play Houston, Green Bay, San Fran, and win every other game, I give them decent chance to make it but they still have to execute. 

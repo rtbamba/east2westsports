@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- New York Islanders vs Pittsburgh Penguins"
 date: 2021-05-14
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 The best team against the worst team in the East Division, Sidney Crosby and the Pittsburgh Penguins face Mathew Barzal and the New York Islanders. Last NHL season which was in the bubble, the Isles made it to the Eastern Conference Final but lost. So far this season has been okay for them. The Penguins won back to back Stanley Cups in 2016 and 2017 and this year could be another trophy for them. At noon on Sunday from PPG Paints Arena, Game 1 of the 1st Round in this series kicks off. 
 
 The Islanders defense and goaltending has been super but they can’t find much offense. Varlamov has 7 shutouts which is the most in the league. Even their young rookie goalie; Ilya Sorokin has been really good. They have so many low scoring games because their D is so good and the offense barely has to do anything. Cal Clutterbuck has been really good and so have all the defensemen. Going into the playoffs against a very challenging team, Barry Trotz will have to tell his forwards to play better and put more force on the opposition. They have to try to stay in the attacking third of the ice for long periods. This hockey team shouldn’t look far right now but put all their focus into this series and try to get through this one first. It would be an absolute stunner if the Islanders manage to beat Pittsburgh.

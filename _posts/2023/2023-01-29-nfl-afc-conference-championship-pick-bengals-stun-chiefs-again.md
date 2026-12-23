@@ -1,11 +1,10 @@
 ---
 title: "NFL AFC Conference Championship Pick- Bengals stun Chiefs again"
 date: 2023-01-29
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
  It’s a rematch of last year’s AFC Championship between the Bengals and the Chiefs. The Bengals crushed the Bills in snowy Buffalo while the Chiefs narrowly won against the Jags. Two giants of the AFC clash together at Arrowhead stadium and it should be an excellent game between Mahomes and Burrow. 
 
  The Bengals are coming to Kansas City in great form as they just took apart Josh Allen’s team last week. They got off to a hot start by scoring 14 in the 1st quarter and set the tone for the entire game. They never looked under pressure and were just so cool in that match. One thing that I expect from Cincinnati is that they'll blitz a lot at the beginning. They’re definitely going to test Mahomes’s movement and his mobility. The defense was marvelous against the Bills and now they go up against another star quarterback. I want the Bengals to run the ball a lot in this game and give it to Mixon. We’ve seen their passing game and now I want to see more of the ground game. What impresses me the most is how well they could play even without their star offensive tackles. Burrow was only sacked once and he crushed the defense. This Cincinnati Bengals team looks threatening and they look like real contenders to go back to the Super Bowl.

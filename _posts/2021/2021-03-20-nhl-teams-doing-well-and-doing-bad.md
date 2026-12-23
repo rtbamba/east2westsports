@@ -1,11 +1,10 @@
 ---
 title: "NHL Team Performances"
 date: 2021-03-20
-categories: 
+categories: [NHL, NFL, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 Some teams in the NHL are looking red-hot right now so I’m going to tell more about them. As many of you probably now, the NHL has shortened the season to 56 games because of the pandemic so we are about halfway through this season. We can already see some teams moving on to the playoffs but upsets could occur and the whole division could shift. This is the time of the season when you want your players to be healthy and fit so you don’t have a late collapse. I’m going to tell you some teams which have slowed down after their quick start and the teams who are starting to find their rhythm. 
 
 Toronto Maple Leafs: This team has just fallen, I am stunned at their recent form. They are on a 3 game losing streak and even though they’re first, the Oilers and Jets are getting close to taking command of the division. They had a flying start to the season with Auston Matthews being the center of it but they have suddenly just dropped down. The whole North division except the Senators are within 7 points of the Leafs so if they want a playoff spot, they have to start winning like they used to do. 

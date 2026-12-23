@@ -1,11 +1,10 @@
 ---
 title: "NFL Week 2 Recap- Packers are Legit, Bye-Bye Bengals, and Chiefs lose Revenge game"
 date: 2025-09-17
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "review"
 ---
-
 In a flash, two weeks of the NFL season have passed and there is plenty to dissect. The biggest talking points of Week 2 include the Chiefs falling in a Super Bowl rematch, the Packers proving their might in a dismantling of the Commanders, Cincinnati’s Joe Burrow getting hurt and a high-scoring thriller between the Giants and the Cowboys. From 40-point performances by teams to quarterbacks getting hurt, Week 2 had an impressive array of action.
 
 The Green Bay Packers began Week 2 with a bang and on Thursday Night Football, they were dominant against a Jayden Daniels-led Commanders. The Packers were brilliant all night long and they never really let Washington off the hook. The Commanders were out-yarded 404 to 230; they only averaged a putrid 3.5 yards per play compared to the Packers’ 6.4 and they allowed four [sacks](https://www.espn.com/nfl/matchup/_/gameId/401772936). Throughout the game, I did not like the play calls by Kliff Kingsbury, the offensive coordinator, as the Commanders would run the ball too much on early downs or throw checkdowns. The Packers shut down the run game early on and the only way to move the ball was through the passing game. Washington found themselves in third downs too much and that is not a recipe for success. Green Bay was all over the offensive line and it was a sluggish performance by Daniels’ offense. Micah Parsons caused the o-line lots of trouble and he led the Packers with three QB hits in another excellent [display](https://www.espn.com/nfl/boxscore/_/gameId/401772936). On the other end, Jordan Love led his team beautifully and the biggest contrast so far from him last year is the turnovers. Last season, Love had at least a pick in each of the first eight games he played, but this year, he has not thrown [any](https://www.espn.com/nfl/matchup/_/gameId/401772936). Love is so smooth with throwing the football and when turnovers do not plague him, he is one of the league’s best. The Packers look the best in the NFC North up to this point and with the combination of their fierce defense and effective offense, they have risen to be one of the top favorites for the Super Bowl.

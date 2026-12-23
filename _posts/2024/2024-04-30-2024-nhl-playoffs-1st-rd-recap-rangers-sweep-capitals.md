@@ -1,11 +1,10 @@
 ---
 title: "2024 NHL Playoffs 1st Rd Recap- Rangers sweep Capitals"
 date: 2024-04-30
-categories: 
+categories: [NHL, NFL, Reviews]
   - "nhl"
   - "review"
 ---
-
 The 1st series of the NHL playoffs are complete and it was the best team in hockey, the Rangers, who swept the Capitals who were the lowest ranked of the 16 teams coming into the postseason. I didn’t think this series was very competitive and the Rangers walked through the Caps. Special teams played a huge part in this quick series and New York was significantly better than Washington with the man up or man down. Heading into the 2nd round, the Rangers will get plenty of rest as their chase for the Stanley Cup continues. 
 
  This was one of the worst playoff performances by the Caps and not a good showing by their team. I feel like we’re getting to the point now where it feels that the Caps need a full rebuild. After Ovechkin achieves Gretzky’s record, if he does, I believe that the Caps will restart completely because they have a lot of old players. Since their Cup win in 2018 against Vegas, they haven’t won a playoff series which is not a good look. In this series, their power play was poor and so was their penalty kill. In 17 attempts with the man up, they only scored twice but they also gave up two short handed goals (NHL.com). Power plays should bring momentum but for Washington, it was the opposite. They couldn’t get solid zone time and never had sustained pressure on the power play. They weren’t really threatening and even though the games were close, it didn’t feel that way. The Caps only scored 7 goals over the 4 games, an average of only 1.75 goals a game. If you don’t score goals in the playoffs or against the top teams, it’s hard to win and makes it extremely tough on the defense. Charlie Lindgren, the reason they made the playoffs, was mediocre in this series. He didn’t give up any loose goals but I felt he could’ve made some bigger saves. Bobrovsky propelled the Panthers to victory because he made some world class saves, saves he wasn’t expected to make. Lindgren didn’t really have those moments and while it wasn’t his fault, I felt he could’ve been better. Washington faced a very tough team and their veterans couldn’t take down New York’s young stars. 

@@ -1,12 +1,11 @@
 ---
 title: "EPL Matchweek 11 Recap"
 date: 2022-10-19
-categories: 
+categories: [Premier League, Reviews, Performances]
   - "player-performances"
   - "premier-soccer"
   - "review"
 ---
-
 In America’s Premier League fan fest weekend, we had two big matches on Sunday. The Red Devils squared off against Eddie Howe’s Newcastle United while the champions City faced the Reds in the clash of titans. I think these two matches were important for the standing and team momentum.
 
  In the 9:00 slot, Man United played a big match at Old Trafford. I think there is much more to Newcastle than what meets the eye. They play a terrific fast counter attack and are a very resilient team.They box the penalty area and shorten the pitch. In this game, I think Newcastle got really unlucky in this match just because it felt like they had the better chances. They had some close set pieces including the one where Joelinton hit the woodwork twice. They had more space to attack and should put at least one in the net. I think the Devils lacked quality and they never really had that crisp touch in possession. They needed to supply Ronaldo and I think the wingers weren’t aggressive enough to challenge the defender. Antony definitely created some chances but Sancho wasn’t great and United didn’t have that good final play. They got in good situations but it looked like they didn’t know what to do in that scenario. For Newcastle, I think they’ll be happy with a draw as they are now in 6th place but for Erik Ten Hag’s team, they’ll think of this as a missed opportunity ahead of their Tottenham match on Wednesday evening. 

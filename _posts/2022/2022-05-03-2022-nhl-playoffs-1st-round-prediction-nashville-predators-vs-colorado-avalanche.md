@@ -1,11 +1,10 @@
 ---
 title: "2022 NHL Playoffs 1st Round Prediction- Nashville Predators vs Colorado Avalanche"
 date: 2022-05-03
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 In this Central Division matchup between the Preds and the Avs, we’ll have the privilege of watching the two best offensive defenseman. Roman Josi of Nashville has 95 points and is the frontrunner for the Norris trophy which goes to the best defenseman. Cale Makar of Colorado on the other hand has 86 points and has made some sparkling plays this year. My personal favorite is the goal in overtime where he went top cheddar on the backhand to beat Fleury in Chicago. 
 
  The Preds have had some great moments this year and some players really stood out to me. Rookie Tanner Jeannot is in his 1st year but he has looked like he has been in the league forever. He leads the NHL in fights and is pretty much the opposite of shy. He has two dozen goals and has the 3rd most goals on his team. I really like this guy and I think that he’ll be important if the Preds are going to win. One tough thing for the Predators is that Juuse Saros will be out for at least the 1st two games. It’s up to Dave Rittich to stop goals against a stacked Avs offense and limit their chances. I believe that the Preds have to not let MacKinnon run the show and stop the top line. It is hard to defend MacKinnon but they have to find a way. It’s a tough ask but the Nashville Predators could possibly beat the 2nd best team in the league. 

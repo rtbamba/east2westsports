@@ -1,10 +1,9 @@
 ---
 title: "Challenges for the Houston Texans"
 date: 2020-12-24
-categories: 
+categories: [NFL]
   - "nfl"
 ---
-
 As many of you know, the Houston Texans are having a losing season with the 4-9 record. They just lost terribly to the Chicago Bears and before they lost to the Indianapolis Colts. They’ve had all sorts of bad luck this season. They lost DeAndre Hopkins, Will Fuller got suspended, had their Head Coach Bill O’ Brien fired, and they’ve had so many stinging injuries to make the team fall flat on the floor. 
 
 Their division has also been very competitive.

@@ -1,11 +1,10 @@
 ---
 title: "NHL Playoffs Game 1 of the 2nd Round- Tampa Bay Lightning vs Carolina Hurricanes"
 date: 2021-05-30
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 The Central Division’s final 2 teams face off against each other on a Sunday evening from PNC Arena in Raleigh, North Carolina. The 1st and 3rd seeds of the Central are the Carolina Hurricanes and the Tampa Bay Lightning. The Lightning beat the Florida Panthers in 6 games to reach here while the Canes also won in 6 games against the Nashville Predators. Carolina were 3-0 at home in front of their fans which made quite a bit of noise. Tampa Bay welcomed Nikita Kucherov and Steven Stamkos back from injury. These two have had a flying start to this year’s playoffs themselves and made others around them better. This series should be lots of fun as it kicks off Game 1 at 5:00 PM EST on Sunday. 
 
 Tampa Bay surprised me in that series. I did not believe Kucherov and Stamkos could play that well but I was totally wrong. Their power play was terrifying to play against and scored almost every time. Kucherov leads the players with most points in the playoffs till now. He has 3 goals and 8 assists in 6 games which is 11 points. I thought he would be rusty since he had a long injury but seems as good as new now. That top line kept on shifting how to score. One time Kucherov would one timer it and another time he would fake one timer and pass to an easy tip-in for Alex Killorn or Brayden Point. They are so unpredictable which makes them so good on the ice rink. I believe they are a team made to go deep into the postseason again. 

@@ -1,11 +1,10 @@
 ---
 title: "NHL Team Performance- Pittsburgh Penguins"
 date: 2021-03-26
-categories: 
+categories: [NHL, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 The Penguins are in the 3rd place in the East right now but have had setbacks due to a lot of injuries. It is kind of annoying when an important win gets shadowed by an injury/injuries. The Pens have got a lot of those this season.
 
 Right now their injury list isn’t that bad as it used to be but Evegeni Malkin, Jason Zucker, Kasperi Kapanen, and Brandon Tanev, their four important players, are out of action due to injuries. Tanev is really good on the penalty kill and is a great player and could be available for Pittsburgh soon which will be superior for Mike Sullivan, the head coach of the Penguins. Zucker, their Minnesota Wild pickup will not be coming back any time soon which is not ideal for this team. Third, Kapanen who got injured on that Wednesday Night game against Buffalo was playing well in the last couple games. This injury is another game when an important win got rejected by an injury. Lastly, Malkin is a tough player to lose. He is an experienced NHL player and has led the Penguins to many Stanley Cup championships. Hopefully they can get him back soon as this East division is getting tight. These four players out of their 6 still on some sort of injury are players which affect the way this hockey team plays.

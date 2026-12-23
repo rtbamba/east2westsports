@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 27 Match Prediction- Manchester City vs Manchester United"
 date: 2021-03-06
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 It’s Manchester Derby Weekend from Etihad Stadium in Manchester City! These two teams have played 184 times in all competitions with United winning 76 of them, losing 55, and tying 53. We have watched some great ones which change in a blink and have plenty of action. In the last couple Premier League meetings, United have played really well but City in other competitions have beaten United many times. The top 2 teams of the league go head to head on a late Sunday morning. Fans in these big games have such a delightful impact on the home team and make it tough for the away side but that won’t apply to this game as fans can’t come because of COVID-19 restrictions but it will still be a very enjoyable game.
 
 Manchester United haven’t scored a goal since February 21st when Bruno Fernandes scored a penalty in the 75th minute which means they haven’t scored a goal in 2 Premier League games. Other teams are closing in on United so the Red Devils will have to make some magic to beat City who are playing magnificently right now. Ole Gunnar Solskjær’s team has to play better to stand a chance against City. The defense has to be polished because like I’ve said many times before, City take full advantage of their opponents mistakes. Pretty much the only way to stop City is scoring goals. No matter how good the other team’s defenses are, they will find a way to crack their shell so United needs to score, score, and score. They have plenty of players to produce goals but they are not as clinical in shooting now and have not generated enough chances. This game, they can’t let City take all the possession and attack but have to create their own too. United stand a chance against this team if they clean up themselves and can start scoring goals again. 

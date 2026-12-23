@@ -1,14 +1,13 @@
 ---
 title: "NFL AFC Wild Card Match Prediction- Indianapolis Colts vs Buffalo Bills"
 date: 2021-01-04
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 tags: 
   - "indianapolis-colts-vs-buffalo-bills"
   - "wild-card-predictions"
 ---
-
 The Wild Card weekend kicks off with this classic. The Buffalo Bills against the Indianapolis Colts. The Bills just came out of a 56-26 crazy win against the Miami Dolphins and stole the show in that game. Isiah McKenzie had a breakout game with 3 touchdowns, two receiving and a 84 yard punt return touchdown. Indianapolis clinched the playoffs with a 28-14 win against the Jaguars at home.
 
 Their running back Jonathon Taylor broke out for 253 rushing yards and two touchdowns to add on to that. He was the main man in that game and totaled an insane amount of yards. I'm interested to see how the Bill's offense responds to the fantastic Colt's defense. Buffalo had an outstanding season, especially Josh Allen. He can do anything including running the ball, his passing accuracy has increased significantly since last season. He also got a new player named Stefon Diggs and Diggs has been his favorite target this year. This season is probably the best of his career because of the skills he improved during the break. The wide receivers have also helped Allen immensely in his success. They have different useful skills like Diggs is the deep ball man, Cole Beasley is having a spectacular year and is the person on 3rd downs and short plays. Those are the two main receivers for them but Diggs is number one. A huge pro for the Bills would be if Beasley can get fine from his injury in time for the Wild Card game. It would be really great for them if they get him back because that Colt's defensive front is very strong and Allen will have to get the ball out quick. These things really matter for the Bills if they want to move on to the divisional round of the playoffs.

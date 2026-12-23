@@ -1,11 +1,10 @@
 ---
 title: "NFL Trades- AFC Loads Up, Wilson to Broncos, Watson to Browns,  Adams to Vegas"
 date: 2022-03-22
-categories: 
+categories: [NFL, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 The offseason has just begun in the NFL and we’ve already seen some blockbuster moves. From Tom Brady unretiring to Russell Wilson going to the AFC to the Chargers getting some special defensive players, this has turned out to be a very fun offseason already. 
 
  The 1st big move of the off-season was Russell Wilson going to the Denver Broncos (ESPN). I feel like the Broncos are looking to make the playoffs and after a few disappointing seasons, they feel they have their guy. For Jerry Jeudy and Courtland Sutton, this is better for their careers because of the fact Wilson is a great passer. They now have a strong quarterback and are going to play a big piece in the passing game. These Broncos gave up a lot but the organization must feel that they can win with him. 

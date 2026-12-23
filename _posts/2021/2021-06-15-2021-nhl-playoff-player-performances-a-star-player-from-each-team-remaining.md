@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoff Player Performances- A Star Player From Each Team Remaining"
 date: 2021-06-15
-categories: 
+categories: [NHL, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 There are 4 teams left in their quest for the Stanley Cup. 1 from Montreal, 1 from New York, 1 from Tampa Bay, and 1 from Las Vegas. There have been memorable plays, players, and teams this year. We’ve had a little bit of everything in this campaign. 1 player from each of the remaining 4 teams have stood out to me till now from each team. 
 
 I feel Mathew Barzal of the Islanders has picked up his game immensely from the Penguins series to the last few games of the Boston series and Game 1 of the Lightning series. At first, he wasn’t shooting and making things complicated but now he has gained confidence and has been making key plays. His speed makes it hard for the defenseman guarding him and he blazes through him. He is always in pursuit and is never slowly skating on the ice. He draws penalties, takes penalties, and scores goals.. In that series against the B’s, he was a giant part of their series win and will give Victor Hedman’s group a tough time.

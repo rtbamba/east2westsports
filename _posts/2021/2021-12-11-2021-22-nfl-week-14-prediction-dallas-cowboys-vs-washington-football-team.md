@@ -1,11 +1,10 @@
 ---
 title: "2021-22 NFL Week 14 Prediction- Dallas Cowboys vs Washington Football Team"
 date: 2021-12-11
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 In a big NFC East Showdown, Dak Prescott and the Cowboys visit Taylor Heinicke and the Washington Football Team at FedEx Field. The WFT surprisingly have the longest win streak in the NFC currently. In this span, they have beaten Tom Brady, Cam Newton, Russell Wilson, and Derek Carr. They face another big test against Dak Prescott’s team. 
 
  The Cowboys haven’t looked particularly good in the last 3 games and that is why they are 1-2 in the last three. They started the season amazing but have just sat down a little bit. Mike McCarthy might be without his 1st and 2nd string running backs for this game as Tony Pollard and Ezekiel Elliot are battling injuries. They are both game-time decisions and are questionable. This is a major blow to the Cowboy’s run game which has had a pretty good year. Dak might not have his top two running backs so will have to be on the dot with his passes. He’s missed some easy throws as of late and is going to have to be better. The Cowboys lost both games against Washington last season but the last time Prescott played at FedEx Field, he won 31-21.

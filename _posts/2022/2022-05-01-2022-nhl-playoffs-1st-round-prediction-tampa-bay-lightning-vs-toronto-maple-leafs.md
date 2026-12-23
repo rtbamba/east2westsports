@@ -1,11 +1,10 @@
 ---
 title: "2022 NHL Playoffs 1st Round Prediction- Tampa Bay Lightning vs Toronto Maple Leafs"
 date: 2022-05-01
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 This Lightning vs Maple Leafs series has the potential to be the best of the first round. Two teams who finished with a lot of points play each other in what should be a fun series to watch. Auston Matthews has been the best goalscorer while Steven Stamkos still is producing at the age of 31. This series kicks off at 7:30 PM on Monday from Scotiabank Arena in Toronto. 
 
  The Lightning look really strong and they’ll only get stronger in the playoffs. Vasilevski becomes better in the playoffs and he’ll be really hard to beat. For the Lightning, they have to play hard hockey and push Toronto backwards. They have guys who bring physicality and can hurt the Leafs. They’ll have a full complement of players including Stamkos who has 106 points this season. Kucherov, Hedman, Point, and Stamkos will make life tough for this Maple Leafs defense. I feel that the Lightning have to be disciplined in this series. The Leafs have the best power play so taking fewer penalties is probably a good idea for Tampa. Another thing Tampa has to do is keep the Leafs top line in check. They have to limit the amount of chances Marner, Matthews, and Bunting get. Can Tampa Bay win this series and get a step closer to winning their third straight Cup? 

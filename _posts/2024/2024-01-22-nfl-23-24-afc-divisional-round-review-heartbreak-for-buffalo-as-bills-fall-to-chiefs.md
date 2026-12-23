@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 AFC Divisional Round Review- Heartbreak for Buffalo as Bills fall to Chiefs"
 date: 2024-01-22
-categories: 
+categories: [NFL, Reviews]
   - "nfl"
   - "review"
 ---
-
  It was another Bills vs Chiefs playoff game and this one was a classic which went down to the final kick. It was a seesaw game between these two great football teams and another outstanding quarterback duel. It went down to the wire and the Chiefs won because of a late missed field goal attempt by Tyler Bass in the howling Buffalo wind. The Bills fell at the hands of the Chiefs once again and Kansas City will travel to Baltimore next weekend to face the top seed Ravens. 
 
  Every time we seem to count out the Chiefs, they put up a performance like this on the biggest stage. People said all week, myself included, that it’s Mahomes’ 1st road playoff game and being away from Arrowhead will be their downfall but Kansas City played a stellar game at Highmark Stadium. Even without all the weapons they had in previous years, this team hits a new gear in the playoffs and they’ll play in a 6th consecutive AFC Championship game. It’s not the flashy Chiefs but they’ve adopted a new DNA and now they can run the football along with shutting the opponent down on defense. Pacheco had 97 rushing yards and a touchdown on 15 attempts which shows you that the Chiefs are really committed to running the ball. It used to be the Kelce and Hill exhibition but they play like a complete team now and they’re more well rounded. They hung in the game and really locked down Buffalo in the 2nd half. The defense made some good plays and they were incredible in the 4th quarter. They play another mobile quarterback in Lamar Jackson and Steve Spagnuolo’s defense needs another strong performance. It was a thoroughly deserved win for Andy Reid’s team and they’ll be looking to get to the Super Bowl to defend their title.

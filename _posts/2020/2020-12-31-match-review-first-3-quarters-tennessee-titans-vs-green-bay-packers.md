@@ -1,11 +1,10 @@
 ---
 title: "Match Review first 3 Quarters-Tennessee Titans vs Green Bay Packers"
 date: 2020-12-31
-categories: 
+categories: [NFL, Reviews]
   - "nfl"
   - "review"
 ---
-
 In was a snowy night in Lambeau Field, Wisconsin and the Tennessee Titans visited the home of the Green Bay Packers. If the Titans won they would clinch the AFC South division thanks to the Indianapolis Colts loss. The Packers were just trying to maintain their top seed advantage over the New Orleans Saints. These two teams had been good all season and it was a good game between them. The Packers held the weather advantage in the snow and the Titans struggled that game. It was a fairly one-sided game on Sunday night.
 
 1st Half-

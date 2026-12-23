@@ -1,14 +1,13 @@
 ---
 title: "NFL NFC Wild Card Match Prediction- Tampa Bay Buccaneers vs Washington Football Team"
 date: 2021-01-05
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 tags: 
   - "tampa-bay-buccaneers-vs-washington-football-team"
   - "wild-card-predictions"
 ---
-
 This game at FedEx Field in Maryland might seem one sided but it is actually not.
 
 The Washington Football Team(WFT) have really proved over the course of this season that they are underdogs one shouldn't underestimate. They handed the Steelers their first loss of the season which led them to a 3 game losing slide and before that game they thrashed the Dallas Cowboys on Thanksgiving day by a score of 41-16. Alex Smith has proven himself worthy as they played much better with him as quarterback. They have a real challenge against the good defensive Tampa Bay. Quick passes will be the key for Smith because the Buccaneers defensive front is strong and quick and won't give him much time to sit back in the pocket. Instead, they will show no mercy and swallow him up for a sack. Alex Smith will have to produce the things for the offense because the run game will get them nowhere. It will be a football game which will push them to their longest lengths and test how far they can hold before breaking apart.

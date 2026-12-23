@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Playoff X Factors"
 date: 2024-01-12
-categories: 
+categories: [NFL, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 The NFL is filled with extremely talented players and that’s what makes this league so great. Each playoff team has lots of playmakers and that’s how games are won or lost. Matchups are big in the playoffs and we’ll see which stars show up in these 6 Wild Card games. 
 
  In the Browns vs Texans game, I feel that the receiver matchup is huge, Nico Collins vs Amari Cooper. They are clearly the best receivers on their respective teams and I believe that they’ll both need to have big games. Both Joe Flacco and C.J Stroud are passing quarterbacks and they have 2 strong receivers to throw to. Collins definitely has the harder defense to play against which makes it all the more important for him to exploit it. He was electrifying in Week 18 against the Colts and his 9 catches, 195 yards, and touchdown carried Houston to a huge win. I expect the Texans to be pass-heavy and Collins has to help out his rookie quarterback. Amari Cooper had a career day last time against Houston and he’ll want to replicate that performance. Flacco and him have built some good chemistry and they have to match the explosiveness of Houston’s offense. Cooper is the best player on the Browns offense and he has to be a leader in this game. Both of these receivers are superb and we’re in for a good battle. 

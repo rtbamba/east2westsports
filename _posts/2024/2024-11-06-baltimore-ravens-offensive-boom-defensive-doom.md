@@ -1,11 +1,10 @@
 ---
 title: "Baltimore Ravens: Offensive Boom; Defensive Doom"
 date: 2024-11-06
-categories: 
+categories: [NFL, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 The Baltimore Ravens are clearly a team that revolves around their quarterback. Lamar Jackson is the center of everything good they do and his brilliance has the Ravens 6-3. Derrick Henry and him have steamrolled oppositions together and have grown into one of the NFL’s fiercest duos. The way Henry and Jackson are playing, they could be fighting it out for the MVP and this combo has been an overarching factor to why the Ravens are 6-3. The Ravens play two key divisional games against Cincinnati and Pitssburgh in the coming weeks and it should be mostly smooth sailing if they get through those teams successfully. 
 
  The Baltimore Ravens are so good at running the football that it’s unbelievable. Derrick Henry has been out of this world and he’s back to his vintage self who plows defenders. Henry is a big man at  6’3” and 247 lbs. which all adds to his tough running. Through the nine games the Ravens have played, Henry has already elapsed the 1,000 rush yard mark, he’s averaging 6.3 yards a carry which is second in the league, he has the most rush attempts and the most rushing touchdowns at 11 (ESPN). These are mind boggling stats and Henry has been a huge piece along with Jackson. He’s such a powerful runner and it’s so hard to bring him down. Once he gets full steam, no defender in the league can stop him. He’s so physical and that fear factor that he brings adds a layer to the Ravens run game that they didn’t have last season. Jackson can still run options and he rushes himself which gives an unpredictability that defenses don’t know what is coming. I don’t see him slowing down and he’ll continue to dominate that rush attack. 

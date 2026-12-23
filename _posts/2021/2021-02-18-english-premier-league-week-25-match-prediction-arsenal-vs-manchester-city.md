@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 25 Match Prediction- Arsenal vs Manchester City"
 date: 2021-02-18
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 It's time for Arsenal vs Manchester City on a Sunday late morning in Week 25 of 38 of the Premier League. Both teams have been playing marvelously in their last 10 games and have moved up the table considerably. Manchester City holds the aces in the table with 53 points and a 15 game unbeaten run in the Premier League with the last loss coming against Tottenham. On the other hand, Arsenal started rough and there were some rumors that Arteta could get fired but they have improved so much since then which took them to the 10th place. It will be a challenging game for them.
 
 The Gunners scored 4 goals in 50 minutes vs Leeds United last Sunday which they maintained till the end to win 4-2. Their captain and striker Pierre-Emerick Aubameyang scored a hat trick in that win at home. This team has good quality and are a super team but have to use that on the field. They got midfielder Martin Ødegaard on loan from Real Madrid to boost up that midfield and he could sign permanently with Arsenal. Their defense has to be flawless vs Manchester City who feast on mistakes by the opposing team. They have an important task this weekend and if they can get at least 1 point vs this team it will be satisfactory for them. It would be a miracle if they could win and end City’s tremendous streak and take home 3 points. 

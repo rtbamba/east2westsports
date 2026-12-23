@@ -1,11 +1,10 @@
 ---
 title: "2021-22 Premier League Prediction- West Ham vs Liverpool"
 date: 2021-11-07
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 Both of these teams have been in incredible form and have been playing their hearts out. It’s 3rd place Liverpool against 4th place West Ham at London Stadium. Both of these teams have been able to score goals and get big results when needed. David Moyes and Jurgen Klopp have managed their clubs superbly and that’s why these two teams find themselves in the top of the league. I expect a goal contest in this one as both teams haven’t had a problem scoring goals. 
 
  Liverpool have simply been perfect so far. They have dominated their group in the Champions League and already clinched the knockout stages in the competition as they will get 1st place in the group no matter what happens in the remaining two games. Mo Salah has been absolutely unbelievable this season and has found a better version of himself. It is a joy watching him and he has been flawless this season. It seems that every time he gets the ball, he creates an opportunity out of nowhere. I think he has been the best in the world so far and Liverpool are where they are mostly because of him. Liverpool are going to look dangerous in this game and will really test West Ham. 

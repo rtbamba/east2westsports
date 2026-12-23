@@ -1,11 +1,10 @@
 ---
 title: "NHL Team Performances"
 date: 2022-01-28
-categories: 
+categories: [NHL, NFL, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 We’re a little past halfway of the season and I already see some Stanley Cup contenders in the mix. We’ve seen moments of brilliance and I think we’re going to have a really fun playoffs. 
 
  The team that is looking hottest right now is definitely the Colorado Avalanche. They are on an eight game winning streak and are unbeatable at home. Nazem Kadri is having himself a super year and is racking up the points. Cale Makar is having fun scoring goals and has more goals than a few really good forwards. The goaltending has been rock solid and both goalies are playing fantastic. Pavel Francouz and Darcy Kuemper are making huge saves and have only given up a total of 6 goals in the last five games. This team is taking control of the Central Division and this finally might be their year to win the Cup. 

@@ -1,11 +1,10 @@
 ---
 title: "2021-22 Premier League Prediction- Tottenham vs Man United"
 date: 2021-10-30
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 The 7th and 8th place teams will try to get back in shape from Tottenham Hotspur Stadium on Saturday afternoon. Man United got bulldozed by Liverpool on home turf last weekend which led to a lot of people asking questions about them. Ole Gunnar Solskjaer is under a lot of pressure and might get sacked if they don’t get the good results they need in the next few games. United looked disorganized and it just was a terrible day for them in front of the Stretford End and Sir Alex Ferguson. The Spurs lost a close one to West Ham on the road and didn’t really develop great chances. Both clubs are not doing great and each needs a big victory in this match.
 
  Man United did not put up a good performance at home last week. Conceding 5 goals in front of this famous venue is a big deal and considering this team’s talent, it is almost unreal. Solskjaer needs to win with his job on the line and get this team back into the top 5. Unfortunately for United, Paul Pogba got himself a red card with a clumsy and unnecessary challenge and will be serving out one of his 3 match ban which he got. Varane might return for United which is good news for their team. In this game, United have to play like a team and have to be on the same page with each other. I hope Sancho starts for the Red Devils because even though he is not playing great, he has to adapt and once he does, he will be electrifying like he was at Borussia Dortmund. He is a great footballer and his career shouldn’t be spent on the bench. They have so much potential on their XI but haven’t been able to unlock it yet. 

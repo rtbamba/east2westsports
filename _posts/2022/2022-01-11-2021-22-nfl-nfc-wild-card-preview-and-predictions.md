@@ -1,12 +1,11 @@
 ---
 title: "2022 NFC Wild Card Predictions- Bucs crush Philly, Niners stun Cowboys, Rams win in 0T thriller"
 date: 2022-01-11
-categories: 
+categories: [NFL, Predictions, Reviews, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 The NFC was pretty much set before Week 18 but one major game changed some things. With the 49ers beating the Rams, the Niners clinched a playoff spot and made it harder for Sean McVay’s team. If the Rams won, they would have clinched the 2nd seed and played the Eagles but since they lost, they dropped to the 4th seed and will now play the Arizona Cardinals. The Cards are a team they know well and it’s not fun to play a division team in the playoffs. That was the only change to the NFC playoff picture.
 
  The 1st NFC game is the Philadelphia Eagles vs Tom Brady’s Buccaneers. The Bucs were given a big boost by the Rams loss and now play a team they’ve played before. In my opinion the Tampa Bay Buccaneers will beat Philly 34-18. Tom Brady even without Antonio Brown and Chris Godwin is such a good quarterback. Against the Panthers, he used what he had in Gronkowski and Evans. I don’t believe the Eagles will be able to stop this Tampa Bay team which is on fire. For Jalen Hurts on the Eagles side, he’s going to have to play his best to beat the Bucs defense. He can use his legs, his running backs, and use his receivers to hopefully get some offense. The Eagles keep on getting better but I don’t think they can match the reigning Super Bowl Champs at Raymond James Stadium. This game will be televised on FOX. 

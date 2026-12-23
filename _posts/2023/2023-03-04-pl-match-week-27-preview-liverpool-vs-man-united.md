@@ -1,11 +1,10 @@
 ---
 title: "PL Match week 27 Preview- Liverpool vs Man United"
 date: 2023-03-04
-categories: 
+categories: [Premier League, Predictions, Reviews]
   - "predictions"
   - "premier-soccer"
 ---
-
 Two of the big six Premier League clubs face off for the second and last time in the season. Liverpool have had a very mediocre year and it has not been up to their standards while Manchester United have been playing some of their best football. It’s always an entertaining match between these two rivals and it’s a big test for Liverpool at Anfield. 
 
  Ten Hag’s team finally have that formidable feel about them. I remember very clearly that last season, they lost 9-0 on aggregate to the Reds last year and this club was in shambles. The turnaround has been incredible and now they are 3rd in the EPL, have won the Carabao Cup, are in the FA Cup quarter finals, and in the Round of 16 in the Europa League. I’ve been really impressed with Alejandro Garnacho recently because of the difference he’s made. He is blossoming into a first team winger and is a super sub. He is not afraid to attack defenses and he will cause all sorts of problems to Trent Alexander- Arnold who is not known for his defensive work. Ten Hag has brought out the best from his players and I would’ve not recognized this team a year back. I love their defense now which finally has stability and they are under less risk. The Red Devils have to defend set pieces well against Klopp's side and cannot let Liverpool go on the counter attack. Even though United have more points than Liverpool, they can’t underestimate Salah’s team who are very capable of pulling off the upset. 

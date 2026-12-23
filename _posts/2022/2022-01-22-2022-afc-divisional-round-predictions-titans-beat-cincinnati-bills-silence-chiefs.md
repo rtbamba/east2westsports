@@ -1,12 +1,11 @@
 ---
 title: "2022 AFC Divisional Round Predictions- Titans beat Cincinnati, Bills silence Chiefs"
 date: 2022-01-22
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 After an exciting Wild Card Weekend in the AFC, the Bengals, Titans, Chiefs, and Bills are through to the Divisional Round. The Bengals edged out Las Vegas while the Bills and Chiefs both crushed their opponents. The action begins Saturday afternoon and concludes Sunday evening.
 
  To begin the Divisional Round, the Bengals visit the Tennessee Titans who had a bye week and didn’t have to play the Wild Card Round. Cincinnati held on to win against the Raiders who got a bit unlucky with the bad call by the refs right before halftime. I think Joe Burrow played pretty well for his 1st playoff game in his career. Nerves can affect young quarterbacks like we saw with Kyler Murray but Burrow did what he needed to do to get the win. Ja’Marr Chase had another outstanding game as he and Burrow continue to show that chemistry. A player who had a surprisingly good game for Cincy was tight end C.J Uzomah. He had a touchdown and averaged about 11 yards per catch. If Burrow and the Bengals continue to play like last week, they are going to make it tough for Mike Vrabel’s team. 

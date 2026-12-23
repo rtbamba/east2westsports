@@ -1,10 +1,9 @@
 ---
 title: "Preview to the 2021-22 Premier League season"
 date: 2021-08-02
-categories: 
+categories: [Premier League, Predictions, Reviews]
   - "premier-soccer"
 ---
-
 The start of the new Premier League season is less than two weeks away and it should be super exciting. The newly promoted teams from the EFL Championship league are Brentford, Watford, and Norwich City. It should be a blast of fun till the middle of next May. 
 
 Some new players in the league are big names in the soccer world like Raphael Varane from France who used to play for Real Madrid until Man United signed him this summer. He is a fantastic defender and one United have needed for a long time. Him and Harry Maguire will be a consistent centre-back duo and will really solidify their defense as those two are flanked by Wan-Bissaka and Shaw. If they want to win a title this year or soon, they need a world class centre-back like Varane. Another player new to the league and is making his return to the Premier League is English right wing Jadon Sancho. He played for Man City for 2 years, then went to Dortmund for 4 years, and now comes to the other Manchester team. He will be a key part to the attacking for United and his skill will really come in handy. I’m sure he will be excited to come back to his home country England. These two players for United will make a big impact which could possibly win them the trophy. 

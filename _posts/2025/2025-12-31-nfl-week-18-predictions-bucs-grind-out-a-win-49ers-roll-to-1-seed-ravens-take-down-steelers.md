@@ -1,11 +1,10 @@
 ---
 title: "NFL Week 18 Predictions- Bucs grind out a win, 49ers roll to 1 seed, Ravens take down Steelers"
 date: 2025-12-31
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
  It is a new year, and that means playoff football is just around the corner. This late in the season, many games are meaningless, but this year, three games hold importance in the Week 18 slate of games. Two playoff spots are left, one in each conference, and the top seed in each conference is not determined yet. In the NFC South, the Panthers and Bucs have a head-to-head for the fourth seed, with the loser’s season over. On Saturday night, in perhaps the most enthralling matchup of the season, the Seahawks play the 49ers for the right to have a first-round bye and home-field advantage for the playoffs, with the loser dropping to the fifth seed. The AFC North also has a massive matchup between rivals, the Steelers and Ravens, in a win and in game for both these teams. These three games highlight the Week 18 games and should make this weekend of football incredible, with games both on Saturday and Sunday. 
 
  The first game of the weekend is the Panthers against the Buccaneers, and what is interesting about this game is that neither of these teams has a winning record, yet one of them will be in the playoffs. For years now, the NFC South has not been the cleanest of divisions, and that remains the case for this season. Bryce Young and the Panthers have shown glimpses of brilliance this year with wins against the Packers and Rams, but at the end of the day, they have not been consistent enough, as they have had losses against the Saints (x2), Cardinals, and extremely tight wins against bad teams like the Dolphins and Jets. The Bucs have also not looked good, and after starting the season 5-1, they are 1-7 in their last eight [games](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers). Baker Mayfield has not been great, and he has not had a quarterback rating above 75 since mid-[October](https://www.espn.com/nfl/player/gamelog/_/id/3052587/baker-mayfield). The Bucs are flailing, but they need to find their best football in this one. In no world are either of these teams legit contenders, but somehow, one of them will be hosting a playoff game next week. Both teams have lackluster offenses that are in the bottom half of the league in points scored and yards a game, so this game will be low-scoring and [physical](https://www.espn.com/nfl/stats/team). 

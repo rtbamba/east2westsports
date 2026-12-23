@@ -1,12 +1,11 @@
 ---
 title: "2021-22 NFL Week 18 NFC Preview"
 date: 2022-01-06
-categories: 
+categories: [NFL, Predictions, Reviews, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 The NFC Wild Card race is pretty much down to two teams in the 49ers and Saints heading into Week 18. A win for the 49ers would send them to the playoffs but a San Fran loss and a New Orleans win would send Sean Payton’s team to the postseason yet again. There is only one spot left and I’m sure both these teams would like to play some extra football. 
 
  The 49ers face a tough Rams team on Sunday and if they win, they’d guarantee themselves a playoff spot and could help the Cardinals clinch the division. Jimmy Garoppolo is not 100 % fit and that could mean Trey Lance starting for Kyle Shanahan. Lance, the rookie, played really well in the 9ers win against the Texans. Also, they ran the ball really well with Eli Mitchell in that ballgame. Both the run and pass game will have to be really good to beat a Rams team which is hot. 

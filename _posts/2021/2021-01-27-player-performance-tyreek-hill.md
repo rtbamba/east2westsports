@@ -1,11 +1,10 @@
 ---
 title: "NFL Player Performance- Tyreek Hill"
 date: 2021-01-27
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 One of the best, fastest, and awesomest wide receivers in the National Football League. The number one receiver from the Kansas City Chiefs, Tyreek Hill. He has 17 total touchdowns this season (15 receiving ones and 2 rushing ones), 123 rushing yards, and 1276 yards of catching. All these stats are eye-catching and are mind blowing either juking everyone one on the field after the catch or sprinting down the sidelines on a jet sweep rush.
 
 He is impossible to cover and that is why he is so dangerous when teams play against him. This is also quite possibly why the Buccaneers had the hardest time with him. About 1/10 of his receiving yards in the season came from this game and against a strong defense who have great cornerbacks and safeties. 

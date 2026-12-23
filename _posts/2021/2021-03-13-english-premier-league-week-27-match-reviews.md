@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 27 Match  Reviews"
 date: 2021-03-13
-categories: 
+categories: [Premier League, Reviews]
   - "premier-soccer"
   - "review"
 ---
-
 There were plenty of upsets this week and games which surprised me with the result. Some teams got huge wins while other teams failed to find energy. Here is the recap for these eye-grabbing games this Premier League Weekend.
 
 **Manchester Derby Man City vs Man United**\-  This game between two teams who are long standing rivals was quite exciting. It started when Anthony Martial won a penalty in the first 35 seconds when Gabriel Jesus fouled him. Ederson went the right way but Bruno Fernandes powered the ball through to give United a 1-0 lead in the 2nd minute of the game. City attacked well but couldn’t get strong shots to really test the young goalie Dean Henderson. In the 50th minute, United doubled their advantage. After Henderson caught the City free-kick, he threw the ball to Luke Shaw who sprinted into City territory. He passed to Rashford who then passed the ball back to Shaw. He megged Rodri on the shot as Ederson  was frozen and the ball rolled passed from him and into the back of the net. The Red Devils held City till the rest of the game and grabbed an extremely important win. City are still in 1st with 65 points but the gap is now 11 points as United are in 2nd with 54 points. 

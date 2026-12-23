@@ -1,12 +1,11 @@
 ---
 title: "2022 Premier League Week 29 Prediction- Manchester United vs Tottenham"
 date: 2022-03-12
-categories: 
+categories: [Premier League, Predictions, Performances]
   - "player-performances"
   - "predictions"
   - "premier-soccer"
 ---
-
 Another weekend of the Premier League rolls in and for both of these clubs, a win would be huge. Man United are slipping up and after their recent Derby loss, they have dropped 5th to an Arsenal team which is on fire. Tottenham are picking up pace and after two clean sheets and 9 combined goals in two games, they have got some flare back. Harry Kane and Son continue to be the greatest duo while their new January signing Kulusevski has been playing well. United will have to be at their best against Antonio Conte’s team at the Theatre of Dreams. 
 
  Tottenham have been scoring goals and Harry Kane is back in his goalscoring form. They have scored their opponents 9-0 in their last two games as Son and Kane have combined for five of them. Kulusevski has provided them with an extra attacking sense and his left foot has proved to be dangerous. For the Spurs, I feel they just have to play how they’ve been playing and really put United under the hood. What I really like about the Spurs is their ability to set players free with one pass. With the players they have, they stretch the field and use that to their advantage. This team is playing better lately and a win at Old Trafford could put them into the top 5. 

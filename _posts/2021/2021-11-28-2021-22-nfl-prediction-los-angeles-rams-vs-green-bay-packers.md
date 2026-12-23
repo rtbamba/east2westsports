@@ -1,11 +1,10 @@
 ---
 title: "2021-22 NFL Prediction- Los Angeles Rams vs Green Bay Packers"
 date: 2021-11-28
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
  In America’s Game of the Week, Matthew Stafford and his 7-3 Rams visit Aaron Rodgers and the Packers at Lambeau Field in Week 12. The Rams are coming off a bye week and need to regroup as they are on a two game losing streak. The Packs narrowly lost to Minnesota last week as Greg Joseph won the game for the Vikings 34-31. The passing game is going to be crucial as both clubs have amazing receivers. The Rams with Cooper Kupp who has the most receiving yards in the NFL and Davante Adams who is close behind in 3rd place. 
 
   The Rams failed to impress in the last game. They lost to the 49ers in a blowout loss who at the time were 3-5. Stafford threw 2 picks including a pick six and were 0/2 on 4th downs. The defense had one sack and couldn’t get any turnovers. Stafford has to be really good and has got to put points on the board. He has amazing players with him like Robert Woods, Odell Beckham Jr., and Cooper Kupp and has to use them in this football game. The Packers can score points so they have to match that with their offense. The defense also needs to perform well as they performed terrible at Levi’s Stadium in their last game. They can’t give up the big plays which can easily happen vs Green Bay. If they want to win the division and outrun Arizona, they need a win at Lambeau to show what they’re made of and if they are a strong playoff contender.

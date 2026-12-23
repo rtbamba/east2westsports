@@ -1,13 +1,12 @@
 ---
 title: "2021–22 Premier League Match Week 28 Prediction- Liverpool vs West Ham"
 date: 2022-03-03
-categories: 
+categories: [Premier League, Predictions, Reviews, Performances]
   - "player-performances"
   - "predictions"
   - "premier-soccer"
   - "review"
 ---
-
 To start another super weekend of the Premier League, West Ham visit Liverpool who are aiming to catch up with Man City. In the reverse fixture back in November, West Ham came out on top in a five goal thriller. But now, West Ham have to face a Liverpool team who has just won the Carabao Cup and are fairly fresh. David Moyes will have a lot to do as Luis Diaz, Mané, and Salah have really tested and torn apart defenses in the last few weeks. Just think of the game where Liverpool beat Leeds United 6-0. As Jurgen Klopp aims to close the gap on the champions, West Ham are fighting for European Football for next year. 
 
  West Ham are coming off a confidence building game in the EPL against a very strong Wolves defense and will think they can beat the Reds in Anfield. In that game, I thought Antonio played well and even though he didn’t score, his presence was felt. Also, West Ham pressed really well and didn’t let Wolves play out from the back. A lot of their chances came after turnovers and they didn’t give the Wolves too many chances. The Hammers were super dominant in the 1st half and even though they didn’t score in the first 45 minutes, they put a lot of pressure on Bruno Lage’s team. In this game, I feel like they need to have possession of the ball plenty and have to avoid getting pushed back by the Reds. Liverpool are dangerous on the counter attack so West Ham have to be precise when the ball is at their feet. It’s going to be a tough task at Anfield, but West Ham have shown resilience this season and won’t go down without a fight.

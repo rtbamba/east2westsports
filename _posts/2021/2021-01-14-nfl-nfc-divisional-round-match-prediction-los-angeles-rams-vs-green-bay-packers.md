@@ -1,14 +1,13 @@
 ---
 title: "NFL NFC Divisional Round     Match Prediction- Los Angeles Rams vs Green Bay Packers"
 date: 2021-01-14
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 tags: 
   - "nfl-divisional-round-match-predictions"
   - "rams-vs-packers"
 ---
-
 The Rams come to play against the Packers at Lambeau Field in this epic NFC Divisional round match. The first game of the Divisional round weekend starts with this beauty. The Rams just came out of an eye-catching win against the Seattle Seahawks. Their defense has been playing better football than the offense. They had a few injuries but it looks like Aaron Donald will play and either Jared Goff or John Wolford. The Packers on the other hand clinched the top seed in the NFC conference. They have been playing red hot and the Aaron Rodgers, Davante Adams combination is quite explosive. The best offense currently in the NFC faces against the best defense in the NFC.
 
 The Rams defense plays a very challenging Packers offense. They have two consecutive touchdowns in the previous two games along with a handful of sacks and good plays. Jalen Ramsey will most likely cover Davante Adams so that should be a good battle between those two and that defensive front is scary to play against. Aaron Donald leads the way and they also have some other great defensive ends. The Rams offense also had some cheers in the win against Seattle. They had a great run game against the Seahawks with Cam Akers having 176 total yards. Both of the Ram's quarterbacks are returning from injury so it would be ideal for the run to get going so the QB won't have to do much. Some games the run did exceptionally well but in others they played horridly and this one has to be a good one for Akers. Like I said in my previous Rams article, I want Cooper Kupp to have a better role because right now it is pretty much Robert Woods. Be creative with him because he is a great wide receiver and the Rams should put his talents into use. The Rams play a very good team and I expect a good overall performance from them in order to advance to the Conference Championship and not get eliminated.

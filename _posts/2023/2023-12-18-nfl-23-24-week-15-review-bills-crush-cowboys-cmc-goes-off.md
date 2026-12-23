@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 15 Review- Bills crush Cowboys, CMC goes off"
 date: 2023-12-18
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "review"
 ---
-
 Week 15 is over and the excitement for the playoffs is beginning. The wild card race is getting extremely tight and these last 3 weeks are going to be unpredictable. This week was headlined by the Bills stomping the Cowboys and by the 49ers who scored 45 on Arizona in an offensive outburst. On Saturday though, Jake Browning lead the Bengals to another win in the afternoon while in primetime, Jared Goff’s dominant Detroit Lions halted Denver’s momentum in a blowout win. From OT’S to a mostly empty Panthers stadium in rainy Carolina, this week had everything. 
 
  America’s Game of the Week was the Cowboys vs the Bills and it was a lights out performance by Buffalo. I saw a complete Bills team and I’ve never seen them run the ball so much and this effectively. James Cook was spectacular and he racked up 221 yards total yards over 27 touches. Josh Allen only attempted 15 passes and he threw for a minimal 94 yards so it really shows how good the ground game was against a very strong Dallas defense. They haven’t been able run the ball in years past and that was holding them back but if they can make the playoffs this year, they will be a very dangerous team to play against. On the Cowboys side, it was a rough loss but the biggest thing for them is not letting it carry into the next two weeks. The play Miami and Detroit back to back so they’ll need to be on their A game for those tough playoff atmosphere like game. The offense struggled as a whole and no one really got going for them. The run game is still struggling and they have to do different things with their running backs. If they get can them going on outsides tosses, screens, and jet sweeps I think it’ll give Dallas more variety so it’s not just Ceedee doing everything. Going to Miami next week is going to be really challenging so Dak needs to have a bounce back game against the 10-4 Dolphins. 

@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 28 Match Prediction- Arsenal vs Tottenham"
 date: 2021-03-14
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 We are all set for the North London Derby from Emirates Stadium between Arsenal and Tottenham. Two teams who are neighbors and developed a big rivalry when the Gunners moved close to Tottenham’s old stadium. Most recently, Arsenal tied to Burnley in what should have been a win but wasn’t. The Spurs on the other hand just came out of a great win against Crystal Palace when both Gareth Bale and Harry Kane scored a brace. This game should be an enjoyable watch.
 
 Tottenham are finally getting in their groove again, especially their player who is on loan from Real Madrid Gareth Bale. His first couple games when he returned to his former club he wasn’t like himself and did not play the best he possibly could but now he is showing improvement. He is getting assists, scoring goals, and is making the Spurs win again as they are on a 3 game winning streak. The duo of Kane and Son is now a trio with Bale added into this super group of players. It will be good for the whole team if Bale gets to start because his form right now is really amazing and he deserves to play. What I want from the Spurs this afternoon is midfielder attack. They already have a good front 3 but they need support. Lucas Moura, Dele Alli, and all those midfielders should be going forward to help Harry Kane & company. With consistent effort this team has the ability of being in top 4.

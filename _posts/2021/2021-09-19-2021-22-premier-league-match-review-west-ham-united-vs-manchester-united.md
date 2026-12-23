@@ -1,11 +1,10 @@
 ---
 title: "2021-22 Premier League Match Review- West Ham United vs Manchester United"
 date: 2021-09-19
-categories: 
+categories: [Premier League, Reviews]
   - "premier-soccer"
   - "review"
 ---
-
 Man United visited London Stadium today to play the Hammers in Matchweek 5 of the Premier League. The game was end to end and finished with stoppage time drama. 
 
 The first half started with Man United on the pedal. They dominated possession and had West Ham under the hood. West Ham had a few attacks but lacked that finishing touch without Mikhail Antonio who was serving a one match ban for the red card he got at St. Mary’s. Then, in the 30th minute, the gears shifted to West Ham’s favor as they broke the deadlock. Benrahma received a pass from Bowen and shot it. It took a deflection of Varane and De Gea could only watch the ball go into the net. That was a wake up call for United as they pressured West Ham for the next few minutes. Then in the 35th minute, the Red Devils equalized from the Portuguese pair. Fernandes floated a beautiful cross to Ronaldo who flicked it into the goal. Fabianski made a good first save but the rebound went straight two Ronaldo’s feet and he tapped the ball into the net with his left foot. Ronaldo now has 4 goals in his last 3 United appearances. The Hammers lead only lasted 5 minutes and the game was equal once again. That pretty much summarized the 1st half in London. 

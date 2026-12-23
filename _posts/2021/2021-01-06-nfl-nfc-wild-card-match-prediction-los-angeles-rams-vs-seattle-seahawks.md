@@ -1,14 +1,13 @@
 ---
 title: "NFL NFC Wild Card Match Prediction- Los Angeles Rams vs Seattle Seahawks"
 date: 2021-01-06
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 tags: 
   - "la-rams-vs-seattle-seahawks"
   - "nfl-wild-card-match-predictions"
 ---
-
 The Rams get a chance of redemption to win against the Seahawks. They lost in Week 16 and Jared Goff picked up his thumb injury in that game. They lost 20-9 and have another chance to beat their fellow team in the NFC West. A division Wild Card game in Seattle will decide who will win and move on. They are tied 1-1 in the series this year. So who will take the lead; Rams or the Seahawks?
 
 The Rams barely managed a win against the dangerous Cardinals with their backup quarterback. But the offense didn't do much. The defense did most of it. They had a 84 yard interception touchdown and a safety. The other points were field goals so the Rams defense pretty much did everything. The Seahawks offense is ruthless so the defense and the offense have to come out ready. Jared Goff might not play against them so their backup quarterback John Wolford has to be ready to attack. He has Cooper Kupp and speedy Robert Woods on his back. This rivalry wild card game is quite important and they should have a good overall team performance to win.

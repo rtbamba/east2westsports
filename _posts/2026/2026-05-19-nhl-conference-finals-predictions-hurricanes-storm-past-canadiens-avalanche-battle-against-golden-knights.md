@@ -1,11 +1,10 @@
 ---
 title: "NHL Conference Finals Predictions- Hurricanes storm past Canadiens, Avalanche battle against Golden Knights"
 date: 2026-05-19
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 From a field of 16 eager teams wanting to get their hands on the Stanley Cup, the playoffs have slimmed down to the final four. Three of the four divisional winners remain, and the teams remaining are the best of the best. In the East, the Hurricanes have stormed through the first two rounds, as they have not lost a game, but on the other hand, the Canadiens find themselves in the Conference Finals after winning two gutsy Game 7’s. In the Western Conference, it is the Golden Knights and the Avalanche squaring off in the playoffs, for the first time since 2021. They both won their divisions and it is a faceoff of the heavyweights in the West. 
 
  Starting off with the Eastern Conference Finals, the Canadiens and Hurricanes face each other for a spot in the Stanley Cup Final. My prediction for this series is that the Hurricanes will win the series 4-1, with Montreal’s only win coming in Game 3. Through two series, Montreal has played 14 games, which is almost double to the eight games Carolina has played. By the time the series will start on Thursday night, Carolina will have had 11 days of rest since the last game they played. The Canadiens have had two grueling series and they will not have enough gas to take down the best team in the East. Not only is Carolina well rested, they have shredded their opponents so far. They are perfect in the postseason and have only allowed 1.25 goals a game, displaying how spectacular Frederik Andersen has been in the [playoffs](https://www.nhl.com/stats/teams?reportType=season&seasonFrom=20252026&seasonTo=20252026&gameType=3&sort=a_goalsAgainstPerGame&page=0&pageSize=50). They are a shutdown defensive team, as they lead in goaltending and penalty [kill](https://www.nhl.com/stats/teams?reportType=season&seasonFrom=20252026&seasonTo=20252026&gameType=3&sort=a_goalsAgainstPerGame&page=0&pageSize=50). It is hard to break down the Canes and the Canadiens, while they won the series against the Sabres, showed a lot of flaws. Jakub Dobes, the Habs’ goalie, has been tremendous for the most part, but he has given up poor goals at times and has not been lights out like Andersen. The Hurricanes are a well-oiled machine and it is difficult to get past them. 

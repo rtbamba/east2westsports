@@ -1,11 +1,10 @@
 ---
 title: "2021-22 Premier League Review- Leicester City vs Man United"
 date: 2021-10-18
-categories: 
+categories: [Premier League, Reviews]
   - "premier-soccer"
   - "review"
 ---
-
 This game at King Power was another epic battle between Leicester City and Manchester United. It was a stressful match till the last whistle. Both teams had their good moments and minutes while also had some bad ones.
 
  In the 1st Half, United were under a bit of pressure from Leicester as their forwards didn’t let United play from the back. They really forced United to give the ball and the Devils were lucky they didn’t concede. Unfortunately for the Foxes, Mason Greenwood scored a cracker from about 5 yards outside the goalie box. He played   some passes with Fernandes and then took a touch onto his right foot. Schmeichel had no chance as the ball went to the far side post and went to the top of the net. It was a stunner from the United homegrown as he relieved some of the pressure. Leicester immediately came up with a response 12 minutes later. Iheanacho won the ball off another bad play by Maguire and passed to Tielemans. Straight away, he lobbed the ball with curve and dip so it was played into the corner. De Gea had no chance and it was an amazing chip by the man who scored the game winning goal that won Leicester the FA Cup. It ended 1-1 at the half. Considering their amazing play, they could have had a lead but had to settle for a draw at the half time.

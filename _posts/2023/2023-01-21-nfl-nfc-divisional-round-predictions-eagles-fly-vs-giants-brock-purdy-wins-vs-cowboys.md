@@ -1,12 +1,11 @@
 ---
 title: "NFL NFC Divisional Round Predictions- Eagles fly vs Giants, Brock Purdy wins vs Cowboys"
 date: 2023-01-21
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 The NFC games should be special and should be close. We get to watch an Eagles vs Giants division battle on Saturday Night and a rematch of last year’s Wild Card game between the Cowboys and the 49ers. It should be a breathtaking 2 games and I’m really looking forward to both of them.
 
 On Saturday Night from Lincoln Financial Field, the New York Giants visit the 1st seed Philadelphia Eagles in a playoff clash. The Eagles are coming off a bye week while the Giants fought their way to silence Minneapolis and beat the Vikings. The Giants are probably the playoff team I’m most impressed with so far. Saquon had a big game last week and had himself 2 touchdowns. Hodgins and Slayton also played well and totaled 12 receptions, 193 receiving yards, and a touchdown between the two of them. They stepped up in the receiver role and made some big plays against the Vikings defense. Daniel Jones was my star of the Wild Card Round. He threw for 301 yards, two touchdowns, and also ran for 78 yards. He was stellar and vision is what impressed me. He ran the ball when there was space and knew what to do when. He was composed and led this team to a thrilling victory at U.S. Bank Stadium. In the 1st meeting against the Eagles, Philly’s run game went wild. The defense has to do a really good job and hold the Eagles to as many field goals as possible. I’m not worried about how Jones will play but am keeping an eye out for the Giants defense. Is third time the charm for the Giants against the Eagles? The Eagles were the best team for most of the season but they haven’t been great in their last three weeks. Jalen Hurts wasn’t great against the Giants in Week 18 when NY was resting most of its starters and didn’t look like himself. If the Eagles can balance the run game and passing game, I think they’ll win this game. They have such talented players in all departments and they have to use all of them. I believe that the Eagles will win this game 30-24 in overtime. I feel like it’ll be close but the Eagles will just edge Brian Daboll’s team. They have more skilled players and even though Jalen Hurts is not 100%, the Eagles are better all around. This game is available to watch on FOX at 8:15 PM on Saturday.

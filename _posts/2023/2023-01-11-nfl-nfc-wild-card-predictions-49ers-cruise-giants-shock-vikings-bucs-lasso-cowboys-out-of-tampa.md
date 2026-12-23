@@ -1,12 +1,11 @@
 ---
 title: "NFL NFC Wild Card Predictions- 49ers cruise, Giants shock Vikings, Bucs lasso Cowboys out"
 date: 2023-01-11
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 Wild Card weekend is fast approaching and I’m going to look at the NFC side of it. Some highlights include Brock Purdy playing in his 1st career playoff game, Tom Brady facing Dak Prescott on MNF, and the Giants making it into the playoffs for the 1st time since the 2016-17 season. We get to watch a division battle, a football legend in Brady, and one of the best receivers to play, Justin Jefferson. It should be a cracking three games. 
 
  The 1st game of Wild Card Weekend is the Seahawks at Levi’s Stadium to face the 49ers. The Seahawks won in OT against the Rams and then the Lions helped them out by beating the Packers. Perhaps they got a little bit of help and luck and I think they thoroughly deserve it. When they look back at the Russell Wilson trade, they’ll think of it as a really good business deal. Geno Smith showed up and has played fantastic this season. We all probably didn’t think of the Seahawks as a playoff team after W    ilson but Seattle proved us wrong. They ran the ball really well with Kenneth Walker and did just enough this season. On the other side, I believe that the 49ers are the scariest team in the NFL. Their offense is on a whole other level and even their defense is one of the best in the league. Aiyuk, McCaffrey, Kittle, Samuel, and Purdy is their offense. This team is built to go far into the playoffs and will be a team to fear. I think the 49ers will win this game 27-13. They are on a 10 game winning streak and no one is better currently. They have the most versatile RB in the league, a do it all receiver, and a top 3 tight end. No one is stopping them, they will cruise past Pete Carroll’s team. 

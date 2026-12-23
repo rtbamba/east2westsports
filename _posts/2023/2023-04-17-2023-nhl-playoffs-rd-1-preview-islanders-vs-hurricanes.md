@@ -1,11 +1,10 @@
 ---
 title: "2023 NHL Playoffs 1st Rd. Preview- Islanders vs Hurricanes"
 date: 2023-04-17
-categories: 
+categories: [NHL, NFL, Predictions, Reviews]
   - "nhl"
   - "predictions"
 ---
-
 To kick off the 2023 Stanley Cup Playoffs, the New York Islanders visit North Carolina and play the Hurricanes. The Canes clinched the division last week and now have the advantage of home ice while the Isles narrowly got the wild card spot for the Eastern conference with some help from the Pens. Game 1 begins on Monday at PNC Arena in Raleigh, NC. 
 
  One good news the Islanders have is that Matt Barzal is expected to be back for Monday’s game. He’ll probably be limited and not get his usual ice time but I’m sure he’ll still be influential. It’s pretty obvious what I’m going to say next but I’m just putting it out there. The Islanders need goals. In a best of seven game series, Sorokin is not going to win them 4 games. He might win a couple but he’ll need help from his colleagues. Goals have been a problem this year for the Isles and they need to change that soon. If they can create chances and just be a lurking threat to the Canes netminder, it’ll quiet down the Caniacs and give the Isles more of a chance. How good the Islanders offense is going to determine this series for them. Playing the Canes in the 1st Round will be tough, but the New York Islanders have enough talent to pull off the upset. 

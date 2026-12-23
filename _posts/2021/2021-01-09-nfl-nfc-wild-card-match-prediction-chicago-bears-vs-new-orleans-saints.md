@@ -1,13 +1,12 @@
 ---
 title: "NFL NFC Wild Card Match Prediction- Chicago Bears vs New Orleans Saints"
 date: 2021-01-09
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nfl"
   - "predictions"
 tags: 
   - "nfl-lv-wildcard-predictions"
 ---
-
 The playoffs come to the Mercedes Benz Superdome in New Orleans, Louisiana. The Saints beat up the Carolina Panthers 33-7 in Week 17 but it didn't matter because the Green Bay Packers also won so they did not clinch the top seed in the NFC Conference. The Bears lost against the Packers but still managed to get a spot in the Wild Card as the Arizona Cardinals lost. It should be an exciting match in the Superdome.
 
 I am looking for in this game how the run game will play. These two team's defenses are spectacular. The Bears have two fantastic linebackers Roquan Smith and Khalil Mack. Roquan Smith is injured so that is really disappointing news for the Bears but they have the Pro Bowler Khalil Mack. They are up against Alvin Kamara who tallied 6 touchdowns and 172 yards in the Saints blowout win against the Vikings in Week 16. They are in for a game where they will have to work very hard to close down the quick and athletic Kamara. On the other side, the Saints have to stop David Montgomery. You might have not heard of him but he has been playing his best this season. He has totaled more than 100 yards per game in most of his last few games and has playing much better than usual. The Saints defense has great defensive ends and don't miss tackles. They are beasts and that is what makes their defense so scary to play. The run is against two very strong defenses so let's see if both Montgomery and Kamara will be able to get their motor running. If they can, it will make the game a lot easier for the QB's.

@@ -1,11 +1,10 @@
 ---
 title: "2021-22 Premier League Match Prediction- Liverpool vs Chelsea"
 date: 2021-08-26
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
  This is perhaps the best matchup of the week and it is between two epic clubs as in Liverpool and Chelsea. The Blues visit Anfield to play the Reds led by Mo. Salah and Virgil Van Dijk. Both teams are 2-0 and looking to become 3-0. For Chelsea, Lukaku had an amazing game and was a real thorn as Arsenal failed to contain him. Liverpool’s defense faces a big challenge against him and they have to slow him down if they want to win. 
 
  Chelsea have been spectacular till now but Liverpool is going to be their biggest test. Liverpool’s wingback Andy Robertson will most likely be back from injury and will be another player Chelsea should keep an eye on. Him and Alexander-Arnold deliver some of the best crosses in the world and Tuchel’s men have to shut that down. Mount and James also had a great game against the Gunners and had so much energy. Chelsea just have to play like last game, crisp, clinical, disciplined, coordinated, and energetic. Let’s just talk about Lukaku for a minute. He has all the skills that a soccer player needs. He is so accurate with his shots, can muscle his way through people, and head the ball as well as anyone. He is everything a soccer club needs in one package. He is going to be a superstar in this league, that’s for sure.

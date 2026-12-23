@@ -1,14 +1,13 @@
 ---
 title: "NFL AFC Wild Card Match Review(For 1st half)- Cleveland Browns vs Pittsburgh Steelers"
 date: 2021-01-13
-categories: 
+categories: [NFL, Reviews]
   - "nfl"
   - "review"
 tags: 
   - "browns-vs-steelers"
   - "nfl-wild-card-match-reviews"
 ---
-
 It was a very good game at Heinz Field in Pittsburgh. It was very one sided at the end of the first half but at the end of the game it was an eleven point difference. It was a very high scoring and a close game but the Cleveland Browns won it. If you have been following this season, this must be stunner out of your mind right now. Browns were the underdogs and faced a strong defense but somehow managed 48 points and 5 takeaways from the defense. They moved on and now play the defending Super Bowl champions the Kansas City Chiefs in the Divisional Rounds. The Steelers got blown away and did not play their best in this football game.
 
 **1st Half**

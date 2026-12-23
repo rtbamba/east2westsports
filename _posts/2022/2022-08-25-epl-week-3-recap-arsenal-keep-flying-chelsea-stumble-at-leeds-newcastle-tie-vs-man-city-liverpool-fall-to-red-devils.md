@@ -1,12 +1,11 @@
 ---
 title: "EPL Week 3 Recap- Arsenal keep flying, Chelsea stumble at Leeds, Newcastle tie vs Man City, Liverpool fall to Red Devils"
 date: 2022-08-25
-categories: 
+categories: [Premier League, Reviews, Performances]
   - "player-performances"
   - "premier-soccer"
   - "review"
 ---
-
 We got to witness another thrilling weekend of the Premier League and all big teams caught my eye. Tottenham opened up Saturday by a slim 1-0 win over the Wolves thanks to Harry Kane and Manchester United finished Gameweek 3 by defeating Liverpool in front of a 75,000 fan Theatre of Dreams. Per usual, the weekend was full of surprises and did not disappoint at all. 
 
  Arsenal played at Bournemouth Saturday afternoon and now they sit top of the table after 3 weeks. In contrast to last season, this season they have started perfect and they look like a totally different team. They’re averaging 3 goals a game, have two clean sheets, and have taken 9 points out of 9 in 3 games. Jesus was a perfect addition to this team and it was the striker they were looking for. He is extraordinary with his feet and he sets up other players. He attracts players to him and then that frees up space for his teammates. This forward group with Jesus, Martinelli, and Saka will be quite threatening and they’re going to create a lot of problems for the opposition. 

@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- Nashville Predators vs Carolina Hurricanes"
 date: 2021-05-17
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 The 2nd game of the Central division is between the 4th seeded Nashville Predators and the 1st seeded Carolina Hurricanes. The Canes won the season series 6-2 but the Preds won the last 2 games of the season which were the last games of the season for both hockey teams. On Sunday afternoon, we saw the 4 seed Islanders beat 1 seed Penguins so we might have another upset. From PNC Arena on a Monday 8:00 PM EST night, the Predators visit Carolina for Game 1.
 
 I did not expect the Predators to make the playoffs. I had thought the Dallas Stars or the Chicago Blackhawks would take that 4th spot. They played really well against a tough Central Division. Roman Josi and Filip Forsberg have been good. They are the only two players on the team who have 30+ points. They don’t give a player like Brad Marchand with 69 points but have players who can make a difference. Each player contributes and that is what makes them up. Both goalies have also been good enough. Pekka Rinne and Juuse Saros both gave above .900 save percentage. They’re not going to win the Vezina Trophy which is a trophy which the best goalie received but have played well. I will be really interested to see what Nashville does to get past the Hurricanes.

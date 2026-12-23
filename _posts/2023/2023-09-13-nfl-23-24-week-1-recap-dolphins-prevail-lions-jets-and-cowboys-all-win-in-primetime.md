@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 1 Recap- Dolphins prevail, Lions, Jets, and Cowboys all win in Primetime"
 date: 2023-09-13
-categories: 
+categories: [NFL, Reviews]
   - "nfl"
   - "review"
 ---
-
 Week 1 is in the books of the new NFL season and it was a rollercoaster of a weekend for NFL fans. To kick off the season, the Lions made a statement by defeating the champs on Thursday Night and the week concluded with the Jets walking it off versus their rivals. Some teams looked really rusty while other teams were sharp. It was quite a Week 1 and there's a lot to unwrap. 
 
  Thursday night was not the Chiefs we’re used to seeing. Usually they’re so crisp but on that night they looked out of sorts. They were missing Kelce and Chris Jones so that definitely seemed to have an effect on them. First off, I thought it was a horrible night for the Kansas City receivers, especially Kadarius Toney. His bobble on one catch led to a 50 yard pick six by Brian Branch, a throw which was not Mahomes’ fault at all. Toney dropped so many catches and it was just a horrendous night for him. The Chiefs need their receivers to show up this season and help out Mahomes. On the other hand, I thought the Lions played great and that’s a huge win for them. Beating the Super Bowl champs with their MVP QB on NFL Kickoff is a huge momentum builder for Detroit and I have a feeling they’ll be a really strong force in that NFC North division. The final score was 21-20 as the Lions stunned Arrowhead Stadium and all the Chiefs fans in primetime. 

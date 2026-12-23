@@ -1,11 +1,10 @@
 ---
 title: "Philadelphia Eagles Team Review"
 date: 2023-11-05
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 The Philadelphia Eagles have worked their way to be the best team in the league and their 7-1 record is the best in the NFL. They’ve been led by Jalen Hurts and A.J Brown who have been shredding defense. Philly plays the Cowboys at home before their bye week so they’ll be looking to take down their division rivals before their rest week. 
 
  A.J Brown is carrying the Eagles right now. He’s averaging 138.5 yards a game for the last 6 games and has been simply unguardable. He makes so many contested catches and is such a strong receiver. The amazing thing about the Eagles is that they have two great receivers in Brown and Smith. They’re both so reliable and one of them is always open. The only thing I want to see more from the Eagles is the run game. They could use Swift more and not be as reliant on Hurts throwing the ball. 

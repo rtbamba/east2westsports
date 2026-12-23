@@ -1,12 +1,11 @@
 ---
 title: "NFL AFC Wild Card Predictions- Chargers edge Jags, Bills win vs Miami, Bengals ease past Ravens"
 date: 2023-01-13
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 After a captivating regular season filled with a lot of drama, the playoffs have arrived. There are some big AFC games which include two division battles and a game between two young quarterbacks. We’ll get to see Dolphins Bills for the 3rd time this season, the Chargers facing the Jags on Saturday night, and the Bengals hosting Baltimore for the 2nd straight game. It should be epic. 
 
  The 1st AFC Wild Card game is the Chargers against the Jaguars. I feel like both of these teams are playing really well and it should be a close game. The Chargers are finally healthy but could be faced with a problem as Bosa and Mike Williams are questionable. The Chargers at full strength can be a very good team. Since coming back from injury, Keenan Allen has been electric. Him and Williams make a perfect combo and have great balance between them. Williams is great at contested and deep catches while Allen is a really slick route runner and gets a lot of receptions. Adding to their receiver combo, they have a terrific running back who can do everything. Austin Ekeler is really good at running the football and lovely at catching it too. On the other side, the Jacksonville Jaguars have had a remarkable season. Trevor Lawrence has had an excellent year and has carried his team into the playoffs. They’re on a 5 game winning streak and after starting 4-8, they completely turned it around by beating the Titans twice and the Cowboys in a wild one. Travis Etienne has emerged in his 2nd year and has shown his dual pass/run skill. He is fast and has picked up 1,000+ rushing yards this season. After watching the Jaguars play, it’s hard to not root for them. I believe the Chargers will win this game 34-31. When the Chargers have their full complement of players, it is hard to stop them. They have the team to beat anyone but it’s just about how they perform. I think they’ll explode offensively in this game and show they can play any type of game you throw at them. They are sound defensively and just incredible on offense. It will be a tight game but I think Brandon Staley’s team will come out on top against Doug Pederson and the Jaguars. 

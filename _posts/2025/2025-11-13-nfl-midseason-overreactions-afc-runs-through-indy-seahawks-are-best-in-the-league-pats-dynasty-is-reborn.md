@@ -1,11 +1,10 @@
 ---
 title: "NFL Midseason Overreactions- AFC runs through Indy, Seahawks are best in the league, Pats dynasty is reborn"
 date: 2025-11-13
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 Half of the NFL season is in the books and it has been an unbelievable season, with teams like the Commanders and Vikings out of contention while sleeper picks like the Seahawks and Colts have dominated the league. It is almost Thanksgiving and now begins the crunch time of the season, where teams either make it to the playoffs or go to their offseason. There is a ton to take away from the first 10 weeks and these weeks really showed us which teams are mighty. 
 
 **Overreaction: The Indianapolis Colts are legit Super Bowl Contenders**

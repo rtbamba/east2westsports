@@ -1,11 +1,10 @@
 ---
 title: "2023 NHL Playoffs 2nd Rd. Preview- Panthers vs Maple Leafs"
 date: 2023-05-02
-categories: 
+categories: [NHL, NFL, Predictions, Reviews]
   - "nhl"
   - "predictions"
 ---
-
  The 2nd Round of the Stanley Cup Playoffs gets underway with the Florida Panthers visiting Scotiabank Arena and the Maple Leafs. Carter Verhaeghe sent the Cats to the 2nd Rd with an OT winner in Game 7 to stun Boston while John Tavares finished off Tampa with an OT winner of his own. It might have been a 2nd Rd matchup we might’ve not expected but it still seems intriguing. 
 
  This Florida Panthers team might be my underrated and under appreciated team of the year. They haven’t got enough praise for what they’ve done and as being the 2nd wild card team, they beat the best team in the NHL, the mighty Boston Bruins. Paul Maurice made a terrific decision by taking out Lyon and putting in Bobrovsky, who was excellent. Florida just hung in there the entire series and never let the Bruins go wild. The top line was kept in check and Boston was never comfortable. It never looked to me that the Panthers were out of it and they had that same drive throughout the series. In this series against the Leafs, they have to be more disciplined. Their penalty kill was awful and it was a poor 59.3% (NHL.com). As long as they keep it 5 vs 5, I give them a real chance to win this series and go to the Eastern Conference Finals.

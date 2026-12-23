@@ -1,11 +1,10 @@
 ---
 title: "PL Matchweek 17 Review- City drop points, Arsenal win, Man Utd tie vs Reds"
 date: 2023-12-18
-categories: 
+categories: [Premier League, Reviews]
   - "premier-soccer"
   - "review"
 ---
-
 The Premier League never fails to surprise us and this weekend was no different. At the top end of the table, City dropped more points, Arsenal coolly defeated Brighton, Aston Villa beat Brentford narrowly, and Liverpool played out a 0-0 at Anfield against a stubborn Manchester United. At the end of week, Arsenal lead the table but they play a big match against Liverpool next week between 1st and 2nd. 
 
  The main point of Saturday was Man City dropping more points at home against Crystal Palace. They were in control for most of the game and held a 2-0 lead until late in the game. Palace scored once in the 76th minute through Mateta and then Olise equalized with a 95th minute penalty. City haven’t been as intimidating to teams this season and what looked like a comfortable 3 points turned into a 1 point afternoon. City haven’t been as intimidating this season and they haven’t stretched defenses as much. The good news for them is that Kevin De Brunye will be back for them in the New Year and he is a fantastic midfielder who can infuse spark into Pep’s team. 

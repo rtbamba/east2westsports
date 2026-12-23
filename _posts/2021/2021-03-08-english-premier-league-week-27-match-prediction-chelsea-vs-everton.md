@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 27 Match Prediction- Chelsea vs Everton"
 date: 2021-03-08
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 Two teams who are both in the top 5 in the league square off on a Monday afternoon from Stamford Bridge. Chelsea just got a narrow win at Anfield, the home of the champions while the Toffees also closely beat West Brom from a late 65th minute at Richarlison. Both teams are in great form and can score goals in big matches to lead their teams to important wins. Chelsea’s Thomas Tuchel faces Everton’s Carlo Ancelotti as these teams are point split from each other. 
 
 Let’s talk about the Toffees striker Richarlison first. He had a big scoring drought a few games ago but has now scored in each of his last 4 games. The last two were game winning goals and the one vs Liverpool was a momentum giver. He is finding his scoring boots which benefits his whole team a great deal. Another one of their strikers who is having an upscale season is Dominic Calvert-Lewin. He has 13 goals and can score goals out of thin air. These two players lead Everton to wins and are capable of pulling off anything really. Everton’s midfielders must step up a little more in attacking and scoring goals, it can’t always be the front two. They have to do a little more to assist the defense as well as the forward two men. Also, for the defense they have to be careful not to let Chelsea behind their back on a quick counter. The Blues have Mount, Giroud, Ziyech, Pulisic, and Werner who can all break away quickly and score. Everton are slight underdogs in this game but I’d say they have the team to upset Chelsea. 

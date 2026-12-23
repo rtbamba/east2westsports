@@ -1,11 +1,10 @@
 ---
 title: "2022 NHL Playoffs 1st Round Prediction- St. Louis Blues vs Minnesota Wild"
 date: 2022-05-02
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 This western conference series should be one of the best the 1st round has to offer. Two teams who play fast hockey and finished right next to each other on the standings. The Minnesota Wild look like a totally different team this season. They look like they have the hunger and spirit to go all the way. The Blues on the other hand have gotten a lot of good things from Vlad Tarasanko and Jordan Kyrou. These two players could cause problems for the Wild. This series between two teams who don't like each other should be a good one.
 
  The Blues have been solid all year and after they got sweeped last year by the Avs, they want some redemption. What I’ve really been impressed with is the Blues special teams. They have the 2nd ranked power play and the 5th best penalty kill. That is impressive and they can use that to their advantage in this series. Ville Husso will start the series for them and he should play well. He’s had a better season than Binnington and a high flying Wild offense will be a challenge for him. The Blues in this series have to stop Kaprizov and Fiala. Both of them are rolling right now and Kaprizov makes crazy good plays out of nowhere. This Blues team has to be close to perfect to beat a Wild team which looks unbeatable. 

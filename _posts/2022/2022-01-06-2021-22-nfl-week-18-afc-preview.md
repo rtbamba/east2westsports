@@ -1,12 +1,11 @@
 ---
 title: "2021-22 NFL Week 18 AFC Preview"
 date: 2022-01-06
-categories: 
+categories: [NFL, Predictions, Reviews, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 The NFL season is on fire till now and the last week before the playoffs could bring surprises. There is a conference unclaimed, two playoff spots empty, and one division still up for grabs in the AFC. Week 18 could get interesting so get buckled for a great finale to the regular season. 
 
  The AFC took some major twists in Week 17 as Joe Burrow came back to win and clinch the division against the Chiefs. For the Chiefs, that was a blow to their conference hopes. Now the Titans are the 1st seed despite having the same record as Kansas City and have a chance to clinch the AFC Conference against the 4-12 Houston Texans. I expect Tennessee to take care of business against a Houston team that has had a pretty rough season. For the Wild Card spots, it seems like the Colts and the Chargers/Raiders will make the playoffs. Unless the Jags somehow beat Indy, it seems like the Colts and one of the AFC West teams are in. 

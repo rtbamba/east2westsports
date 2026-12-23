@@ -1,11 +1,10 @@
 ---
 title: "2021-22 Premier League Week 21 Prediction- Chelsea vs Liverpool"
 date: 2022-01-02
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 It’s Round Two of Chelsea vs Liverpool as a win for either team would put them back in the title race. Liverpool are dealing with some COVID-19 issues and won’t have Alisson, Firmino, Matip, and manager Jurgen Klopp for this game against the Blues. Chelsea on the other hand won’t have Reece James because of injury and Romelu Lukaku who is not in the squad because of his unhappiness at Chelsea. Both teams are coming off dropped points in the weekend and are trying to get some momentum back. 
 
  Liverpool are coming off a 1-0 loss to Leicester in the midweek in a game they blew their best chance. Mo Salah had a penalty saved by Kasper Schmeichel and he also missed the follow-up. I think it’s important to get that out of his mind and focus on this game which is a big one for his team. This team passes so well so I want to see that in this one. They’re very creative with the ball and make things happen on the field. They transition really well and move forward instead of going backwards. Last time they got shut out by Chelsea in the 2nd Half even though they had an extra man but this time they’re a better team. 

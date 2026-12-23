@@ -1,12 +1,11 @@
 ---
 title: "2022 NFL Conference Championship Picks- Chiefs back to the Super Bowl, Rams get back at 49ers"
 date: 2022-01-28
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 Only four teams remain in the hunt for the Super Bowl. The Bengals after their huge win against Tennessee, the Chiefs after a thrilling win, the Rams after finishing the Bucs, and the 49ers in the snow filled Green Bay. Sunday will be action packed as we start with the Bengals vs. Chiefs game and end with the 49ers and Rams game. 
 
  The Cincinnati Bengals are the team which keeps defying the odds. They beat the 1 seed Titans which is not easy to do. Evan McPherson came up huge for them and was definitely the hero. Against Kansas City, they need to concede less sacks and protect Joe Burrow better. Taking 9 sacks in a playoff game is not good for the quarterback and opens the door for the defense. I thought their defense came up big and played great. For them, I think they have to stay close to Kansas City for the entire game. Like their Week 17 matchup, they kept it close and eventually won the game. I believe this team has a real chance to win if they slow down Mahomes and take less sacks. 

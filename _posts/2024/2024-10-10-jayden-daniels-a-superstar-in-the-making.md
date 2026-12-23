@@ -1,11 +1,10 @@
 ---
 title: "Jayden Daniels- A Superstar in the Making"
 date: 2024-10-10
-categories: 
+categories: [NFL, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 Offensive Rookie of the Year is one of the most coveted awards but we may already have a runaway winner. Washington Commanders quarterback Jayden Daniels has excelled in the NFL so far and his play has the Commanders sitting atop the NFC East. He’s just a rookie but already looks like a seasoned player in the National Football League. Compared to his counterpart Caleb Williams who went first overall, Daniels is ahead of Williams right now and up to this point, Daniels is playing like a true franchise qb. 
 
  The 23 year old who’s 6’4 and 210 lbs. from LSU was selected in this year’s NFL Draft by the Washington Commanders in the second pick of the draft. At LSU, he succeeded Joe Burrow, the Cincinnati Bengals qb and had an exceptional time there. He was sensational in college and led the country in touchdowns, total yards, passer rating, qb rating, and many other categories. His resume is stacked and in addition, he won the Heisman Trophy in 2023, the most valuable college football award and earlier on this year at the ESPYS, he won the best college athlete in men’s sports. 

@@ -1,14 +1,13 @@
 ---
 title: "NFL AFC Divisional Rounds Match Prediction- Cleveland Browns vs Kansas City Chiefs"
 date: 2021-01-14
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "predictions"
 tags: 
   - "browns-vs-chiefs"
   - "nfl-divisional-round-match-predictions"
 ---
-
 Welcome to Kansas City for the Divisional Rounds!! This game at Arrowhead stadium is probably the best game of the weekend. The Browns coming into this game upset the Steelers with a marvelous performance. The defense had 5 takeaways and really gave the offense a path to follow. Meanwhile, the Chiefs had a first round bye so they got some extra weeks of relaxation before this battle. The 1st game on Sunday will be played in Arrowhead stadium and the winner of this game will play the winner of the Bills/Ravens which is on primetime on Saturday.
 
 The Browns offense and defense have been playing excellent. Baker Mayfield had a turnover and sack free night against Pittsburgh which is great. It is important moving forward because if Kansas City gets a turnover they will stack more points in front of you so Mayfield and that offense needs to score moolah. They have great players from splendid running backs to great receivers. Nick Chubb and Kareem Hunt their two backs have been great all year and are hard-working players. They have the moves, speed, and yards after contact. Kansas City brings plenty of extra blitz so they will be one of the options for the passing game. Talking about Baker Mayfield again, he has a lot skills. He can use his legs a lot unlike Tom Brady or Drew Brees and escape pressure and he could even run the ball himself. He has throwing ability and is similar to Ryan Tannehill, maybe not as many deep balls now with Odell Beckam Jr. on the injured reserve but his skills are like Tannehill's. He has been playing much better then the last few years and broke the spell in which they were under. They beat the Steelers and can beat the Super Bowl champs, they can't allow Mahomes to find his right gear because then he becomes invincible. Two more games to make it to the Super Bowl and the Cleveland Browns are rocking and rolling.

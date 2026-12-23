@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- Tampa Bay Lightning vs Florida Panthers"
 date: 2021-05-14
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 These two teams from the Central have been great all season. The defending Stanley Cup Champions the Tampa Bay Lightning face a 2nd place Florida Panthers who’ve been marvelous this season. The Panthers ended their season strong with a 6 game winning streak while the Lightning finished with an unsettling 3 game losing streak. From BB&T Arena in Florida on Sunday at 7:30 PM EST, the Panthers trying to upset the champions. 
 
 This year I’m not so confident about the Lightning. Stamkos and Kucherov are injured but will probably be back soon. I feel they have not been as good as last season. You might disagree but I think Andrei Vasilevskiy has been okay. There have been better goalies than him this year but is still in the top 5 goalies. On the upside, Victor Hedman has been good like he always is and has a bucket load of assists. Brayden Point is also having a strong year. He was a big part of their success last season and this season has also been as good. It will be a challenging series for Tampa Bay as they play a perfect Panthers team in the 1st Round of the playoffs. 

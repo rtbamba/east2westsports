@@ -1,11 +1,10 @@
 ---
 title: "Washington Commanders Midseason Recap- A rough 3-5 start to the 2025 season"
 date: 2025-10-29
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 ![](images/IMG_0845.jpeg)
 
 > An image of the Commanders Week 1 game vs the New York Giants, photo courtesy of Evan Woodward

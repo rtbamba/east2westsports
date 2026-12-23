@@ -1,11 +1,10 @@
 ---
 title: "PL Matchweek 18 Match Review- West Ham add to Ten Hag's woes"
 date: 2023-12-25
-categories: 
+categories: [Premier League, Reviews, Performances]
   - "premier-soccer"
   - "review"
 ---
-
 Matchweek 18 of the Premier League was another disappointing week for Manchester United as they were lifeless but it was a strong performance before Christmas for West Ham. The Hammers moved into 6th while Ten Hag’s men dropped to 8th in the table. In their next matches, United host Aston Villa on Boxing Day while David Moyes’ side travel to the Emirates to play Arsenal on the 28th. 
 
  I don’t even know what to say about United. They had no attacking threat once again and no creativity at all. They have a great striker in Hojlund but he can’t do anything because he doesn’t get many touches and good service. Even Haaland would struggle here because United don’t create chances and they have no goal threat. They had a lot of possession, 66% of it, but it was mostly back passes. In the game vs Liverpool they also didn’t have a lot of forward passes and that invites press for the opposing team. United struggled to get out of their own half and it was extremely slow from them. Garnacho and Antony weren’t involved much in the game and Fernandes couldn’t find a seam so when your playmakers aren’t involved, it could be troublesome and lead to losses like this one where they lost 2-0. Garnacho is fast but United couldn’t use that to their advantage. In their next game, they have 3rd place Aston Villa at Old Trafford which won’t be much easier so United will have to be much better than this. 

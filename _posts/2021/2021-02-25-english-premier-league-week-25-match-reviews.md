@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 25 Match Reviews"
 date: 2021-02-25
-categories: 
+categories: [Premier League, Reviews]
   - "premier-soccer"
   - "review"
 ---
-
 There were a lot of important games in Week 25 of the Premier League and I am going to give a quick review about a few of the great ones. These games were right to the wire and made a big difference in the table. 
 
 **The Merseyside Derby Liverpool vs Everton**\- It was another disappointing game for Jurgen Klopp and Liverpool as they cannot win now. Everton finally won against their arch-rivals and played much better than Liverpool. They started quick and strong with Richarlison getting a perfect pass and finishing it in the far bottom corner from James Rodriguez in the 3rd minute which was the only goal of the first half. It remained scoreless till the 83rd minute when Richarlison broke free and got it to Dominic Calvert-Lewin who went down in the penalty box and got Everton a late game sealing opportunity. Gylfi Sigurðsson cooly slotted the penalty past Allison to double their advantage. Liverpool couldn’t get past Everton’s Jordan Pickford and the back 4 for the entire game and continued their losing streak as they lost 2-0. Liverpool and Everton are now tied with 40 points but Liverpool lead on goal difference. 

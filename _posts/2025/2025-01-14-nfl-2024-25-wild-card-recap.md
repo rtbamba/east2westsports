@@ -1,11 +1,10 @@
 ---
 title: "NFL 2024-25 Wild Card Recap"
 date: 2025-01-14
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "review"
 ---
-
 For a Wild Card weekend that had built up tremendous hype and excitement, it’s fair to say we were all disappointed. Other than the Sunday Night game between the Commanders and the Buccaneers, the average difference of scores between the other 5 games was a mighty 17.6 points. I think we’re all ready for the Divisional Round to wash way those mediocre Wild Card games. 
 
  Starting off, the Houston Texans beat the Los Angeles Chargers in an extremely defiant performance. I had the Chargers winning this game but the execution wasn’t there from the Bolts. LA’s first two drives were promising but when you are forced to take field goals, it keeps the opponent in the game. The Texans showed up late in the 2nd quarter but they were flat out dominant afterwards. After such a productive regular season, it definitely sucks for Justin Herbert to lose in the fashion that he did and I feel Herbert was doing too much. He made uncharacteristic throws and the stats weren’t pretty either. Herbert had an abysmal 13.0 quarterback rating, a 43% completion percentage, and 4 interceptions which was more picks he threw than the entire regular season ([ESPN](https://www.espn.com/nfl/boxscore/_/gameId/401671878)). It was going to be a tough task against a stout defense and Herbert didn’t rise up to the task. For the Texans, they played a brilliant game for 31 minutes of the game but what worries me is that they were scoreless in the first 29 minutes of the game. The defense kept them in it but moving forward, the Texans need to start faster so they don’t dig themselves into an early hole. They did a really nice job of stopping LA’s run game and J.K. Dobbins was completely shut down. This was one of the better games for the Houston offense as the run game got going and the pass game was decent. When Joe Mixon gets going, the Texans play so much better and his big numbers were huge in this one. Overall, it was a solid victory for the Texans as they beat Jim Harbaugh’s Chargers 32-12. 

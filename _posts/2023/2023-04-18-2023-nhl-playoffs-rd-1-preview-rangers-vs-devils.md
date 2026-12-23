@@ -1,11 +1,10 @@
 ---
 title: "2023 NHL Playoffs 1st Rd. Preview- Rangers vs Devils"
 date: 2023-04-18
-categories: 
+categories: [NHL, NFL, Predictions, Reviews]
   - "nhl"
   - "predictions"
 ---
-
 In the 1st game of Tuesday, the Rangers visit Prudential Center and the Devils. After a horrific season last year, the Devils turned the tables and finished 2nd in the Metropolitan division this season. The Rangers on the other hand are back in the playoffs and will be looking to go even further this time in. We should be in for a thriller of a series between two division rivals. 
 
  It’s really amazing how far the Devils have come since last year and years past. They were only 6 points behind the Canes for the division title and ended the season with 110 points. Something that’s made a big difference for the Devils is the goaltending. Vitek Vanecek has had a stellar year with his 2.45 GAA and his record is a whopping 33-11 (nhl.com). For a team like the Devils who already have good offensive players, the goaltending gave the extra push and now they’re in the playoffs. At the trade deadline, New Jersey went ahead and added depth to their team by acquiring Timo Meier from San Jose which was a good get. To win this series, the Devils have to slow down the Rangers top 6 forwards and make Gerrard Gallant use his 3rd and 4th line. The Devils can’t take dumb penalties and have to stay disciplined. As long as the Devils keep MSG quiet, I give them a good chance to win. 

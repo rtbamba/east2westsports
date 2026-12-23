@@ -1,11 +1,10 @@
 ---
 title: "NFL Super Bowl LV Match Prediction- Kansas City Chiefs vs Tampa Bay Buccaneers"
 date: 2021-02-04
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 The last two teams left standing of 32 in the league, the Kansas City Chiefs and the Tampa Bay Buccaneers. Two quarterbacks who’ve had great seasons and truly deserve to be at this stage on February 7th in Tampa Bay. The Buccaneers are making NFL History for being the first team to host the Super Bowl in their home stadium as the Chiefs are looking to win 2 straight Super Bowls with their stacked team. This was a matchup no doubt that people expected to happen this year and here we are now, Patrick Mahomes vs Tom Brady. This should be an action-packed game like how the last meeting between these two teams was in Week 12.
 
 The Chiefs pretty much dominated the game against the Bills in the AFC Conference Championship game even though Mahomes had a slight toe injury. Last time they played the Bucs, Mahomes and Tyreek Hill had a wild game in their 27-24 win. To me, that was Hill’s best game of the season with 13 catches for 269 yards along with 3 receiving touchdowns. It not only was Hill’s best game of the season, it was one of Mahomes best games also. He threw for his most **all year** with 462 passing yards, one turnover which was a fumble, and 28 rushing yards. Those two blew the game wide open and could do again in the Super Bowl. Another player who is something to look out for and can help the Chiefs to glory is tight end Travis Kelce who is a huge part of the Chiefs success and one of Mahomes top targets. He will surely be passed to plenty and can easily smash defenses with his amazing skills. Those two receivers are the best of the best and will be a piece of the puzzle to defeat Tampa Bay and win the Championship 2 straight times. The Chiefs are a team which has been dominant all season and they sure have a big chance of winning the Super Bowl.

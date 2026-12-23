@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 32 Match Prediction- Everton vs Tottenham"
 date: 2021-04-16
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 Tottenham, who gave up a 1-0 lead to Manchester United to lose 3-1, travel to Goodison Park to play Everton on a Friday afternoon. It's a short week for the Toffees because they played on Monday and now four days later. Both teams are coming off bad results and are trying to bounce back into the top 5 race in this epic TGIF match. Dominic Calvert-Lewin and Richarlison of Everton take on Harry Kane and Son Heung-Min as both these teams have spectacular duos. 
 
 Tottenham collapsed in the 2nd Half vs Man United. First they got saved by VAR in the controversial McTominay and Son call which should’ve been a fair goal, then they scored with a good counter-attacking play, and Lastly, they allowed three goals in the 2nd Half to lose. They would have scored more if Harry Kane had the chance to pull the trigger more and get a shot on target. They have to get him more into the game because he is an absolute scoring machine. The defense can't allow Richarlison and Calvert-Lewin to get behind them or else it is going to be 10-0 because these two are very talented. Everton fuel on them so the Spurs have to shut them down to make it easier on themselves. This is a big game for this team to try to win against one of the top teams in this league. Jose Mourinho has a lot to prove in this huge game. 

@@ -1,11 +1,10 @@
 ---
 title: "Washington Commanders: New Hope in D.C"
 date: 2024-11-04
-categories: 
+categories: [NFL, Performances]
   - "nfl"
   - "player-performances"
 ---
-
  It’s been a long and treacherous last couple years for football fans in Washington D.C and Virginia. The Washington Commanders haven’t had a winning record since the 2016-2017 NFL season and for the most part, it’s been a competition between them and the New York Giants for last place in the NFC East Division. This city was expecting more of the same heading into this season but Washington’s tide turned after they selected quarterback Jayden Daniels with the second overall pick of the draft this past offseason. The LSU Heisman trophy winner has rejuvenated this franchise and for the first time in a long time, there is hope within the fanbase. 
 
  For the Commanders, everything has clicked together for this team. Head coach Dan Quinn has been excellent up to this point in his first year as head coach and offensive coordinator Kliff Kingsbury has made the offense one of the league’s best. Having Kingsbury really helps Daniels in my opinion because in Arizona, their QB Kyler Murray plays similarly to Daniels so Kingsbury was able to call a similar style to what he called with the Cardinals. Kingsbury and Daniels both seem comfortable with the system and Kingsbury is aiding Daniels by calling plays which suit him and his type of game. Having a coach and a player on the same page simplifies things and it makes everything flow easier. Washington may not have many flashy names in their group but they’re making it work and are sitting top of their division. Players like Noah Brown and Dyami Brown have stepped up in the receiver role along with McLaurin and they’ve been brilliant. The pass catchers are catching the ball effectively and are minimizing the drops or errors. The last three weeks of November is the biggest stretch of the season for them in my opinion. The 6-2 Steelers are a tough team this year and their defense will be a tough test for Daniels’ offense. Washington also has back to back divisional games against Dallas and Philadelphia which will be huge games for them as they’ll be tested by some of the NFC’s best. 

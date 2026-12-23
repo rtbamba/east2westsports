@@ -1,11 +1,10 @@
 ---
 title: "NFL AFC Conference Championship Match Prediction- Buffalo Bills vs Kansas City Chiefs"
 date: 2021-01-23
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 The two teams who were expected to make it to this stage. The one and the two seed face off from Arrowhead stadium in Kansas City on a Sunday evening. Josh Allen and the Bills have never had this much success since Jim Kelley and are playing spectacular football currently. Meanwhile, the Chiefs are a game away from two straight Super Bowl appearances and have a quarterback who can do anything. These teams have met previously in the season with the Chiefs winning 26-17 but that was long ago. The Bills have improved loads and have the strength to pull off an upset in Kansas City. It should be an extraordinary game as this game wraps up Conference Final Sunday. 
 
 I am speechless, the Bills have stunned me right in front of my eyes. They came into the playoffs the 2nd seed in the conference and just kept on winning. The Bills fans have been waiting for this forever and Josh Allen has provided that. His passing is so much better and all his skills have jumped a big step this season. Sean McDermott, the Bills head coach has all the pieces of the puzzle and his team is complete (well except for the run game ) and has shown things that Bills fans want to see. The offense is stacked from Minneapolis Miracle man wide receiver Stefon Diggs to the athletic and playmaker quarterback Josh Allen. Both of them are having a huge year and are a deadly duo combo like Aaron Rodgers and Davante Adams. The defense also is great with players Pro-Bowler cornerback Tre’Davious White and safety Jordan Poyer. Both sides of the ball are explosive like how Taron Johnson got a 101 yard interception touchdown to secure the win in the Divisional Round game against the Baltimore Ravens and to the designed run for Allen but their was no space to run so he just lofted the ball to his tight end for the 3 yard touchdown against the Indianapolis Colts in the Wild Card. I am looking for a great passing game because the run **won’t** do anything because the running backs got a total of 9 touches **on the ground** (not passing) and barely did anything. This team is playing so well and now come upon a team who is good offensively and defensively. One mistake against this team is very costly.

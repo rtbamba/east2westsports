@@ -1,11 +1,10 @@
 ---
 title: "NFL Divisional Round Recap- What's next for the losing teams?"
 date: 2026-01-21
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "review"
 ---
-
 The NFL playoffs keep on chugging, and four more teams crash out of the playoffs after a fantastic Divisional Round weekend. The Bills and the Bears both put up terrific fights this weekend, but ultimately, they were short, while the other two losers, the Texans and the 49ers, had poor performances in pretty miserable defeats. There is a lot to discuss regarding these four teams, and they now have an offseason to look forward to. 
 
  The first loser of the Divisional weekend was the Buffalo Bills. On one hand, I feel sorry for them, but on the other, I do not. Allen had perhaps one of his worst performances ever in a Bills uniform, as he accounted for four of their turnovers, in a day he would like to forget. Buffalo only lost 33-30 in an overtime thriller, but if their quarterback played any better, they would have walked out of Denver with a win. The team played well against a stingy Denver defense and battled in the Mile High City, but they lost another tight game. More than Allen’s performance, though, I believe a more underlying problem remains with Buffalo. To me, it looks like they have not changed their system, and it keeps costing them late in the playoffs. Running the ball is their strength and is the anchor of the offense, but this team desperately needs an X-receiver. Late in games, there has to be a guy that Allen can find for a 20-30 yard pass, and stretch the defense. The Chiefs had this for years with Tyreek Hill, and even Kelce did it late in games. Defenses tighten up late in games, and running the ball does not work for the whole game. On the other hand, in  breaking news earlier this week, the Bills fired head coach Sean McDermott in what I think is the right move. McDermott has been a tremendous coach, guiding them to seven successive playoff runs, but all in all, they could never get to the Super Bowl. The Bills have one of the greatest quarterbacks in our generation, and a change had to be made for them to reach that elusive Super Bowl. It is a risk, but something needed to be done to finally achieve that supreme glory of winning the Super Bowl. For now, there is more heartbreak in Buffalo, and we will see what changes they will make in the offseason. 

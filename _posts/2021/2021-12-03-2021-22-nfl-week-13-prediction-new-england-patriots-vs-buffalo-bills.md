@@ -1,11 +1,10 @@
 ---
 title: "2021-22 NFL Wk. 13 Prediction- New England Patriots vs Buffalo Bills"
 date: 2021-12-03
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 Week 13 of this NFL season has one match that stands out. The Patriots vs the Bills on Monday Night Football. Mac Jones of the Pats was drafted 15th overall but has undoubtedly played better than all the rookie quarterbacks drafted before him. He has only thrown 8 picks which is less than Tom Brady and Patrick Mahomes. He has also thrown the 10th most yards in this league among quarterbacks. The Pats look good this season and are coming to play at Highmark Stadium in Buffalo on Monday. 
 
  The Patriots hold the aces in the AFC East and have the longest win streak in football right now with a 6 game unbeaten run. Ever since that overtime loss to Dallas, they have crushed opponents and look amazing. They are coming off a big home win against Ryan Tannehill with a 13-36 win. They have a chance to really cement their spot in the division and head into the bye week feeling good about themselves. They’ve had no problem scoring points and even though they don’t have a lot of big names on their team, they find a way to get the job done. I believe this resilient Patriots team is going to play really well against Josh Allen’s squad. 

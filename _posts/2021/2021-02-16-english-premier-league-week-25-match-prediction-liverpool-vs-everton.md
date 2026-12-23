@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 25 Match Prediction- Liverpool vs Everton"
 date: 2021-02-16
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 It’s time for the Merseyside Derby in Premier League Week 25 between the struggling champions Liverpool and 7th place Everton at Anfield mid Saturday. Both teams lost their last game with Liverpool blowing their one goal advantage at Leicester 3-1 while Everton got stunned by 18th place Fulham at home 2-0. Liverpool have 6 points in their last 5 games and are on a 3 game losing streak right now while Everton have 5 points in their last 5 games and are playing fine currently. It should be an interesting game early afternoon from the home of the champions.
 
 Unfortunately for Everton, they face Manchester City at home before this rivalry game on Wednesday. They will most likely tie or lose vs City because City has 11 consecutive wins in the Premier League and is crushing every team right now as they hold the first place in the table. Everton’s lovely striker Dominic Calvert-Lewin who scored on the last kick of the game to equalize it vs Manchester United got injured against Tottenham in the FA Cup. He missed the match vs Fulham so they will be hopeful to get him back for both of these important games this week. Another Everton striker that can create goals and chances for his team is Richarlison. Calvert-Lewin and him are Everton’s best players according to me and are such a good duo. Everton has not been in the best form lately but they can steal some more points from Liverpool who has not been playing that well as of lately. If Everton win they will tie Liverpool with points and the table ( points wise) will get even more compact than it already is.

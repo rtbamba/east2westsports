@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Team Performance- Liverpool"
 date: 2021-03-09
-categories: 
+categories: [Premier League, Performances]
   - "player-performances"
   - "premier-soccer"
 ---
-
 I am sure Premier League fans out there are wondering what happened to the champions Liverpool? I am stunned by their recent form and the teams they are losing to. This year they lost 1-0 to both Fulham and Burnley at home but last year they probably would have beaten both of them at least 2-0. What did happen to the team which had 3 losses last season but now has 9 this year? 
 
 The defense has really been a problem. They’ve had to bring in young center backs who can’t provide the same quality and experience as a player like Virgil van Dijk. They kept on doing well since his big injury but after they won against Crystal Palace 7-0, the team started crumbling without its main defense player. They were very inconsistent, barely getting any points and were upsetted by teams. In that whole time period, they also lost Jordan Henderson and many other important players. So now they are thin on center backs and have had to bring in youngsters who don’t have a lot of experience. 

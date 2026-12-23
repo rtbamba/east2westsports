@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 26 Match Reviews"
 date: 2021-03-07
-categories: 
+categories: [Premier League, Reviews]
   - "premier-soccer"
   - "review"
 ---
-
 There were 3 Premier League games this weekend which were extremely important in the race for the Top 4. Here is a quick recap of all of these three and where these 6 teams stand now in the table. 
 
 **Manchester City vs West Ham**\- This game between two of the top 4 teams was a marvelous game. City broke the tie after 30 minutes with their center back Rueben Dias. Kevin De Brunye delivered a beautiful cross into the box which Dias headed into the back of the net. The Hammers responded quickly though. Coufal passed to Jesse Lingard on the counter attack and he shot the ball. Michail Antonio tipped the ball in to equalize in the 43rd minute. It remained 1-1 past halftime till the 68th minute when Man City went ahead. Riyad Mahrez passed to John Stones in the penalty box and Stones just rocketed the ball into the back of the net. It was a perfect shot from the other City center back as they took the lead. West Ham tried and tried but couldn’t tie the game. West Ham gave the Cityzens a hard time but it wasn't enough to tie the soon to be champions of England. Both City defenders won the game for their team to continue that amazing unbeaten streak.The Hammers are still 4th place with 45 points but Pep Guardiola’s team got 3 more points as they now have 62 points in 1st place.

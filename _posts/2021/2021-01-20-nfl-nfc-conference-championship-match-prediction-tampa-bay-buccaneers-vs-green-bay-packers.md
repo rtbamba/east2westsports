@@ -1,11 +1,10 @@
 ---
 title: "NFL NFC Conference  Championship Match Prediction - Tampa Bay  Buccaneers vs Green Bay Packers"
 date: 2021-01-20
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 The best two teams in the NFC square off in this Conference final game. The winner gets a trip to Raymond James Stadium in Tampa Bay, Florida for the 55th Super Bowl. Tom Brady vs Aaron Rodgers two of the best quarterbacks this season. Both teams have scored 30+ in their playoff games and we should be in for a lovely battle. The first of the two Conference games kicks off from Lambeau Field in Green Bay, Wisconisn.
 
 These last two playoff games Tom Brady has played flawless. No turnovers, just points on the board. Brady is one game away from the Super Bowl and is so close to another ring. Every year he ends up in the Super Bowl ( not last year ) whether or not the team changes. He is the difference maker to the Buccaneers and changed the total course of their future. His teammates have also helped him so much in this campaign. He got NFL star Antonio Brown (who most likely is going to miss this game due to a knee injury ) was a key piece of the team late in the season, Chris Godwin who has been used everywhere on the field, Rob Gronkowski, Brady’s teammate when he was on the Patriots has been a big red zone target, and the favorite receiver Mike Evans who takes the deep routes and will be a option 1 for Brady. This is the complete team that the Bucs now have with the arrival of Brady. Not only the offense is having a great season but the defense also. They played marvelous against the Saints with 4 takeaways( 3 picks and 1 fumble) which routed them to the win. They are up against one of the best offenses in the league with flashing players all around and they are going to have to play the same way they played against the Saints last week, faultless. This team has the home field advantage for the Super Bowl but they can’t lose like how the Vikings did in the Conference in 2018. This is probably the best season in the last decade for them and they can’t fail at this stage. 

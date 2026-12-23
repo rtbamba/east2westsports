@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs- Artturi Lehkonen sends Vegas home, Montreal to the Stanley Cup Finals"
 date: 2021-06-26
-categories: 
+categories: [NHL, NFL, Reviews]
   - "nhl"
   - "review"
 ---
-
 Game 7 between the Habs and Knights went down to sudden death overtime. Montreal had a 2-1 lead but Alec Martinez evened it up about two minutes into the 3rd period. The Golden Knights were pushing for the rest of the game and Montreal just survived. That game went to overtime for the 3rd time in that series, each team had one win in OT. Before I get to the winner and goalscorer, let me show you how we got there.
 
 In the 1st Period, Montreal had 2 power plays and scored in one of them. In the 2nd one, it was a giveaway by Martinez and he broke his stick on the play which led to Shea Weber hammering the puck through a screen past Robin Lehner for the 1st goal of the game. The lead didn’t last for long. 48 seconds later, Reilly Smith evened up the score with a great goal. He got a pass from Shea Theodore and deflected the puck to get the puck off the post and in. At the end of the 1st period, it was Vegas 1 and Montreal 1. 

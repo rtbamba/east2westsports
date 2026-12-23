@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 AFC Conference Championship Prediction- Lamar Jackson drives Ravens to Super Bowl"
 date: 2024-01-28
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "predictions"
 ---
-
  We were privileged to see an outstanding quarterback duel last week but the Conference Championship one could be better. Patrick Mahomes flexed his credentials last week against Buffalo but he plays the probable MVP in Lamar Jackson who is leading these sharp Baltimore Ravens. There’ll be fireworks between these players and we’ll see which team will head to the Super Bowl in Las Vegas. 
 
  Patrick Mahomes has that ability to hush crowds and he did that last week against the Bills. I don’t think anyone thought the Chiefs would be playing in this game but Mahomes somehow finds a way to get the job done. He doesn’t have that talent they’ve had in other years but he always leads Kansas City to the big games. Last week, I thought the Chiefs were incredibly persistent. Buffalo had the ball for 37:03 minutes while Kansas City had it for 22:57 minutes which shows you that the Chiefs barely had the ball. Steve Spagnuolo’s defense must’ve been tired but they locked up the Bills in the final stretch of the game. The defense has that ability to give momentum to the team which takes a lot off Mahomes. They defended the pass well and limited Allen to only 186 passing yards. Diggs was shut down and they have to do the same to Zay Flowers. The only Achilles Heel they had was defending the run so they have to get that fixed up in time before they play a run heavy Ravens team. It’s a test for the front line to stay firm throughout 60 minutes and force Baltimore. They have to be better against quarterback runs because Allen averaged 6 yards a carry and now they play another speedy mobile quarterback. Chris Jones said on PFF, “if we make him(Lamar Jackson) throw it, we might shut them out”. I think that’s the game plan against Baltimore but it’ll be tough considering the Ravens scored 34 points last Saturday.

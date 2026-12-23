@@ -1,11 +1,10 @@
 ---
 title: "NFL Player Performance- Tom Brady and Patrick Mahomes"
 date: 2021-01-26
-categories: 
+categories: [NFL, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 The two quarterbacks left standing in this season, battle for the 5th time in the Super Bowl. The series is tied 2-2 between these two legends and this is probably the last time they will play against each other. Tom Brady the G.O.A.T vs the rising superstar Patrick Mahomes. 
 
 Tom Brady started out the NFC Championship game amazing. His team was up by a lot but the second half wasn't that great. Brady threw 280 yards which is pretty low for him. He also threw three interceptions on three straight drives and threw the football in a lot of traffic on those throws. His best throw of the game from my perspective is the 39 yard passing touchdown to Scotty Miller to end the 1st Half. He could have gone for 3 points and be safe but Brady is different. He threw it to the speedster in a points or nothing play and got 4 extra points before going into the locker room for halftime. That decision stunned me and I did not expect that. The second half he did not play that well. He threw into two men coverage which was very risky and that did not work. So overall, he made some decisions  but still played well and managed to reach his 10th Super Bowl. 

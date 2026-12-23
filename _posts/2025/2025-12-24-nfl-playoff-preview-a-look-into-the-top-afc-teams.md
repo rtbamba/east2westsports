@@ -1,11 +1,10 @@
 ---
 title: "NFL Playoff Preview- A look into the top AFC teams"
 date: 2025-12-24
-categories: 
+categories: [NFL, Predictions, Reviews, Performances]
   - "nfl"
   - "player-performances"
 ---
-
  It is a new era in the AFC, and new teams have ascended to the top of the hierarchy with two weeks left in the regular season. For the first time in over a decade, the playoffs will not feature Tom Brady or Patrick Mahomes, and it will be a very different playoffs from the ones we are accustomed to watching, without the Chiefs, Bengals, or Ravens. The Broncos and the Patriots lead the pack in the conference, and with their two terrifically balanced teams, they look like the top contenders on the AFC side. Meanwhile, the Steelers are nearly in the playoffs and have 42-year-old Aaron Rodgers still slinging the football at a high level. It is a competitive group of teams in the mix, and it will be splendid to watch how the AFC unfolds.
 
 To start, the Broncos currently hold the one seed in the AFC, but just this past weekend, they suffered a crushing 34-20 loss against the Jacksonville Jaguars. To me, this team feels a little fraudulent because they have had too many late-game miracles. Bo Nix and the offense have not been the most consistent at the start of games, and in the playoffs, it is not a recipe for success. Denver is a 12-3 team but they have eked out one-possession games against the Titans, Jets, Giants, Raiders (x2), Chiefs and Commanders. The teams just listed have a combined record of 22-83 and are all terrible football teams. These games should not be close, but instead, Denver has barely escaped these games with wins and not losses. They have arguably the best defense in the league, but the swings of this offense really concern me, which is why I don’t see them going to the Super Bowl. 

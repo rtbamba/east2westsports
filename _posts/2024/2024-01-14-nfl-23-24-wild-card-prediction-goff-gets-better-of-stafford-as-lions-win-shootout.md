@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Wild Card Prediction- Goff gets better of Stafford as Lions win shootout"
 date: 2024-01-14
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 Rams vs Lions is the game circled on everyone’s calendar and this primetime game should be a blast. For the 1st time since the trade, Matthew Stafford comes back to Detroit and he plays the Lions in their 1st home playoff game in over 30 years which makes this game even more intriguing. Jared Goff plays against his former coach in Sean McVay and he'll surely be looking to prove a point to his previous team. I think we’re in for a high scoring battle and these fantastic offenses will go back and forth. 
 
  The Rams have been hot as of late and the offense has been great. They have so many skilled players and it makes it really hard to defend. Their running back Kyren Williams has been marvelous this season and he’ll have to play well against a good Lions run defense. The Lions run defense is ranked 2nd which means Williams will have to play with that extra juice tonight (FOX Sports defense rankings). For me, the Rams passing game is big because they could get a lot of success from that against an under average Lions secondary which ranks 27th in the league (FOX Sports defense rankings). Stafford has the luxury of 2 terrific receivers in Nacua and Kupp so it’s up to him to find them. The Lions gave up 200+ to Lamb 2 weeks ago and it’s a defense which is extremely vulnerable to the passing game. These offenses seem similar to me so the Rams defense has to stop the Lions playmakers like St. Brown and Gibbs. There is a lot of speed on Detroit’s offense and it’s a test for the linebackers to make sure they can’t get to the outside. Additionally, I want to see the Rams pressure Jared Goff and get him uncomfortable. The Lions have one of the best offensive lines and they don’t let you get past them easily. He cannot be given too much time or else he’ll find a receiver. The Rams have been playing good football and they’ll want to silence Ford Field in this Wild Card game. 

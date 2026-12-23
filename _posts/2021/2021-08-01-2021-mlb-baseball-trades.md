@@ -1,11 +1,10 @@
 ---
 title: "2021 MLB Baseball Trades"
 date: 2021-08-01
-categories: 
+categories: [NFL, Performances]
   - "mlb"
   - "player-performances"
 ---
-
 The 2021 MLB trade deadline just passed and teams were busy, giving away players and selling players. Some teams got eye-catching players to take them deep into the playoffs while others traded their best players. 
 
 The Washington Nationals and the Chicago Cubs gave away 17 players in total, 9 from Chicago and 8 from Washington. 

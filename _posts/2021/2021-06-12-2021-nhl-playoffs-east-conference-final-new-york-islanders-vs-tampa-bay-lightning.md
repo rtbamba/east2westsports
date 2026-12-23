@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs East Conference Final- New York Islanders vs Tampa Bay Lightning"
 date: 2021-06-12
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
  The East Conference Final is between the New York Islanders and the Tampa Bay Lightning, again. Last year, when they played each other in the same stage, the Bolts won the series in 6 games and went on to defeat the Dallas Stars to win the Stanley Cup. Tampa Bay eliminated 1 seed Carolina Hurricanes in 5 games while the Isles won against the Boston Bruins in 6 games. The Islanders won both series in this playoffs at the Old Barn, Nassau Coliseum which will move to Belmont next year. This big series kicks off from Amalie Arena in Tampa Bay, Florida on a Sunday 3:00 PM EST afternoon. 
 
 I loved the way New York played that series. After game 1, they played better, harder, and goaltending was great. Semyon Varmalov made up for the bad 2 games against Pittsburgh and went 4-1 in the Boston series. He faces the Tampa Bay top line which scared him last time. Last time these two played, Kucherov and Point were unstoppable so Pelech and his partner have to shut them down like how they did vs the Penguins and Bruins. Also, they have to figure out Andrei Vasilevskiy before it is too late. Not taking penalties will definitely help Barry Trotz’s teams and have to play to the whistle. Tampa Bay pretty much gets everything from their top line so **if** they can slow down the top 4, Stamkos, Hedman, Kucherov, and Point, I favor them to win the series against the defending champs. The 2nd line for New York has been marvelous this postseason. Bailey, Nelson, and Beauvillier combined for 32 points in 12 games and have the 2nd, 3rd, and 4th most points for them in the playoffs. Tampa Bay is tough but this team has been through a lot and can surprise Jon Cooper’s team. 

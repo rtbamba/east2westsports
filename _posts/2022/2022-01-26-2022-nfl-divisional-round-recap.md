@@ -1,12 +1,11 @@
 ---
 title: "2022 NFL Divisional Round Recap"
 date: 2022-01-26
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "player-performances"
   - "review"
 ---
-
 This weekend was perhaps one of the best NFL weekends ever. We witnessed 3 game winning field goals, both top seeds getting eliminated, and a thriller in Kansas City. Al Michaels said “This is officially lunacy,” for the ending of the Rams vs Bucs game. You could say that for this entire weekend. All four games were decided by one score and all had end to end action. 
 
  The craziness began with the Bengals vs Titans game on Saturday afternoon. Ryan Tannehill threw three picks and his team eventually lost the game to a game winning field goal by the rookie Evan McPherson who drilled a 52 yard field goal as time expired. The whole team showed so much emotion after that clutch kick and you might not believe it but Cincinnati is going to the AFC Championship. Joe Burrow got sacked nine times and still managed to throw for 348 yards. It was a full team effort and this team is 1 win away from going to the Super Bowl in SoFi Stadium. 

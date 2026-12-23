@@ -1,11 +1,10 @@
 ---
 title: "PL Week 29 Recap- City & Arsenal dominant, Blues flounder, and Newcastle beat Man Utd"
 date: 2023-04-04
-categories: 
+categories: [Premier League, Reviews, Performances]
   - "premier-soccer"
   - "review"
 ---
-
 Another weekend of the Premier League flew by and it didn’t disappoint. This weekend was highlighted by two manager sackings, a top four race match, an end to end match between the Bees and Seagulls, and a Man City vs Liverpool match we always enjoy. Match week 29 was awesome and it grabbed a lot of headlines. 
 
  The 1st match of the weekend was Manchester City vs Liverpool. My first reaction to the final score was just disbelief. These two teams have played thrillers in previous seasons and it’s incredible to see how much Liverpool has fallen. After the Reds took the lead early on, it’s like they fell asleep. They were stretched like pizza dough and at times it looked like they had 2 men at the back. We know Robertson and TAA like to go high up the pitch but they’re completely giving up their defensive duties. In the system that Klopp plays, they won’t win by doing this. If they change to a 3 centre-back and move the two fullbacks to midfielders, I think they’d have more success. On the 2nd goal, Liverpool were completely torn apart. The 1st thing I noticed right off the bat was Trent Alexander-Arnold’s positioning. He was where a right-winger should’ve been and was pressing Ake for the ball. Ake easily moved it up and TAA was caught out. While the England international jogged back, De Bruyne tapped the ball into the net to make it 2-1 City. TAA should’ve been back defending and City capitalized on the error. Overall, I didn’t see any competitiveness about the Reds and they were slow to every ball. City played great and it was another wonderful afternoon for the Etihad Stadium. Final score: 4-1 Man City wins. 

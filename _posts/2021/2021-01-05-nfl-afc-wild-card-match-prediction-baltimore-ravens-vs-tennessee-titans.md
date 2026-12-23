@@ -1,7 +1,7 @@
 ---
 title: "NFL AFC Wild Card Match Prediction- Baltimore Ravens vs Tennessee Titans"
 date: 2021-01-05
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 tags: 
@@ -9,7 +9,6 @@ tags:
   - "nfl"
   - "wild-card-match-predictions"
 ---
-
 This rematch between these two teams happens again this year. They played against each other last year in the Divisional Round with the Titans winning 28-12. The Ravens were the top seed last year and got shocked at home against the Titans who were the underdogs coming into that game. Lamar Jackson against Derrick Henry once again to kick off day two of the Wild Card matches. We are in for a close one in Tennessee.
 
 The Titans narrowly clinched their division with a last second of the post field goal from Samuel Sloman and won the game for the Titans 41-38 against the Houston Texans. Derrick Henry reached the 2,000 yard+ mark in the season with a 200+ yards and two touchdowns in that game. He was like The Hulk in running the football this season and is unstoppable. Along with the beautiful running game they have an impressive passing game. Ryan Tannehill the Tennessee quarterback has made that offense much stronger and led them to two straight playoff berths after he replaced Marcus Mariota midway of last season. It will push and challenge him against the great Baltimore pass rush. Those receivers really deserved a QB which they can rely on. They could very well beat Baltimore again and set themselves to the Divisional rounds. Tannehill will have to be precise and on his game because one miscommunication between him and his receivers could lead to an interception or even a pick six so he can't give the ball to Baltimore's defense when they are on offense. I think the Titans will play extremely well and start from where they left off last year in the AFC Championship game in the playoffs. The Titans are a team which can easily get on your nerves.

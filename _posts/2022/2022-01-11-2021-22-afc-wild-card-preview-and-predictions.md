@@ -1,12 +1,11 @@
 ---
 title: "2022 AFC Wild Card Predictions- Bengals beat Vegas, Bills win in Primetime, Chiefs roll past Pittsburgh"
 date: 2022-01-11
-categories: 
+categories: [NFL, Predictions, Reviews, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 Wild Card Weekend is sooner than ever and for the AFC, there were twists from Sunday afternoon to the Sunday Night Game between the Chargers and Raiders. It started with the Colts losing and getting eliminated by Jacksonville who also got the 1st overall pick. Then, Big Ben and the Steelers beat Baltimore to have a chance at the playoffs. Finally, Las Vegas surprised the Chargers with a last second game winning field goal in overtime to lock up the 6th seed in the playoffs. With the Raiders win, the Steelers clinched a spot in the playoffs. 
 
  The 1st game of the weekend is the Raiders against the Bengals, in Cincinnati. In their last meeting, Joe Mixon ran the ball 30 times and had 123 yards with a pair of touchdowns as well. Las Vegas got blown out 32-13 and for them, it’s going to be to force Joe Burrow to throw the ball. Another thing they have to keep an eye on is rookie sensation Ja'Marr Chase who has had a fabulous year. Even though the Bengals won their division and had a positive year, I’d consider them an underdog just because these players haven’t been to the playoffs in a while. They’ve had losing seasons going all the way back to the 2015-16 NFL seasons. Joe Burrow, Chase, and most of their team haven’t been in the playoffs. 

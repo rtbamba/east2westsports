@@ -1,11 +1,10 @@
 ---
 title: "NHL Playoffs 1st Round Overreactions- Flyers and Lightning to ECF, Avalanche out in 2nd Round"
 date: 2026-04-23
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 The Stanley Cup Playoffs are well underway and while it has only been a couple of days, there is a lot to take away. In the East, the Flyers are rolling over the Penguins but Sabres-Bruins has been a series that has stood out. In the West, all the series have extremely tight margins, but Stars-Wild is the one that tops the list. This is the best time of the year in the hockey world and there is plenty of entertainment, with three to four games a day.
 
  The first prediction I have from the playoff action so far is that the Flyers will go far into the playoffs, and an Eastern Conference Final victory would not be shocking. In the three games of the series, they have jumped out to a 3-0 series lead, winning two on the road and one at home. Last night, I watched Philadelphia dominate the Penguins, and all four lines contributed. The Flyers forecheck was aggressive, and they took the game to Pittsburgh, causing more offensive zone time and pressure on the Pens. Most of all, Philly’s goaltending has been incredibly special. Dan Vladar had the third best goals a game in the regular season, and he continued his form into the playoffs, as the Flyers have the third best goaltending in the playoffs [too](https://www.espn.com/nhl/stats/player/_/view/goaltending/season/2026/seasontype/2/table/defensive/sort/avgGoalsAgainst/dir/asc). They have had stable and reliable goaltending, making it difficult for Pittsburgh to get on the board. They have a lot of young guys making plays, like Porter Malone, and this is a team that is easy to get behind. The Flyers are a hardworking hockey club and there are good things coming for them in these playoffs. 

@@ -1,11 +1,10 @@
 ---
 title: "NFL Super Bowl Team Performance- Tampa Bay Buccaneers"
 date: 2021-02-15
-categories: 
+categories: [NFL, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 The Tampa Bay Buccaneers are the Super Bowl LV (55) champions! It was a big team effort that led them to becoming the champs. Both sides of the football did their part in the tall task to beat the defending Super Bowl Champs the Kansas City Chiefs by a dominant score. A few  players stood out to me in their win and their performance is definitely praiseworthy.
 
 The 4 linebackers Jason Pierre Paul (J.P.P), Shaquil Barrett, Devin White, and Lavonte David- I’ve mentioned these players so many times before about how they can be troublesome for the quarterback and are the players to look out for in each game. All 4 were great and were moving in different parts of the field consistently. Pierre Paul is generally used as a pass rusher and in this game he made Mahomes uncomfortable in the pocket and forced him to scramble. Same thing with Shaquil Barrett; Barrett got a sack and kept on pushing Mahomes back and back on the field on some 4th downs late in the 4th quarter. Lavonte David made some great plays in the game and was another key player in the defense. Lastly, Devin White got an interception in the end zone late in the 4th and made good tackles in this game. He probably played the best out of the other 3 even though everyone was tremendous. These 4 made a huge impact in this game and the defense was so successful mainly because of them. If the whole defense could have gotten the MVP award the Buccaneers defense definitely deserved it in stopping Patrick Mahomes which is a tall task.

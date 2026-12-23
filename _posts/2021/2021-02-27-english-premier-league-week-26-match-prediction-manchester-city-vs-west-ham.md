@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 26 Match Prediction- Manchester City vs West Ham"
 date: 2021-02-27
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 Both of these teams are arguably in the best Premier League form right now. Manchester City got their Belgian midfielder Kevin De Bruyne back from an injury while West Ham’s striker Michael Antonio returned for them. Two key players who will make a big difference in this exciting game. Both of these sides have been going in the right direction right now and will be fun to watch on an early Saturday morning from Etihad Stadium in Manchester. 
 
 West Ham have taken such a big leap from last year when they ended up in 16th place to being a UEFA Champions League contender for next year in 4th place right now. I’m sure David Moyes will be very pleased with his team this year, especially if they come out with at least a point vs City. Jesse Lingard is having the best time with the Hammers and will probably want to stay permanently and not on loan from Manchester United. This team needs him and will do anything to make him stay with them. Their defense will have to be top notch vs City because they will cash in on any silly mistake. Usually in games, Manchester City dominate possession so whenever West Ham get a chance, they need to at least get a shot on the net to test Ederson. Whatever opportunities they get, they have to be clinical on them. I have a very strong gut feeling that West Ham will be the team to not let Man City get a win. 

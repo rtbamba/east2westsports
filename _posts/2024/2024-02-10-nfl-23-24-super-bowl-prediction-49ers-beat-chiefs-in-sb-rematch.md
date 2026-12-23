@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Super Bowl Prediction- 49ers beat Chiefs in SB rematch"
 date: 2024-02-10
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 The finale of the NFL is upon us and it’s a superstar showdown. Patrick Mahomes is in yet another Super Bowl and he’ll be looking to win back to back trophies for his Chiefs. Kansas City were brilliant last week against the top seeded Ravens and it was an incredible job by their defense. For the 49ers, they started extremely slow last week against Detroit but they ramped it up over the course of the game and finished on a good note. These two teams played in 2020 in the Super Bowl and we’ll see who’ll win this rematch. 
 
  The 49ers edged their way to victory last week but they have to start quicker in this game. If they get in a hole early against Andy Reid’s team, it’ll be tough for them to come back. The offense has to get going early and Brock Purdy needs to be exceptional. The 49ers biggest regular season game was against the Ravens and it was a pretty ugly game for Purdy. Purdy doesn’t need to be better than Mahomes but he needs to be decent because of the tremendous players he has on offense. One of the biggest matchups in this game is Samuel and Aiyuk vs Sneed and McDuffie. This Chiefs cornerback duo have shut down receivers all season long and they’re elite. The Niners wideouts need to exploit the secondary because scoring points is the only way they’ll win. The Chiefs run defense is solid so I’m expecting a lot of targets for Aiyuk and Samuel. In addition to this WR duo, the Niners have the best running back in all of football. In this game, CMC might not have a lot of production on the ground so I’m expecting Kyle Shanahan to use him in the passing game. He can be effective for short slants and that’ll take away some of the attention on the receivers. The Chiefs defense only gave up 10 points last week so it will be challenging for Purdy’s offense. 

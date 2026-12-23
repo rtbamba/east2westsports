@@ -1,14 +1,13 @@
 ---
 title: "NFL NFC Divisional Round Match Prediction- Tampa Bay Buccaneers vs New Orleans Saints"
 date: 2021-01-16
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 tags: 
   - "buccaneers-vs-saints"
   - "nfl-divisional-round-match-predictions"
 ---
-
 Tom Brady vs Drew Brees part three as both teams meet one of their NFC South teams. The Saints hold the aces in the series with winning both games by a big margin. The oldest quarterback battle commences on Sunday evening as the last game of the weekend at the Mercedes Benz Superdome in New Orleans. This one should be a thriller in the Divisional Round. 
 
 The Bucs coming into this game probably feel pumped up after an exhilarating win against Washington. Tom Brady played perfect and wasn’t ready to lose in the Wild Card again. The receivers had a handful of drops but otherwise the offense was downright spectacular. But that was Washington, now it's the New Orleans Saints against whom they’ve struggled against in the season. The first one was a 23-34 loss and the second one was a 38-3 brutal loss at home. This is the team they have had the most problems with. Tom Brady had thrown 5 total interceptions in those two games and was not on his game. The whole team wasn’t in fact. The Saints are an aggressive defense and it is hard to take deep shots against those breathtaking cornerbacks and safeties. If Brady wants to keep his hunt alive for his seventh Super Bowl ring he will have to play loads better than the first two. It’s not only the offense that is playing average against the Saints it is also the defense. That defense has been frightening all year but they seem to shut down against New Orleans. If they want to win this game they have to step up a few notches in how they play or else it will be a long night for them. This is the Bucs chance to prove how powerful they can be by beating their division rival.

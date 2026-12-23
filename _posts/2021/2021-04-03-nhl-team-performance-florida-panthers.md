@@ -1,11 +1,10 @@
 ---
 title: "NHL Team Performance- Florida Panthers"
 date: 2021-04-03
-categories: 
+categories: [NHL, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 This team from the Central Division is tied for 1st in the NHL and has a 4 game winning streak. The Florida Panthers are a team which probably nobody expected to be sitting in the top of the Central Division. They are tied with the Tampa Bay Lightning for most points in the NHL with 52 which seems pretty unbelievable.
 
 Their two goalies Sergei Bobrovsky and Chris Drieger have been excellent. Of course both of them haven’t been as good as Andrei Vasilesky of the Lightning or Fleury of the Golden Knights but they’ve been good enough to lead the Panthers to wins. Both of them hold a save percentage over .900 which is ideal. They have to keep that up and continue leading the Florida Panthers to victories. 

@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 16 Prediction- Dolphins make statement by beating Cowboys"
 date: 2023-12-19
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 Two 10-4 teams square off on Christmas Eve and both these teams haven’t beaten any good teams. The Cowboys beat the Eagles once but other than that, they’ve struggled against the big teams. The Dolphins on the other hand haven’t beaten any good teams and these last 3 games are big for them so they can establish themselves as real Super Bowl Contenders. This game will be the highlight of Sunday and a lot of people will be watching this afternoon game in Florida.
 
  The Cowboys were destroyed last week against Buffalo but they got lucky as the Eagles also lost on Monday Night. We all know about Miami’s fast offense so Dallas has to do something to slow them down and take away the big plays. The Cowboys have a great defense and they have to be better against Tua’s flying offense. Their focus has to be on Tyreek Hill because he has torn defenses this year and the Dallas secondary has to break his partnership with Tua. Additionally, Tagovailoa gets the ball out quickly so the Cowboys defensive rushers have to be really fast and get to him before he can get the ball to his speedy receivers. I feel Tua sometimes struggles with pressure so the faster they pressure him, the more uncomfortable he’ll be. Dallas also needs to keep an eye on everyone because Miami is a creative team and they use players in different ways. Sometimes they go with 2 running backs, they do a lot of jet sweeps, and tosses. The Cowboys have to be attentive and they cannot give the speedy players much space. For Dak’s offense, they absolutely need to get the ball to other players. I don’t think CeeDee Lamb will have a big game so the others have to step up. His battle with Ramsey will be tough and a matchup to definitely watch. I say this every time but they can do more with the running backs. They have to get Pollard involved in different things and get him to break out. I’ve seen them run through the middle unsuccessfully with him way too many times and I don’t think that’s his strength. He has to be a more prominent part of this offense and I want to see Mike McCarthy use him more. Another loss could be demoting for them and they have to play much better than they did at Highmark Stadium.

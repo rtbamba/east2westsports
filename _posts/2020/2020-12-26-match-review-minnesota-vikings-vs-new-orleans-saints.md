@@ -1,11 +1,10 @@
 ---
 title: "Match Review-Minnesota Vikings vs New Orleans Saints"
 date: 2020-12-26
-categories: 
+categories: [NFL, Reviews]
   - "nfl"
   - "review"
 ---
-
 This rivalry game was desperate for both teams. The Vikings needed to win to stay alive in the playoff hunt. The Saints needed to win this to clinch the division instead of the Tampa Bay Buccaneers. It started out equally and the teams were locked together but then the Saints went on 100 mph as the Vikings slowly ran out of gas. But the top story of that game was Alvin Kamara. He totaled 172 yards and 6 touchdowns which tied the NFL record for most touchdowns. He dominated the whole game starting from a 40 yard rush touchdown to a 6 touchdown day. He got the points for the Saints that whole afternoon. Brees didn't do much, he threw 311 yards and no touchdowns along with 2 interceptions. It wasn't the most ideal game for him but overall it was as they won 33-52 as eliminated the Vikings from the playoffs and they clinched the division. It was an exciting high scoring game which the Saints topped.
 
 1st Half-

@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 30 Match Reviews"
 date: 2021-04-06
-categories: 
+categories: [Premier League, Reviews]
   - "premier-soccer"
   - "review"
 ---
-
 This Premier League Weekend held some upsets and big wins for some teams. I’m going to give a quick review of these important matches this week. 
 
 **Chelsea vs West Brom-** This game probably looked like a one sided game but it went totally the other way. The scoring started in the 27th minute when the Chelsea American striker Christian Pulisic finally scored for the Blues under Thomas Tuchel. The game immediately changed when Chelsea’s defender Thiago Silva who just came back from injury got his second yellow which equaled a red card. West Brom missed so many chances but finally took advantage of their man edge. Matheus Periera completed his brace with 2 goals in two minutes in the midst of the 45th minute stoppage time to give the Baggies a 2-1 lead right before halftime. The 2nd Half was even worse for Chelsea as they got stomped by the 19th place team. Callum Robinson made it 3 right before Mbaye Diagne made it 4, 5 minutes later. Mason Mount made it 4-2 to give the Blues some hope 3 minutes later but they could not. To finish the game, Robinson completed his brace 3 minutes into stoppage time. The final score was 5-2 and it was a very disappointing loss for Chelsea but a huge win for Sam Allardyce’s  team.

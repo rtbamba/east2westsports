@@ -1,11 +1,10 @@
 ---
 title: "Manchester United Team and Player Performances"
 date: 2022-04-13
-categories: 
+categories: [Premier League, Performances]
   - "player-performances"
   - "premier-soccer"
 ---
-
 There’s only a fifth of the Premier League season left and it seems unlikely that Manchester United are going to get a spot in the Champions League for next year. Their form in the last 5 has been far from good and after a loss to Everton, they might be placed in Europe’s 3rd tier competition, the Conference League. They are in 7th place and still have to play Arsenal, Liverpool, and Chelsea which are teams pretty hard to beat. 
 
  What I feel is wrong with Man United is the players they have and their ability to work as a team. Ronaldo has been great so far in the season but when he plays, United are essentially playing with 10 men for defense. The 2 Robbies talked about this earlier in the season and to quote their words, “Will Ronaldo’s contribution through 90 minutes be a plus or a minus for the team”? To me, I feel like they’ve lost more than they have gained. In the Everton game, he barely had any touches and was just a figure on the pitch. If United got a younger striker instead of a 36 year old, the movement would be better and the contribution would have been higher. Christiano Ronaldo is one of the best to ever play the game but he’s not the same player he was a few years ago. 

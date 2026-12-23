@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs West Conference Final- Montreal Canadiens vs Vegas Golden Knights"
 date: 2021-06-13
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 The Vegas Golden Knights face the Montreal Canadiens in Game 1 of the Conference Final from T- Mobile Arena in Las Vegas. This game kicks off on Monday at 9:00 PM EST from the Fortress. The Habs swept the Winnipeg Jets while the Knights won against the Colorado Avalanche in 6 games. Vegas are favored to win the Stanley Cup with +115 while the Habs are at +1000 according to Pointsbet. Montreal is the biggest underdog this year and they somehow made it to this stage. This series looks one-sided but the Canadiens have a lot in them. 
 
 The Habs are surprising every single hockey fan. I didn’t expect them to get past the 2nd Round but now they are in the 3rd Round and are 4 wins away from making it to the final. They flew through the Jets in 4 games and now face a Vegas team which beat the best team in the league. Their goalie Carey Price has been exceptional all playoffs long and are pretty much the reason they are still in the playoffs and are representing the North Division. They have 4 shorthanded goals which is the most by any team in the playoffs. The defense has been great and might be able to get some more shorties in this series. This team has to clear the puck out of their defensive zone when they have the puck and not give it away. The Canadiens biggest challenge is not the team themselves. It is a full house of die-hard fans which the Habs are not used to.

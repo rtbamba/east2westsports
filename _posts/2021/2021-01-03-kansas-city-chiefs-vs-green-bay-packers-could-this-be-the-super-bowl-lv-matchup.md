@@ -1,13 +1,12 @@
 ---
 title: "Kansas City Chiefs vs Green Bay Packers. Could this be the Super Bowl LV matchup?"
 date: 2021-01-03
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "predictions"
 tags: 
   - "super-bowl-lv-prediction"
 ---
-
 It might be a little too early to say which teams will play in the Super Bowl but it is looking fairly clear. These two team's quarterbacks are the top two Most Valuable Player(MVP) Candidates in the NFL. These two teams are both first in their separate conferences and control the field. It will be an exciting matchup if it does happen but their have been lots of upsets in previous years so don't assume that. But these two teams are the leaders and are playing the strongest in the NFL till now. Here is why this could be a potential Super Bowl.
 
 The quarterbacks are playing as good as they can play this season. They are both competing against each other for the MVP because both of them are playing that way. Here is a little bit about each quarterback.

@@ -1,12 +1,11 @@
 ---
 title: "2022 Super Bowl LVI Pick-  Bengals win at SoFi, Rams lose Super Bowl again"
 date: 2022-02-12
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 The Super Bowl is just a few days away and I have a feeling this Super Bowl will go down to the wire. The Rams and the Bengals have won two games in the playoffs by three points and I’d be really surprised if the game ended by a difference of more than 7 point. For the Bengals, they shocked Arrowhead and the Chiefs by winning while down by 18. The Rams quieted the many 49ers fans in SoFi by a great finish to the game. This Super Bowl might have been the unlikeliest of teams but I’m sure we’ll get a really good game (and halftime show) on Sunday Night. 
 
  The Cincinnati Bengals have one of the best stories to tell this season. They won a very evenly matched AFC North division, beat the 2 seed in the AFC twice, and also beat the one seed of the AFC. Joe Burrow and his team were down by 18 at halftime at Chiefs Kingdom and I couldn’t believe they won. To even have the mentality and strength to go against Mahomes while being down 3 possessions is mind blowing and to win, I was dumbstruck. Joe Burrow led his team back from a pretty big deficit and sent his team to the Super Bowl with a gritty performance. The defense came back and only gave up a total of 3 points in the remainder of the game compared to when they gave up 21 in the 1st Half. I feel like the biggest question for me is which player is going to cover Cooper Kupp? If they double cover him, that could mean Odell Beckham is more open, but if they play one on one with Kupp, he will get open too easily. I feel like they should play two safeties high and bring the safeties in to help with Beckham and Cooper Kupp. They did that against the Chiefs with Kelce and Hill so I expect them to do that again against these two amazing receivers. For the 1st time in 33 years, the Bengals are in the Super Bowl. This team is not going to make it easy for the hometown LA Rams and are going to give it everything they’ve got. 

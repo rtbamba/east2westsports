@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Stanley Cup Final Match Prediction- Montreal Canadiens vs Tampa Bay Lightning"
 date: 2021-06-28
-categories: 
+categories: [NHL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 The Stanley Cup Final is ready to go as the heavy underdogs, Montreal Canadiens face the defending champions the Tampa Bay Lightning. The Habs Artturi Lehkonen scored in Overtime to upset the Golden Knights in 6 games while Yanni Gourde scored the series winning goal shorthanded vs the Isles in Game 7 to win 1-0. The Bolts are trying to repeat being Champions as Montreal’s goal is to complete their underdog story and lift the Cup for the 1st time since 1993. Game 1 kicks off on a Monday night at 8:00 PM EST from Amalie Arena in Tampa. 
 
 The Habs story is tremendously tremendous as Eddie Olczyk would say. They weren’t expected to make it past the 1st round by here they are, holding their heads tall as Stanley Cup finalists. They are a hard checking team when those big 4 defenseman lead them. They give no room and it is hard to play against them. They shut down important players like Mark Stone who had 0 points in that series so you expect them to do the same to Nikita Kucherov and Brayden Point. Carey Price has been absolutely rock solid in the playoffs and would probably win the Vezina Trophy if it were for the playoffs. He has kept his team in games when they are struggling and this moment must mean a lot to him. Every player on the ice is making a difference for them. From Philip Danault winning faceoffs to Cole Caufield scoring goals, they all make an impact in their success. I expect physical hockey from the Habs and if they can take Game 1 in a thundering arena. 

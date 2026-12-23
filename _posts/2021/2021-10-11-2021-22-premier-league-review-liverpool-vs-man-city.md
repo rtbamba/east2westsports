@@ -1,11 +1,10 @@
 ---
 title: "2021-22 Premier League Review- Liverpool vs Man City"
 date: 2021-10-11
-categories: 
+categories: [Premier League, Reviews]
   - "premier-soccer"
   - "review"
 ---
-
 The last match of the weekend and the last match before the international break was Liverpool vs Man City. This match was delivered as advertised on television and paper. The skill level on these two teams are incomparable to any other team in the league. Salah was a king on the pitch that day, Ederson had some great passes and almost assists, and the passing from City was marvelous. 
 
 First off, the noise at Anfield was electrifying. That whole stadium was making some serious noise. The 1st half started strong for Liverpool but by the 15th minute, it was all Man City. Every time Liverpool got the ball back, they just gave a bad pass back to City and that is what happened for the next half an hour. It was surge after surge and it must have been a miracle that it was 0 to 0 at halftime. Salah and the forward three barely had any touches on the ball in that half. 

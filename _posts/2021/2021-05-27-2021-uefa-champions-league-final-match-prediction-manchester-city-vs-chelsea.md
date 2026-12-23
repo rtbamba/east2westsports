@@ -1,11 +1,10 @@
 ---
 title: "2021 UEFA Champions League Final Match Prediction- Manchester City vs Chelsea"
 date: 2021-05-27
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 The last match of the season for both these clubs and it is a good one. The final of the UEFA Champions League between Premier League Champions Manchester City and 4th Place Chelsea. It is a battle between two English teams for the 4th time this season. These two clubs played each other a little less than 3 weeks ago and in that the Blues won 2-1. They also faced off in the FA Cup semi finals and in that game Hakim Ziyech had the game winning goal to send Chelsea to the final. On a Saturday afternoon from Estádio do Dragão in Porto, Portugal. 
 
 Chelsea didn’t end their season great and will have to play perfect against City to win. They are 2-0 against City under Thomas Tuchel and this game is the most important out of all of them. They lost 2-1 to Villa along with a red card which is not good at all. I feel Werner is playing better and is fitting along nicely with this team. He is getting chances, space, and room to make moves and support his team. Unfortunately for him, the goal usually gets disallowed due to offsides. I also feel Mason Mount has been marvelous this year. He led this team for most of the campaign and they wouldn’t have been at this stage without him. Chelsea have so many playmakers on their team but have to attack City’s defense and not let them get comfortable at all. 

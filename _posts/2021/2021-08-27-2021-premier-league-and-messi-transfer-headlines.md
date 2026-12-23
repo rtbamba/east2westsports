@@ -1,12 +1,11 @@
 ---
 title: "2021 Premier League and Messi Transfer Headlines"
 date: 2021-08-27
-categories: 
+categories: [Premier League, Reviews, Performances]
   - "player-performances"
   - "premier-soccer"
   - "review"
 ---
-
 There have been some absolutely epic transfers in the Premier League and one other regarding Lionel Messi. The Premier league was already so competitive but now it has gone to the extreme with these new signings for the big clubs. But, there are still 3 more days for teams to receive and give away players as the deadline is 6:00 PM EST on August 30th. 
 
 The most recent transfer, and the best in my opinion, is Christiano Ronaldo coming back to Manchester United as they signed him from Juventus for 24 Million dollars per year. City were going to get him but couldn’t afford him so United went ahead and got their former superstar back. It will be fun to see him play with Fernandes, Sancho, and Pogba this year and will score a lot of goals. 

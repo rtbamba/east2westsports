@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 17 Prediction- Ravens clinch top seed with win vs Dolphins"
 date: 2023-12-30
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 The top two teams in the AFC play against each other this Sunday and there is a lot at stake. The Baltimore Ravens, arguably the hottest team in the league, can clinch the top seed with a win against Miami which means they get a 1st round bye and home field advantage throughout the playoffs. If Miami wins this, they become tied with the Ravens and if they also win next week’s game vs Buffalo, they will get the 1st seed. There are a lot of implications and we’re in a treat from Baltimore on Sunday afternoon. 
 
  The Dolphins got a huge win last weekend against Dallas and they finally proved they can beat a winning record team. It felt like a playoff game and it was one they needed to win desperately. Their focus shifts to the Ravens now but they won’t have Jaylen Waddle in this game (multiple sources). That’s a huge miss in my opinion and they’ll be missing one of their key receivers. Since Waddle is out, Hill has to step up and I’m sure Tua will be looking for the “Cheetah” all game long. Baltimore’s defense is fast, as shown last week against the 49ers, and Tua’s release will have to be fast or he’ll be in for a similar night Brock Purdy had. The Niners gifted the Ravens lots of opportunities and Tagovailoa has to be extremely aware. They have a better chance of winning if they keep the crowd quiet and if I were them, I’d slow the game down and not rush. On the defensive side, the Dolphins defense has to be spot on and they have to put a lid on Lamar Jackson. He cannot boss the game and it would change a lot of things if they can keep him contained. In addition, the secondary has to do a better job because CeeDee Lamb had a big game last week and Zay Flowers could also put up that type of performance. They play the best team in the NFL and Tua’s team will have to have one of their best performances.

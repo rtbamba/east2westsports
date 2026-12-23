@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 17 Prediction- Cowboys take down 11-4 Lions"
 date: 2023-12-28
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 In a special edition of Monday Night Football, the Lions visit the Cowboys on Saturday Night. The Lions haven’t had a very tough schedule this season and this game is the hardest of their season in their buildup to the playoffs. They finally claimed their 1st division title since 1993 and they’re in the thick of the top seed race in the NFC. For the Cowboys, they return home to their fortress after dropping 2 straight to the Bills and Dolphins on the road. Dallas is unbeaten at home this season and they’ll be looking to keep that streak going against Detroit. 
 
  First off, congrats to the Lions for clinching the NFC North for the 1st time since 1993. It’s been an amazing season for them and whether you love ‘em or hate ‘em, you should admire how far they’ve come. They finished 3-13-1 two seasons ago,  they were 9-8 last season, and now they’re 13-4 with full confidence. The turnaround has been incredible and they’ve established themselves as one of the NFC’s giants.  Their offense stats are mind blowing with their skilled group including Amon-Ra St. Brown, David Montgomery, Jared Goff, and Jahmyr Gibbs. They rank 3rd in total yards a game, 5th in passing yards a game, they’re 3rd in rushing yards a game, and they’re 6th in receiving yards a game (ESPN Offense Stats). Those are some good numbers and  they put up a lot of points each game. The Lions running back Jahmyr Gibbs is a rookie and he has become a bigger part of this offense over the season. It was mostly Montgomery at first but Gibbs is getting more usage and in my opinion, he is the better back. They’re splitting carries now and both are extremely productive. This duo will be dangerous in the playoffs and they have it in them to take over the game and finish it. The offense should have no problems and I feel they’ll put up points easily. The Lions defense faces their biggest test of the season and it’s a challenge to stop Dak’s offense. They have to defend the pass well because Dallas is pass-heavy and they don’t run too much. This could be a playoff opponent for the Lions in the near future and beating the Cowboys on the road could boost them even more. 

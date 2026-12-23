@@ -1,11 +1,10 @@
 ---
 title: "Top 10 NHL Players of the Playoffs"
 date: 2022-06-15
-categories: 
+categories: [NHL, NFL, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 We’re nearing the end of a marvelous NHL Playoffs which had some truly memorable and remarkable plays. There were 10 players in this playoff span who I think made the greatest impact for their team. 
 
  Jordan Binnington. He wasn’t the starting goalie for the Blues in the playoffs but ever since Husso got pulled vs the Wild, Binnington has taken command. He’s made unreal saves and has been solid for St. Louis in the playoffs. His injury was costly to the Blues and they eventually lost to the Avalanche. He was the star of the St. Louis Blues in the playoffs. 

@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 2nd Round- New York Islanders vs Boston Bruins"
 date: 2021-05-29
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 The 1st game of the 2nd Round kicks off from TD Garden, Boston on Saturday at 8:00 PM EST. The New York Islanders visit the Boston Bruins in the East Division matchup. Boston defeated the Washington Capitals in 5 games while the 4th seeded Isles prevailed over the top seeded Pittsburgh Penguins in 6 games. The goalies for both hockey teams were super as Ilya Sorokin of New York went 4-0 in his 4 starts against Sidney Crosby while Tuukka Rask went 4-1 in 5 starts against the Great 8 Alex Ovechkin. This series will be really fun and I’m guessing every game will be close.
 
 The New York Islanders “wowed” me against the Pens. They produced tons of offense unlike how they did in the regular season while having a good and aggressive backend. Their 2nd line which consisted of Josh Bailey, Brock Nelson, and Anthony Beauvillier. Bailey had a huge overtime winner in Game 5, Nelson had a pair of goals and an assist in their series-sealer in Game 6, and Beauvillier was great throughout the series. They did the job on home ice which was at Nassau Coliseum in Long Island, New York, they were aggressive but didn’t take many penalties, and had a good forecheck. Speaking of forecheck, they forced Pittsburgh to give up the puck and that turnover led to good things. It led to goals, shot on goals, and power plays because Pittsburgh was caught out of position. They mostly took away Crosby, Rust, and Guentzel which supported them largely. Crosby was held to one goal this series which is hard to do. They have to have the same recipe which they used to stop the Pen’s top 3 to stop Bergeron, Marchand, and Pastrnak. It will be a tough series for them but with Barry Trotz as their head coach, anything is possible.

@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 10 Review- Dolphins, Bills, Jets, Cowboys lose, Chiefs, Bengals, Eagles, and Chargers win"
 date: 2023-11-08
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "review"
 ---
-
 Week 10 of the NFL contained some absolutely exhilarating games led by Josh Dobbs and C.J Stroud taking their teams to victory. Dobbs, who just got signed by the Vikings was called upon to fill in for the injured Jaren Hall and he ended up getting the win for Minnesota. While that was happening in Atlanta, C.J Stroud had a stunner of a game in Houston and posted 470 passing yards along with 5 passing touchdowns. Those are some Patrick Mahomes stats right there and this rookie has taken the Texans to a 4-4 record. 
 
  The first NFL game in Germany was this weekend and it was an AFC battle between the speedy Dolphins and the defending Super Bowl Champs, the Chiefs. For the Dolphins, it was a big chance to prove that they can beat a strong team while the Chiefs wanted to prove they’re still a top team without Tyreek Hill. The Chiefs got to Frankfurt on Friday so they might’ve started slow but it seemed like the Dolphins were the ones who took the toll of jet lag. At halftime, the high scoring Dolphins we’re accustomed to were down 21-0 and it felt like game over. As surprising as it sounds, it was the defenses who kept their teams in the game and both offenses didn’t do too much. It was a relatively low scoring game and in the end, it was too big of a hole for the Fins to come back from. I thought Hill and Waddle were kept in check by Kansas City’s defense and they showed everyone they are a legit defense. At the end of it, it was a real missed chance for Miami and as they head into their bye week, they’re 0-3 against teams with winning records, a stat which is not a recipe for playoff success. 

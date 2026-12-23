@@ -1,12 +1,11 @@
 ---
 title: "2022 NFC Divisional Round Predictions- Packers get through Niners, Rams startle Buccaneers"
 date: 2022-01-22
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 The pair of NFC games that are upcoming for the Divisional Round are surely going to be thrilling. The 49ers visit Lambeau Field on Saturday Night and Sunday’s 1st game is between the Rams and the Bucs. I’m excited for both games in this Divisional Round Weekend. 
 
  First up is the Niners visiting the well rested Green Bay Packers at Lambeau Field. The 49ers fought through to silence the Dallas crowd and are definitely going to give Aaron Rodgers a challenge. The defense was great against Dak and is not going to make life easy for the Packers offense. They held up a pretty good Dallas offense and will hope to continue to do that against Green Bay. Nick Bosa is back, which is important for the 49ers. For the offense, I liked their running game with Deebo Samuel and Eli Mitchell. They stuck with it and got 37 carries for 168 yards along with 2 touchdowns. The Packers defensive front isn’t great so they can expose that part of the GB defense. Their run game can play a huge part in this game if they stick to it and get yards off it. This San Francisco team led by Kyle Shanahan came here to play and I don’t think they'll leave Green Bay without a fight. 

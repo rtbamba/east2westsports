@@ -1,11 +1,10 @@
 ---
 title: "Premier League Performance- West Ham"
 date: 2021-12-05
-categories: 
+categories: [Premier League, Performances]
   - "player-performances"
   - "premier-soccer"
 ---
-
 West Ham played outstanding against Chelsea and put on a show for their fans. We saw persistent defense, clinical shooting, and a heck of a shot from them in that game. The back three did a really good job with help from Declan Rice and the other midfielders as well. It was a team effort to beat Chelsea and stay in the top four of the table. 
 
   At the beginning, they were really deep and were holding on. After Chelsea scored, that was a wake-up call for them. They had a chance which was saved on the line and finally scored in the 40th minute. The press by Bowen was fantastic and he pressured Mendy who could have cleared the ball out of harm’s way but held on. Bowen won the penalty and Lanzini calmly scored to equalize. That was a huge goal to get the crowd going and the players going as well. They conceded at the brink of halftime to Mount but overall was a pretty good half for the Hammers. 

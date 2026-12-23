@@ -1,12 +1,11 @@
 ---
 title: "2021-22 Premier League Match Week 28 Prediction- Manchester City vs Manchester United"
 date: 2022-03-06
-categories: 
+categories: [Premier League, Predictions, Performances]
   - "player-performances"
   - "predictions"
   - "premier-soccer"
 ---
-
 The final Premier League meeting between Manchester City and Manchester United is here and this time the stakes are higher. Man United are losing grasp for 4th place as the results have just not been there for Rangnick’s side. Manchester City are under pressure from Liverpool after they closed the gap to three points on Saturday. City need this game to regain their 6 point advantage for first place and United need this game to keep their European Football dreams alive. Who wants it more?
 
  Last weekend against Watford, Man United played great but they just weren’t clinical in front of goal. I expect City to have most of the ball so when United do get a counter attack chance, they have to finish. They have a series of tough games to follow this and a win at the Etihad could really boost them. I feel they are going to contest City more in this game because they are more healthy and the players are performing better. Jadon Sancho and Bruno Fernandes have been playing some outstanding football and I feel like they'll be the danger men in this game. Also, Ronaldo will be out in this game due to injury, tells “The Athletic”. That means Rashford might have to step up and play better than he has been playing. This United team today has to be creative and can’t give City too much of the ball. If they do that, United will be faced by constant waves of attack. It’s tough to beat City but if anyone can, it’s their crosstown rivals Manchester United. 

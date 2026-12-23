@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Wild Card Prediction- Tyreek's return is sour as Chiefs beat Dolphins"
 date: 2024-01-11
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "premier-soccer"
 ---
-
 We have one of the best playoff games on Saturday Night and the Dolphins playing the Chiefs brings a lot of storylines. It will be around 0ºF game with wind in the night so Arrowhead will be rocking. One of the biggest stories this weekend is Tyreek Hill coming back to Kansas City to play against the Chiefs. It’ll be interesting to see how he is welcomed and the Cheetah will be trying to silence that intimidating crowd. The Dolphins had the division within grasp but a couple slip-ups in the last few weeks means they have to travel to a freezing Missouri instead of playing at warm Miami. This should be a tight one between Tua Tagovailoa and Patrick Mahomes. 
 
  The end of the regular season for Miami wasn’t great and they allowed the 2nd seed to fall through their hands. Instead of playing in Florida as the 2nd seed, they have to travel to a cold climate as the 6th seed. The injuries they’ve suffered haven’t helped and now they play the reigning Super Bowl champs. The encouraging news for them is that Mostert and Waddle are expected to play which is big for their offense. Waddle can complement Hill against the tough KC defense and give Tua more options. Kansas City will probably double coverage 1 of them and that’ll give more room for the other. For Miami’s defense, this is a huge test for them against the magical Mahomes. I expect KC’s defense to quiet Miami’s offense and Miami’s defense has to match that. Mahomes gets on another level in the playoffs and the Fins’ defense has to play well. They played the Chiefs in Germany earlier in the season and they’ll have to play much better in this game. 

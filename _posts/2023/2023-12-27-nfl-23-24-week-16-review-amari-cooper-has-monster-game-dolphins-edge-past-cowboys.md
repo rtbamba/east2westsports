@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 16 Review- Amari Cooper has monster game, Dolphins edge past Cowboys"
 date: 2023-12-27
-categories: 
+categories: [NFL, Reviews]
   - "nfl"
   - "review"
 ---
-
 Week 16 was a big week for the wide receivers as more than 10 receivers racked up more than 100 yards. The action was spread across 4 days and it was a jolly NFL weekend. In the AFC, the entire AFC South division lost so nothing changed there but the AFC North had a lot of action. The Bengals another divisional game to the Steelers, the Ravens kept rolling, and the Browns crushed the C.J. Stroud-less Houston Texans. It was a good week for the AFC East as all four of their teams won and the Bills and Dolphins got big wins to keep it tight at the top. In the NFC, the Lions, 49ers, and the Eagles are tied for the 1st seed with their 11-4 records so it’ll be an important last 2 weeks for these 3 teams. 
 
  One of the big games on Sunday was the Texans against the Browns and it was the Amari Cooper show in this one. He and Flacco have only played a couple games together but they have great chemistry already and Cooper is stepping up for Cleveland. They need that reliable receiver in the playoffs and that Flacco Cooper connection will be big. Having a pocket quarterback helps Cooper because Flacco throws more than Watson and is definitely better in the passing game. Cooper broke a bunch of franchise records in this game as he went for 11 catches, 265 yards, and 2 touchdowns. The defense was solid once again and the Browns are becoming the complete team that others should be afraid of. On the Texans side, they really missed Stroud in this game because Keenum and Mills weren’t very good. This team has gotten no break with injuries and if they are to make the playoffs, they’ll be without Tank Dell who suffered a season ending injury. Nico Collins and Stroud need to get things going in the offense this week because as of now, they’re in the 8th seed which won’t make the playoffs. Final Score: 36-22 Browns win. 

@@ -1,11 +1,10 @@
 ---
 title: "Match Review- Kansas City Chiefs vs the New Orleans Saints"
 date: 2020-12-23
-categories: 
+categories: [NFL, Reviews]
   - "nfl"
   - "review"
 ---
-
 The Kansas City Chiefs took a visit to the Superdome in New Orleans to play the Saints. The Saints quarterback Drew Brees made his return from injury and was ready to take on the Chiefs without his number one receiver Michael Thomas. Meanwhile, the Chiefs quarterback Patrick Mahomes came out of a three interception day against the Miami Dolphins but he still prevailed over them. This wasn't that huge of a game for Kansas City because they had already clinched their division and were now just fighting against the Steelers for the first round bye. On the other side, this game was a must win for the Saints because the Green Bay Packers had a lead over them for the first round bye and the Saints had clinched the wild card. The Tampa Bay Buccaneers were right behind them for taking over the division and the Saints needed to control the gap between them. This game was also the clash between the young star Mahomes and the amazing quarterback Drew Brees. Both QB's had broken records and were ready to battle it out for their team. Both quarterbacks had already faced Tom Brady earlier in the season and played well against him and seemed ready to play against each other.
 
 1st Half-

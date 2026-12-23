@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 NFC Conference Championship Prediction- 49ers show up in primetime to defeat Lions"
 date: 2024-01-28
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "predictions"
 ---
-
 The NFC championship is between two extremely fun teams and they can certainly get our attention. They have so many game changers on offense and I think that we’re in for a high scoring encounter this Sunday night. Last week, the 49ers scraped past a tough Packers team in a less than convincing win but they’ll need a better performance this evening in order to win. The Lions on the other hand gave Ford Field a thrilling final home playoff game and they’re flying into the West Coast with high hopes. It should be a tight game and we’re in for a good game from Levi’s Stadium. 
 
  This young Lions team keeps rolling and now they’re one win away from playing in the Super Bowl. The Bucs didn’t go away easily but the Lions played well in the 4th quarter to secure the win. First off, I thought it was another poor night by the Lions secondary who have gotten smoked in both playoff games. They gave up 181 yards to Nacua in the Wild Card Round and 147 yards to Mike Evans last week which is way too much. The 49ers arguably have the best receiver duo in the league and it’s a much more talented offense than what they played in the last two weeks. Their receivers will make the Lions pay and they’ll cause problems all game if they cannot be stopped. The Lions face the best running back in football but the thing that should concern them the most is Aiyuk and Samuel. They’ve been good against the run but awful against the pass so they have to prioritize the 49ers passing game. One more thing that the Lions have to watch out for is all the different looks the Niners will give them. They can use CMC in the screen game and they can use Deebo Samuel in the backfield or on jet sweeps so Aaron Glenn will definitely have his hands full in this one. A key to success for the Lions on defense could be bringing blitz or pressure to Brock Purdy. In the Christmas game against the Ravens, Baltimore got into Purdy’s head by making him throw four interceptions and that resulted in the Ravens win. If Hutchinson & Co. can make Purdy uncomfortable, they could stop the Niners offense.

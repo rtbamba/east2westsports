@@ -1,11 +1,10 @@
 ---
 title: "NHL Team Performance- Philadelphia Flyers"
 date: 2021-03-23
-categories: 
+categories: [NHL, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 The Flyers have not been playing that well currently. They lost 9-0 to the Rangers and a few games after that lost 6-1 to the Islanders. Both their goalies are not that sharp and get benched in most of the games. Right now, they are in the 5th place which is one spot below the last playoff spot which the Bruins occupy now. 
 
 Some players that stand out to me on this team are Claude Giroux and Joel Farabee. There are other good players on this team but not as good as these two. Farabee is becoming better and better as he is having a breakout year. Sean Couturier missed a lot of time at the beginning of the season due to injury so Farabee filled in his spot and scored some goals. He is a young player in awakening and will be an important player for Philadelphia moving forward. Giroux is a long time Flyer and has served them well. He is an experienced player with a lot of skill and he is having another good year. As long as he is on the ice, the Flyers will score goals. 

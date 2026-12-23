@@ -1,11 +1,10 @@
 ---
 title: "2021-22 NFL Week 14 Prediction- Buffalo Bills vs Tampa Bay Buccaneers"
 date: 2021-12-12
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 Two of the biggest quarterbacks in the NFL face off at Raymond James Stadium in Tampa Bay, Florida. The Bucs own the NFC South and have looked relentless this season. Tom Brady keeps on getting better the older he gets and has had a fantastic year. The Bills are trying to bounce back after their loss in the terrible conditions of Buffalo on Monday Night. The skill level on both these sides are exceptional and we’re going to be in for a great game at 4:25 PM EST. 
 
  The Bills couldn’t stop the run against the Patriots in that crazy game. Mac Jones had 3 passing attempts the entire game and still the Pats won. The Bills defense gave up 222 rushing yards in that game and had no answer to the Patriots who kept on running the football for the whole game. The offense did not do much in that game either. The run game was not great either. The 3 running backs combined for 60 yards while Josh Allen himself got 39 yards on the ground. They have to get the run game going and can’t just rely on the passing game. If they can get the run game to be more successful, I think we are going to see a better Bills team. 

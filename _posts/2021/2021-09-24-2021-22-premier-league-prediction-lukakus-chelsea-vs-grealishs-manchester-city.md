@@ -1,11 +1,10 @@
 ---
 title: "2021-22 Premier League Prediction- Lukaku's Chelsea vs Grealish's Manchester City"
 date: 2021-09-24
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 Thomas Tuchel tries to stay unbeaten this season against City as they host the defending Premier League Champions at Stamford Bridge. Tuchel, since signing with Chelsea last year hay’s not lost a game vs Man City. He has been a mastermind vs Pep till now. City are trying to bounce back after an unexpected home draw vs Southampton. Chelsea on the other hand had a fantastic 3-0 win over their rivals Tottenham at Hotspur stadium. Two big clubs clash to open up Matchweek 6 of the Premier League.
 
 City surprisingly lost to Southampton in a scoreless draw and only managed to get 1 shot on goal in the entire game which came at the 90th minute.  It was probably their worst game of the season as they had no real threat to Southampton. Credits to Southampton to their defense but they shouldn’t be tying and not scoring against this team. They have to be creative against a rock solid Chelsea led by their ace Romelu Lukaku or else will get flattened out. If someone shadows Lukaku, then it will take away an option and Chelsea will have to improvise. This game is going to test Manchester City and they have to play a patient game of soccer in this one. 

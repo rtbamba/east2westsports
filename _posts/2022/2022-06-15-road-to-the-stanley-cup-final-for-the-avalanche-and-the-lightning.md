@@ -1,11 +1,10 @@
 ---
 title: "Road to the Stanley Cup Final for the Avalanche and the Lightning"
 date: 2022-06-15
-categories: 
+categories: [NHL, Reviews, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 Our Stanley Cup Final matchup between the Bolts and the Avs is set but how did these teams get to the big stage? The Avs faced Connor McDavid, Roman Josi, and Ryan O’ Reilly while the Lightning faced Auston Matthews, their rivals the Panthers, and a gritty New York Rangers team. 
 
  The Avalanche’s road to the Final might have looked easy but in truth, they played some outstanding teams. Nashville was a good team but the Avs played to their strengths and ended up sweeping the Preds. The power play was fantastic in that series and they just completely dominated the ice.

@@ -1,11 +1,10 @@
 ---
 title: "NHL Team Performances- Most Successful Team in the Last Few Years"
 date: 2021-06-15
-categories: 
+categories: [NHL, NFL, Performances]
   - "nhl"
   - "player-performances"
 ---
-
 In the last few years I feel that there are 2 teams who have been the most successful in the NHL. In my opinion Tampa Bay Lightning and the Vegas Golden Knights have consistently performed well in the NHL starting from the 2017-18 Stanley Cup  Playoffs. These teams are also in this year’s 2 Conference Finals and it would be fantastic if they meet in the Stanley Cup Final. What a series that would be. 
 
 The Golden Knights are a fairly new team in the NHL and have shown great performance ever since. Their goaltender has obviously been a life-saver but they added more pieces to their team. Stone and Pacioretty came the season after they lost in the Final, Alex Pietrangelo came to help out the defense. Pete DeBoer has been an amazing coach to make this new team into a top 5 team in the NHL. This fanbase has been a big part of their success and gives rocket fuel to them. If you look deeper into this team, they are stacked. All 4 lines can score, every player can score and make opportunities. They have so much depth which leads them to wins. They will continue to get better and are a team to watch out for in the NHL. 

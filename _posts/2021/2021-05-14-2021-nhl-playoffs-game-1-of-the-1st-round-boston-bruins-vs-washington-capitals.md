@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- Boston Bruins vs Washington Capitals"
 date: 2021-05-14
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 The playoffs begin this weekend on Saturday and the first game which has been scheduled is the Boston Bruins vs the Washington Capitals. This is an amazing game and will have a lot of layers to it. This is only the 1st game but still is as important as the other games in the series. The Caps and Boston, from Capital One Arena in Washington D.C at 7:15 PM EST on Saturday. 
 
 Boston has been a complete team since the trade deadline. Before they picked up Taylor Hall, who had 2 exquisite goals vs the Islanders on Monday, only the top line could score. This new player especially helped David Krejci who has picked up his scoring and assists. This 2nd unit for Bruce Cassidy; the head coach of the Bruins, gives him the option to use them in power plays and big moments. Some of the individual players make an everlasting impact for this hockey team now. Brad Marchand and Patrice Bergeron certainly deserve some recognition. Marchand has the 3rd most goals in the NHL, has a load of assists, and is super effective not only offensively but is great on the penalty kill. He is the leader of this group and is a very talented hockey player. All his skills are top notch and so polished. As they go into the playoffs, this group will definitely be relying upon his skills. Bergeron has also been great this year. Like Marchand, he is a heck of a player on the penalty kill and can get the puck into the back of the net in the blue paint area. He is the captain of this team and will have to lift the team up in bad scenarios. From what I’ve seen so far, Boston is a team which you would not want to face in the playoffs. 

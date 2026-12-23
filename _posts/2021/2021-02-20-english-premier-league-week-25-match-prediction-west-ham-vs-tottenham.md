@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 25 Match Prediction- West Ham vs Tottenham"
 date: 2021-02-20
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 Tottenham visits London Stadium in London to play against West Ham in Week 25 of the Premier League on a very early Sunday morning to start the day. The Spurs recently lost 3-0 vs Manchester City while the Hammers got a 3-0 win at home vs Sheffield United to put them in 5th place in the table. West Ham have 3 wins in their last 5 matches and have been playing amazingly. On the other hand, Tottenham started the season strongly but now are not playing that well as they have 4 losses in their last 5 matches and are in 9th place. The last time these two met, it was a heck of a game. Tottenham were up 3-0 in the first 16 minutes of the game but West Ham found their gear to score 3 goals to tie it in the last 12 minutes. 
 
 Tottenham have not been playing their best recently but when they can play well their football is spectacular. Their fabulous strikers Son and Harry Kane create those goals and are some of the best players in this league. Both have 13 goals but Kane has 11 assists and Son has 6 assists. They both work so well together and that is a big part of what makes Tottenham dangerous. This team is made up of speed, long balls, and quick strikes. In this game, I want the defense to play better and not sit back deep. Tottenham needs to get back on track and a tie is not enough in this stage, they need a win. This team is amazing and I want them to show that in this match. 

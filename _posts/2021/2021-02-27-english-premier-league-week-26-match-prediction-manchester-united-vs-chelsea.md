@@ -1,11 +1,10 @@
 ---
 title: "English Premier League Week 26 Match Prediction- Manchester United vs Chelsea"
 date: 2021-02-27
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 The Manchester United Red Devils come to Stamford Bridge to play the Chelsea Blues. Both teams are in the top 5 of the table and desperately need a win this Sunday morning to stay up with the others and not fall behind. Edinson Cavani is doubtful for the game against his former Paris Saint German coach Thomas Tuchel as well as a few other United players. Chelsea have a pretty healthy team for this game but the only player who is missing is defender Thiago Silva. This game is extremely important for both sides as the top of the table is tightening up. 
 
 United has two players which really stand out to me, Marcus Rashford and Bruno Fernandes. They are the opportunity makers and are the ones which score for this team. Two other players that have the potential of giving a fine performance are Anthony Martial and Mason Greenwood. They had such a spectacular year last season but haven’t been scoring much recently. It will help the whole team if those two forwards can get up and running again. United must also focus on its defense. They have made some bad plays and mistakes in the last few games which have been costly for them. The goalie and those center backs have to be very careful against a Chelsea team who has all sorts of stars including Timo Werner and Hakim Ziyech. This defense needs to be playing to the best of their ability or else the whole team will fall apart. Their midfielders could also drop back sometimes to help the defense be more efficient. Manchester United can be very unpredictable at times but they really need a win to stay in the title hunt race. They are not out of the trophy race and have to keep playing great with their superb squad.

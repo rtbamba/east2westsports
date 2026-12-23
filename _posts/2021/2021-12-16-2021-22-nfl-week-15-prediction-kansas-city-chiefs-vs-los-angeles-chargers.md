@@ -1,11 +1,10 @@
 ---
 title: "2021-22 NFL Week 15 Prediction- Kansas City Chiefs vs Los Angeles Chargers"
 date: 2021-12-16
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 To get going Week 15 of the 2021-22 NFL Season, Patrick Mahomes and the Chiefs visit division rivals the Los Angeles Chargers at Sofi Stadium on Thursday Night Football. Two of the hottest AFC teams as of right now face off in Los Angeles,California as both of them are competing for the top spot in the division. It’s going to be a fun night between Patrick Mahomes and Justin Herbert. 
 
  The Chiefs who’re on a six game winning streak have just erupted after starting the season 3-4. They smothered Las Vegas on Sunday afternoon 48-9 in a performance where the defense put on a show. They had 4 sacks, 4 fumbles, and an interception in that game. I’m sure Andy Reid was extremely happy with them and will be asking more of the same in this game against the Chargers. Also, an interesting fact is that the Chiefs have only given up 9 points per game in the last 3 games they've played. Even the offense played well in that game and were good on 3rd downs. They established a good run game and got three touchdowns off it in that ball game. They need to play exactly the same against a tough Chargers team. 

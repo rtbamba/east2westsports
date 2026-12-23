@@ -1,11 +1,10 @@
 ---
 title: "PL Week 29 Preview- Newcastle United vs Manchester United"
 date: 2023-04-02
-categories: 
+categories: [Premier League, Predictions, Reviews]
   - "predictions"
   - "premier-soccer"
 ---
-
 A top four race in the Premier League to welcome us back from the international break. Manchester United make their return and face an extremely well built Newcastle team run under Eddie Howe. A win for the Magpies will take them into the top four and even third place possibly while a win for the Red Devils would put them in a safe space for now. A colossal clash at the top of the table and we should be in for a gripping match at St. James’ Park. 
 
  The last two league matches for Ten Hag’s team were not great but this is a good chance to bounce back for them. When they played Newcastle at the tail end for February in the Cup Final, they gave up a lot of chances. United don’t play like Liverpool in City by controlling possession but I want to see them pushing Newcastle around. A counter attack game may suit Newcastle better and they could trouble United with their speed. I also want to see more of the midfield getting forward and linking up the play in the middle of the park. Casemiro is suspended which is a big loss but I still think they can win without him. This is a huge test for Manchester United and a win could be a big statement by them. 

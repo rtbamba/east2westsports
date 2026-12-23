@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 16 Review- Lamar Jackson has MVP like game vs 49ers"
 date: 2023-12-26
-categories: 
+categories: [NFL, Reviews, Performances]
   - "nfl"
   - "review"
 ---
-
 The Ravens felt “disrespected” in the words of Kyle Hamilton that they were underdogs heading into Monday’s game but they were anything but in this game. Hamilton had 2 interceptions and Baltimore’s defense was insane with 4 sacks and 5 total interceptions. Lamar Jackson was practically untouchable and he played a great game along with Zay Flowers who was his best receiver on the night. Baltimore was outpassed, outrunned, and the Niners had more total yards then them but John Harbaugh’s team was clutch in the important moments. On the other hand, it was a rough MNF game for Brock Purdy and the MVP award may have slipped out of his hands. 
 
  The Ravens came to California with a plan and they got the job done on the road. The defense was huge and when the 49ers were driving down the field, the defense got a couple key turnovers and held the Niners to only 19 points. They pressured Purdy quite a bit and that led to some uncharacteristic plays by him. They gave up a lot of yards but yards are irrelevant if you can’t score so it was a fantastic job by Mike Macdonald’s defense. The Ravens play another stellar offense next week in the Dolphins and the defense will have to play super like they did in this game. On the offensive side, it wasn’t a big game but they put up points which is what you need to do against San Fran. Jackson was excellent and his movement troubled the 49ers defense a lot. He strengthened his MVP case and it was a mistake-free game from the quarterback. Zay Flowers was the only WR that got going and they’ll need more from the others next week. In addition, the running backs weren’t that good and Lamar Jackson will need them to contribute more. It was a statement win by the Ravens and they’ll have a chance to clinch the top seed with a win vs Miami. 

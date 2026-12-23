@@ -1,11 +1,10 @@
 ---
 title: "2023 NHL Stanley Cup Final Preview- Panthers take down Golden Knights in 6"
 date: 2023-06-03
-categories: 
+categories: [NHL, Predictions, Reviews]
   - "nhl"
   - "predictions"
 ---
-
 The much awaited Stanley Cup Final commences on the 1st Saturday in June from America’s Playground, Las Vegas. We’ve had to wait a long time but the show has arrived. The Panthers made it to the Final in fashion as they swept the Metropolitan Division Leaders while the Golden Knights shut out the Stars in a Game 6 blowout. Matthew Tkachuk of Florida netted 3 game winning goals for the Cats in that Hurricanes series while netminder Adin Hill of the Knights recorded two shutouts in that series vs Dallas. I expect a really close and tight series between the Panthers and the Golden Knights. 
 
  The Florida Panthers dream run has been nothing short of extraordinary. If someone told me in April that the Cats would be the 1st team to make it to the Final, I would’ve told them they are dreaming. After their insanely good regular season last year, they disappointed in the playoffs but came at this year’s playoffs with more hunger. In that last series, they simply brushed away Carolina. They just had that extra goal in them for all the games in that series. In addition to Tkachuk’s heroics, Sergei Bobrovsky was brilliant. He faced 174 shots in that series and only gave up 4 of them. After his mind-boggling 63 save performance in that quadruple OT Game 1, you might’ve thought he would slow down but no, he backed that up with another strong showing. The Canes averaged 1.5 goals a game and simply could not find a way to beat him. The amount of consistency we’ve seen from all the Panthers players is amazing and that’s why they are in the Stanley Cup Final. To win this series, Florida really needs to stay disciplined and they have to have that “get the puck out of the defensive zone” mentality against Vegas. The Vegas power player is great and it could be really momentum killing for Paul Maurice’s side. Also, Vegas has a really aggressive forecheck so instead of turning the puck over, the Panthers have to get the puck out as soon as possible. It’s going to be a tough series against the top team in the West but as we’ve seen already, the Panthers are capable of surprising the hockey world. 

@@ -1,11 +1,10 @@
 ---
 title: "Kansas City Chiefs: 3-Peat Bound?"
 date: 2024-12-24
-categories: 
+categories: [NFL, Performances]
   - "nfl"
   - "player-performances"
 ---
-
 16 weeks through the NFL regular season, we’re getting a glimpse of how teams will look like in the much awaited playoffs. The Detroit Lions, Buffalo Bills, and the Baltimore Ravens may be forces not to be reckoned with their more “exciting” play but it’s the Kansas City Chiefs who currently hold the best record in the NFL at 14-1. Winning the Super Bowl three times in a row is quite an accomplishment which has never been achieved before but with the number 1 seed in the AFC just about locked up, Kansas City can see the three-peat down the road. 
 
  The Chiefs are a totally different team from what they were 4-5 years ago and it’s not necessarily a bad thing. When they had Tyreek Hill in that high flying offense, the Chiefs were among the top offenses in the league. In 2020, the year they beat the San Francisco 49ers in Super Bowl LIV, Kansas City averaged the most points a game in the regular season (ESPN). This year, they’re 13th in that category and averaging 76.9 less yards a game than that 2020 season where they averaged 415.8 total yards (ESPN). They’re also down 5.8 points a game from 29.6 in 2020 to 23.7 in 2024 (ESPN). The offensive turnaround has been extremely visible and instead of a team that used to rely on Travis Kelce and Hill, they’re very spread out now. They don’t have the deadly big plays anymore but Mahomes is the maestro of finding soft spots in coverage and picking up yardage when necessary. Andy Reid’s offense is best at 3rd down at a whopping 51% and it’s because they have such good route runners who know what has to be done (ESPN). Travis Kelce and DeAndre Hopkins are excellent veterans who are such reliable pass catchers and can make a big play when called upon. Hopkins has been a brilliant addition and he’s a player who you can trust to make difficult contested catches.

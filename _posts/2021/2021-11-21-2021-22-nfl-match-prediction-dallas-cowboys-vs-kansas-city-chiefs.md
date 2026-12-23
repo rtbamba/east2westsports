@@ -1,11 +1,10 @@
 ---
 title: "2021-22 NFL Match Prediction- Dallas Cowboys vs Kansas City Chiefs"
 date: 2021-11-21
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 In a very pivotal Week 11 matchup, Dak Prescott and the Cowboys visit the Chiefs who ride a three game win streak. Dak has had an exceptional year and has them in 1st in the NFC East. The Chiefs on the other side, blew out Las Vegas in Primetime 41-14 last week. Mahomes threw 5 touchdowns with a side of 400+ passing yards. This game in Arrowhead is going to be a quarterback matchup and undoubtedly a thriller on Sunday afternoon. 
 
  The Cowboys are coming off a crazy win at home. They beat Atlanta 43-3 and had a fantastic overall performance. They look really dangerous unlike last year and look dominant. CeeDee Lamb has had an explosive year till now and has been their number one receiver. He is going to get a heavy workload as Amari Cooper is on the COVID list. This team has had a lot of high scoring games and have 5 games of 35 or more points scored. It is hard to stop their offense and can tire out the defense. In addition to their stellar offense, their defense has had an outstanding year. Cornerback Trevon Diggs has been breathtaking so far in the year. He has 8 interceptions and two pick sixes which means Mahomes is going to have to be very careful when he is in coverage. He has made so many great plays and is doing his part in their success. This Cowboy team looks splendid so far and will cause problems for the Super Bowl finalists here at Kansas City.

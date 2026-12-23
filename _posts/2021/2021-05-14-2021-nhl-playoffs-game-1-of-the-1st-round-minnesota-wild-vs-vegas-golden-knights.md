@@ -1,11 +1,10 @@
 ---
 title: "2021 NHL Playoffs Game 1 of the 1st Round- Minnesota Wild vs Vegas Golden Knights"
 date: 2021-05-14
-categories: 
+categories: [NHL, NFL, Predictions]
   - "nhl"
   - "predictions"
 ---
-
 Two of the hottest teams in the league play against each other. The Vegas Golden Knights vs the Minnesota Wild. Both teams have great players and it will surely be an exciting series. The 1st game kicks off on Sunday at 3:00 PM EST from T-Mobile Arena in Las Vegas. Mark Stone vs Kirill Kaprisov in the showdown between these two teams in the 1st Round. 
 
 The Wild have been really good and have made themselves seen. The rookie sensation Kaprizov was drafted in 2015 but never played until he made his debut this year and made a huge difference. He is a great shooter with great speed and can skate well. He speeds down the ice and wants to score goals and is a focused player. Joel Erikson Ek, Greenway, and Foligno line is also tremendous. Greenway can make space for himself to pass to a teammate. If the Wild beat Vegas which is tough I’m sure their odds to win the Stanley Cup will increase quite a lot. This team is quick and can make the opponent pay before they look up. Minnesota in my opinion is one of the top 5 teams in the league.

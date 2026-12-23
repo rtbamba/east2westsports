@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 15 Game Prediction- Bills upset Cowboys"
 date: 2023-12-17
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 We’re getting down to the business end of the NFL season and Week 15 is already here. One of the biggest games of the week is the Bills against the Cowboys and I’m sure a lot of people will be watching that game. The Cowboys are in the hunt for the #1 seed in the NFC while Buffalo is in a now or never situation in a tight race for the playoffs so this game from Highmark Stadium is going to be about who wants it more between these two extremely talented teams. 
 
  The Dallas Cowboys are one of the hottest teams in the league right now and they’ve been flat out dominant as of late. They’ve scored 33+ points in each of their last 5 games and they’ve outscored their opponents 201 to 85. Their biggest result was crushing Philly on SNF and they’ve taken 1st place in the NFC East. Dak Prescott is playing like an MVP quarterback at the right time for Dallas and he’s shredding defenses along with his fantastic receiver CeeDee Lamb. One thing that’s gotten better for them is their run game. The running backs aren’t getting big games but they’re getting touches which is so important so the Cowboys can slow the game down and take pressure off Prescott. One of the big reasons that Buffalo hasn’t won the Super Bowl is because the Bills are so over reliant on Josh Allen and they don’t use their RB’S a lot. Tony Pollard and Rico Dowdle can be a good duo and to win the Super Bowl, Dallas will need a all rounded team. On the defensive side of things, it’s a tricky game for the Cowboys terrific defense because they face a very strong quarterback who has a great arm and can grind it out on the ground. They did a great job with Hurts last week but Allen is more physical and runs more.  When Parsons and the guys up front bring pressure I think Dallas needs to have a player or two around the line of scrimmage like a spy so Allen has no running room. The gameplan for their defense should be to shut down Diggs and force Allen to throw to his other receivers. Allen is a great out of pocket QB and he has that ability to extend plays. The longer Dallas keeps him in the pocket, the better chance they have so Allen can’t get as creative. Dallas has a reasonable chance of winning the division but they don’t have any room for slip ups to give the advantage right back over to the Eagles. 

@@ -1,11 +1,10 @@
 ---
 title: "NFL 24-25 Week 1 Prediction- Mahomes’ Chiefs get better of Ravens again"
 date: 2024-09-02
-categories: 
+categories: [NFL, Predictions]
   - "nfl"
   - "predictions"
 ---
-
 The NFL is back after what felt like a long offseason to all the fans and we get a screamer of an opening game. The defending champs, the Chiefs, are taking on the Ravens on Thursday Night, a rematch of last year’s AFC Championship game. In the offseason, the Ravens added the mighty Derrick Henry to strengthen their run game even more while the Chiefs revamped their wide receivers by adding the likes of Marquise Brown, Xavier Worthy, JuJu Smith-Schuster, and cutting Kadarius Toney. It’s a fresh start for both these teams and I think we’re in for a pulsating primetime encounter between these two AFC giants. 
 
  The Baltimore Ravens got undone by the Chiefs last year and Kansas City controlled most of that game. The Ravens had the ball for only 22:30 while Kansas City had it for 37:30 (CBS SPORTS). Anytime Mahomes gets the ball for the majority of the game, the chances of winning go down for the opposition by quite a lot. In this Thursday night game, Baltimore needs to sustain possession and not let Mahomes get the football too much. Adding Derrick Henry to this offense was a great acquisition, in my opinion. Having Henry and Lamar Jackson allows the Ravens to pound the run and take a lot of time off the clock. The Ravens were already a run heavy team but having a elite running back gives them even more physicality and that will wear down the defense. Now, Jackson doesn’t need to run as much which I think will improve his passing game. Also, the Ravens will have Isaiah Likely and Mark Andrews on at the field at the same time which is a great move. Likely was awesome last season when Andrews was hurt and having both of them on the field together along with Zay Flowers will have positive results. The Ravens have learned from their loss to the Chiefs and I believe we’ll see better performance from them this time around.  

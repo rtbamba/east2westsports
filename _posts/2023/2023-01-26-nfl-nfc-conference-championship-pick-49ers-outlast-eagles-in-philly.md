@@ -1,12 +1,11 @@
 ---
 title: "NFL NFC Conference Championship Pick- 49ers outlast Eagles in Philly"
 date: 2023-01-26
-categories: 
+categories: [NFL, Predictions, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 Two teams remain in the NFC and it’s the battle of heavyweights between the 49ers and the Eagles. San Francisco’s defense showed up to win against Dallas while Philadelphia empathically crushed the Giants. It’s easily the best playoff matchup in the NFC and this game could definitely be one of this year’s best. 
 
  Once again, the 49ers have proven they can play any type of game the opponent throws at them. They scored 41 points against the Seahawks and then followed that up by winning 19-12 in a strong defensive showing. I mean like, how do you beat this team? As good as the 49ers defense is, they’re going to have to score a lot of points. Philadelphia put on a clinic in all areas of last week’s game and showed how good they really can be. They put up a rushing clinic that just tore apart New York’s defense. The versatility of Jalen Hurts will be tricky for DeMeco Ryans outstanding defense and it’ll be tight. I feel like Christian McCaffery will have to be more involved for the Niners. He put up 57 yards over 16 touches last week and that is simply not good enough for this team. I want to see more screens, more short passes, and more runs from McCaffery and the offense because he is a big factor. He and Kittle should be more involved because I don’t think that Purdy will get a lot of time in the pocket. The Eagles defensive line is just so strong and are so quick to get to the quarterback. This is a winnable game for San Francisco and it’s a big chance to head back to the Super Bowl.

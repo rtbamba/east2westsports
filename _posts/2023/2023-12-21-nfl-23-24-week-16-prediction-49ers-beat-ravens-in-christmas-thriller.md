@@ -1,11 +1,10 @@
 ---
 title: "NFL 23-24 Week 16 Prediction- 49ers beat Ravens in Christmas thriller"
 date: 2023-12-21
-categories: 
+categories: [NFL, Predictions, Reviews]
   - "nfl"
   - "predictions"
 ---
-
 In addition to all the gifts and holiday cheer Christmas brings, we get the two best teams in the league playing against each other in primetime on Christmas Day. It can’t get much better than this and we’re in for superb game between the 11-3 Baltimore Ravens and the 11-3 San Francisco 49ers. This could be the game of the year and a potential Super Bowl preview between these two NFL giants. Lamar Jackson’s Ravens are flying high with a 4 game win streak while the Niners are striking gold with their 6 game win streak in their dominant run. 
 
  Jackson has hit a new gear this year and he has the Ravens at the very top of the AFC. I have a feeling Zay Flowers and OBJ will be a big part of this offense on Monday because you have to fight fire with fire. They have to match the 49ers offense and those two receivers are leading the charge on offense. Rookie Keaton Mitchell is out for the year for Baltimore and it’s hurts them at the running back position because he is so explosive and fast. Gus Edwards will be relied upon and he has to create some big plays. Edwards averages 4.1 yards a carry this year which isn’t too bad but compared to Mitchell’s 8.4 yards a carry, it seems less (ESPN stats). Mitchell was growing in this offense so the injury hurts this team a lot and they’ll need Edwards to provide thar burst. If the offense can’t get it going though, they still have their excellent defense. The Ravens defense is 2nd in total yards and they’ve allowed the fewest touchdowns (FOX SPORTS). They’re going to cause Purdy’s offense a lot of problems and trouble the young quarterback. It’s a big test for the Ravens as they play the hottest team in the league but Lamar Jackson can certainly rally his team to a road win. 

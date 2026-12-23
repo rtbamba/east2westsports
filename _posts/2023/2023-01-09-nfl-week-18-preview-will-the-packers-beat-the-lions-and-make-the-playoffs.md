@@ -1,12 +1,11 @@
 ---
 title: "NFL Week 18 Preview- Will the Packers beat the Lions and make the playoffs?"
 date: 2023-01-09
-categories: 
+categories: [NFL, Predictions, Reviews, Performances]
   - "nfl"
   - "player-performances"
   - "predictions"
 ---
-
 The final game of the NFL regular season is a NFC North battle between the Lions and the Packers. Since the Seahawks beat the Rams in OT, the Lions are eliminated out of the playoffs.  A month ago, things were ugly in Green Bay. They were 4-8 and Aaron Rodgers was not happy. He was blaming receivers and was extremely upset. Now, they’re a Sunday Night primetime win away from making the playoffs. The Lions on the other hand are a team which are kind of unpredictable. This season they’ve scored 45 points one game and followed that by getting shut out by the Pats. Both of these teams weren’t expected to make the playoffs so we should be in for a fascinating matchup.
 
  The Lions have proven this season they are offensively capable of scoring points. When the season first began, I’m pretty sure all of us, me included, did not expect the Lions to make the playoffs. By the end of October, they were 1-6 and dead last in their division. They picked it up, got on some winning streaks and have gone 7-2 since then. In the games they’ve won this season, they’ve scored a lot of points. Out of their 16 games this season, they’ve only had 3 games in which they’ve scored less than 20 points. They’ve proven that if you want to beat them, you’re going to have to beat them by scoring more than them. Jared Goff has had an incredible rebound year and has given this team a chance to win. He has had the help of outstanding receiver Amon-Ra St. Brown. This guy is elite and has been one of the NFL’s best receivers. I presume he will match up against cornerback Jaire Alexander which will be very interesting to watch. The Lions also have an outstanding run duo in Jamaal Williams and D’Andre Swift. They split the workload and both are really talented. The Lions offense is great but I think it’ll come down to the Detroit defense. They have to step up and not make it entirely on the offense. I believe the Lions have a real chance to win this game but they’ll have to play at their very best. 

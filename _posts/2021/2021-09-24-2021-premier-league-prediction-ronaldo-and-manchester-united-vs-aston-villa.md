@@ -1,11 +1,10 @@
 ---
 title: "2021 Premier League Prediction- Ronaldo and Manchester United vs Aston Villa"
 date: 2021-09-24
-categories: 
+categories: [Premier League, Predictions]
   - "predictions"
   - "premier-soccer"
 ---
-
 Manchester United host Aston Villa at the Theatre of Dreams on Saturday morning. Both teams claimed victories in their previous game. Villa put on a 2nd half show at Villa Park to win 3-0. Man United won at London Stadium after Lingard’s 89th minute stunner and David De Gea’s amazing penalty save to win 2-1. Villa had a really good 2nd half vs Everton but will be tested vs Christiano Ronaldo’s United at Old Trafford.
 
 Unfortunately for Dean Smith, Leon Bailey is injured which is sad news for Villa fans. He was a sub in that game and in his short time on the field before he got injured, he scored a goal, took an amazing corner which caused an own goal, and gave the fans something to cheer about. He was the man of the match in that game and gave Villa a big spark while he was on the field. In this game, I want to see Ollie Watkins and Danny Ings working really well together and pairing up for a goal. They are two talented strikers and expect good coordination with each other. The offense will have a tough time vs the United defense but have to be creative. 
