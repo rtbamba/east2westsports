@@ -3,13 +3,19 @@ layout: default
 title: Predictions scoreboard
 permalink: /scoreboard/
 ---
-{% assign all = site.data.predictions.picks %}
-{% assign made = all | where_exp: "p", "p.pick == 'away' or p.pick == 'home'" %}
-{% assign right = made | where: "result", "right" | size %}
-{% assign wrong = made | where: "result", "wrong" | size %}
-{% assign pending = made | where: "result", "pending" | size %}
+{% assign right = 0 %}
+{% assign wrong = 0 %}
+{% assign pending = 0 %}
+
+{% for p in site.data.predictions.picks %}
+  {% if p.pick == 'away' or p.pick == 'home' %}
+    {% if p.result == 'right' %}{% assign right = right | plus: 1 %}{% endif %}
+    {% if p.result == 'wrong' %}{% assign wrong = wrong | plus: 1 %}{% endif %}
+    {% if p.result == 'pending' %}{% assign pending = pending | plus: 1 %}{% endif %}
+  {% endif %}
+{% endfor %}
+
 {% assign graded = right | plus: wrong %}
-{% assign sorted = made | sort: "date" | reverse %}
 
 <h1>Predictions scoreboard</h1>
 <p class="sb-record"><strong>{{ right }}-{{ wrong }}</strong>
@@ -19,13 +25,16 @@ permalink: /scoreboard/
 <table class="sb-table">
   <thead><tr><th>Date</th><th>Game</th><th>My pick</th><th>Result</th></tr></thead>
   <tbody>
+  {% assign sorted = site.data.predictions.picks | sort: 'date' | reverse %}
   {% for p in sorted %}
+    {% if p.pick == 'away' or p.pick == 'home' %}
     <tr>
       <td>{{ p.date | date: "%b %d, %Y" }}</td>
       <td>{{ p.away }} @ {{ p.home }}</td>
       <td>{% if p.pick == 'away' %}{{ p.away }}{% else %}{{ p.home }}{% endif %}</td>
       <td><span class="sb-badge sb-{{ p.result | replace: ' ', '-' }}">{{ p.result | capitalize }}</span></td>
     </tr>
+    {% endif %}
   {% endfor %}
   </tbody>
 </table>
