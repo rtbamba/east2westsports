@@ -25,7 +25,7 @@ content:
         type: select
         options:
           multiple: true
-          values: [NFL, NHL, Premier League, Predictions, Reviews, Performances]
+          values: [NFL, NHL, Premier League, Predictions, Reviews, Performances, Mailbag]
       - name: excerpt
         label: Summary (shows on the homepage)
         type: text
