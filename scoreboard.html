@@ -16,7 +16,6 @@ permalink: /scoreboard/
 <p class="sb-overall">Season record: <strong>{{ o_right }}-{{ o_wrong }}</strong>
 {% if o_graded > 0 %}({{ o_right | times: 100.0 | divided_by: o_graded | round }}%){% endif %}</p>
 
-
 {% for w in weeks %}
   {% unless w == "" %}
   {% assign right = 0 %}{% assign wrong = 0 %}{% assign pending = 0 %}
@@ -36,10 +35,11 @@ permalink: /scoreboard/
       {% for p in site.data.predictions.picks %}
         {% if p.week == w %}
         <tr>
-          <td>{% if p.away %}{{ p.away }} @ {{ p.home }}{% else %}{{ p.matchup }}{% endif %}</td>
+          <td>{{ p.matchup }}</td>
           <td>
-            {% if p.pick == 'away' %}{% if p.away %}{{ p.away }}{% else %}Away{% endif %}
-            {% elsif p.pick == 'home' %}{% if p.home %}{{ p.home }}{% else %}Home{% endif %}
+            {% assign teams = p.matchup | split: " vs " %}
+            {% if p.pick == 'away' %}{{ teams[0] }}
+            {% elsif p.pick == 'home' %}{{ teams[1] }}
             {% else %}Not picked yet{% endif %}
           </td>
           <td><span class="sb-badge sb-{{ p.result }}">{{ p.result | capitalize }}</span></td>
