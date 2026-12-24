@@ -11,3 +11,9 @@ picks:
   - matchup: Los Angeles Rams vs Seattle Seahawks
     pick: away
     result: pending
+  - matchup: Cincinnati Bengals vs Indianapolis Colts
+    pick: away
+    result: pending
+  - matchup: Washington Commanders vs Minnesota Vikings
+    pick: home
+    result: pending
