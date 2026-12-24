@@ -1,0 +1,35 @@
+---
+layout: default
+title: Ask Raghav
+permalink: /ask/
+---
+<section class="hero">
+  <h1>Ask Raghav</h1>
+  <p>Got a question about the picks, the teams, or a hot take? Send it below — the best questions get answered in the mailbag.</p>
+</section>
+
+<section class="ask-form-wrap">
+  <form action="https://formspree.io/f/xkjbkwqw" method="POST" class="ask-form">
+    <label for="name">Name or nickname</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="question">Your question</label>
+    <textarea id="question" name="question" rows="6" required></textarea>
+
+    <button type="submit">Send it</button>
+  </form>
+</section>
+
+<style>
+  .ask-form-wrap { max-width: 640px; margin: 24px 0; }
+  .ask-form label { display: block; font-weight: 700; margin: 16px 0 6px; }
+  .ask-form input, .ask-form textarea {
+    width: 100%; padding: 10px; font: inherit;
+    border: 2px solid #111; border-radius: 4px; box-sizing: border-box;
+  }
+  .ask-form button {
+    margin-top: 16px; padding: 12px 24px; font: inherit; font-weight: 700;
+    background: #111; color: #fff; border: none; border-radius: 4px; cursor: pointer;
+  }
+  .ask-form button:hover { background: #c0932f; }
+</style>
