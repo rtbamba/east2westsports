@@ -31,7 +31,7 @@ picks:
     week: "16"
     pick: away
     result: pending
-  - matchup: Arizona Cardinals vs New Orlean Saints
+  - matchup: Arizona Cardinals vs New Orleans Saints
     week: "16"
     pick: away
     result: pending
@@ -51,7 +51,7 @@ picks:
     week: "16"
     pick: home
     result: pending
-  - matchup: San Fransisco 49ers vs Kansas City Chiefs
+  - matchup: San Francisco 49ers vs Kansas City Chiefs
     week: "16"
     pick: home
     result: pending
