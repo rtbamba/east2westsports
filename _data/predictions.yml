@@ -1,1 +1,13 @@
-picks: []
+picks:
+  - matchup: Houston Texans vs Philadelphia Eagles
+    pick: away
+    result: pending
+  - matchup: Green Bay Packers vs Chicago Bears
+    pick: home
+    result: pending
+  - matchup: Buffalo Bills vs Denver Broncos
+    pick: away
+    result: pending
+  - matchup: Los Angeles Rams vs Seattle Seahawks
+    pick: away
+    result: pending
