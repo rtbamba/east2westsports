@@ -23,18 +23,17 @@ permalink: /scoreboard/
 &middot; {{ pending }} pending</p>
 
 <table class="sb-table">
-  <thead><tr><th>Date</th><th>Game</th><th>My pick</th><th>Result</th></tr></thead>
+  <thead><tr><th>Game</th><th>My pick</th><th>Result</th></tr></thead>
   <tbody>
-  {% assign sorted = site.data.predictions.picks | sort: 'date' | reverse %}
-  {% for p in sorted %}
-    {% if p.pick == 'away' or p.pick == 'home' %}
+  {% for p in site.data.predictions.picks %}
     <tr>
-      <td>{{ p.date | date: "%b %d, %Y" }}</td>
-      <td>{{ p.away }} @ {{ p.home }}</td>
-      <td>{% if p.pick == 'away' %}{{ p.away }}{% else %}{{ p.home }}{% endif %}</td>
-      <td><span class="sb-badge sb-{{ p.result | replace: ' ', '-' }}">{{ p.result | capitalize }}</span></td>
+      <td>{{ p.matchup }}</td>
+      <td>
+        {% assign teams = p.matchup | split: " vs " %}
+        {% if p.pick == 'away' %}{{ teams[0] }}{% else %}{{ teams[1] }}{% endif %}
+      </td>
+      <td><span class="sb-badge sb-{{ p.result }}">{{ p.result | capitalize }}</span></td>
     </tr>
-    {% endif %}
   {% endfor %}
   </tbody>
 </table>
