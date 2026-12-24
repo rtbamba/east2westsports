@@ -62,14 +62,4 @@ content:
         type: object  
         list: true  
         fields:  
-          - { name: id, type: string, hidden: true }  
-          - { name: sport, type: string, hidden: true }  
-          - { name: date, type: string, hidden: true }  
-          - { name: matchup, label: Game, type: string }  
-          - { name: week, label: Week, type: string }  
-          - { name: away, type: string, hidden: true }  
-          - { name: home, type: string, hidden: true }  
-          - name: pick  
-            label: "My pick (away = first team, home = second team)"  
-            type: select  
-            options:  
+         
