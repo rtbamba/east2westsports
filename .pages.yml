@@ -48,3 +48,33 @@ content:
     label: About page
     type: file
     path: about.md
+    fields:
+      - { name: title, type: string }
+      - { name: body, type: rich-text }
+
+  - name: predictions
+    label: NFL predictions (auto-updated)
+    type: file
+    path: _data/predictions.yml
+    fields:
+      - name: picks
+        label: Games
+        type: object
+        list: true
+        fields:
+          - { name: id, type: string, hidden: true }
+          - { name: sport, type: string, hidden: true }
+          - { name: date, type: string, hidden: true }
+          - { name: matchup, label: Game, type: string }
+          - { name: away, type: string, hidden: true }
+          - { name: home, type: string, hidden: true }
+          - name: pick
+            label: "My pick (away = first team, home = second team)"
+            type: select
+            options:
+              values: [away, home]
+          - name: result
+            label: Result
+            type: select
+            options:
+              values: [pending, right, wrong, tie, no pick]
