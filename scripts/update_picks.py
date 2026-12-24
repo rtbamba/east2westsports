@@ -68,6 +68,10 @@ def main():
     start = today - dt.timedelta(days=14)  
     end = today + dt.timedelta(days=7)  
   
-    for sport, path in LEAGUES.items():  
-        try:  
-            events =
+        for sport, path in LEAGUES.items():
+        try:
+            events = fetch(path, start, end)
+        except Exception as ex:
+            print(f"Could not fetch {sport}: {ex}")
+            continue
+
