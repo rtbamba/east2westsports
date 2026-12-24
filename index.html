@@ -35,32 +35,4 @@ layout: default
           <span class="card-cat">{{ post.categories | first }}</span>
         {% endif %}
       </div>
-      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-      <p class="card-excerpt">{{ post.excerpt | strip_html | truncatewords: 22 }}</p>
-      <a class="read-more" href="{{ post.url | relative_url }}">Read article &rarr;</a>
-    </article>
-  {% endfor %}
-</section>
-
-<p class="contact">
-  <a href="https://www.instagram.com/raghav_t6/" target="_blank" rel="noopener">Instagram</a>
-  &middot;
-  <a href="mailto:raghavsportswriter@gmail.com">raghavsportswriter@gmail.com</a>
-</p>
-
-<style>
-  .intro {
-    margin: 18px 0;
-    font-size: 1.05rem;
-    line-height: 1.5;
-  }
-  .intro a, .contact a {
-    font-weight: 700;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 3px;
-  }
-  .contact {
-    margin: 28px 0 16px;
-    font-weight: 600;
-  }
+      <h2><a href="{{ post.url |
