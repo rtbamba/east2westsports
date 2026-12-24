@@ -17,6 +17,12 @@ content:
       - name: date
         label: Date
         type: date
+      - name: categories
+        label: Category
+        type: select
+        options:
+          multiple: true
+          values: [NFL, NHL, Premier League, Predictions, Reviews, Performances]
       - name: body
         label: Article Content
         type: rich-text
