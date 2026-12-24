@@ -1,6 +1,11 @@
 ---
 layout: default
 ---
+<p class="intro">
+  High school sports writer in Arlington, VA. 200+ posts since 2020.
+  <a href="{{ '/about/' | relative_url }}">More about me &rarr;</a>
+</p>
+
 {% assign featured = site.posts.first %}
 {% if featured %}
 <section class="featured-hero">
@@ -36,3 +41,26 @@ layout: default
     </article>
   {% endfor %}
 </section>
+
+<p class="contact">
+  <a href="https://www.instagram.com/raghav_t6/" target="_blank" rel="noopener">Instagram</a>
+  &middot;
+  <a href="mailto:raghavsportswriter@gmail.com">raghavsportswriter@gmail.com</a>
+</p>
+
+<style>
+  .intro {
+    margin: 18px 0;
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+  .intro a, .contact a {
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+  .contact {
+    margin: 28px 0 16px;
+    font-weight: 600;
+  }
