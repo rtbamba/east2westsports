@@ -20,6 +20,23 @@ permalink: /ask/
   </form>
 </section>
 
+<section class="mailbag-answers">
+  <h2>Latest answers</h2>
+  <section class="post-grid">
+    {% for post in site.posts %}
+      {% assign cats = post.categories | join: " " | downcase %}
+      {% if cats contains "mailbag" %}
+        <article class="card">
+          <div class="card-meta"><span>{{ post.date | date: "%b %d, %Y" }}</span></div>
+          <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+          <p class="card-excerpt">{{ post.excerpt | strip_html | truncatewords: 24 }}</p>
+          <a class="read-more" href="{{ post.url | relative_url }}">Read answer →</a>
+        </article>
+      {% endif %}
+    {% endfor %}
+  </section>
+</section>
+
 <style>
   .ask-form-wrap { max-width: 640px; margin: 24px 0; }
   .ask-form label { display: block; font-weight: 700; margin: 16px 0 6px; }
@@ -32,4 +49,6 @@ permalink: /ask/
     background: #111; color: #fff; border: none; border-radius: 4px; cursor: pointer;
   }
   .ask-form button:hover { background: #c0932f; }
+  .mailbag-answers { margin-top: 40px; }
+  .mailbag-answers h2 { margin-bottom: 16px; }
 </style>
