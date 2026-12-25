@@ -1,4 +1,6 @@
-media: assets/images
+media:
+  input: assets/images
+  output: /assets/images
 content:
   - name: posts
     label: Articles
