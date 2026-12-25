@@ -19,7 +19,7 @@ layout: default
     <a href="{{ '/premier-league/' | relative_url }}" class="pin-dot" style="left: 47%; top: 33%;">
       <span class="dot"></span><span class="dot-label">UK — PREMIER LEAGUE</span>
     </a>
-    <span class="pin-dot soon" style="left: 52%; top: 30%;">
+    <span class="pin-dot soon" style="left: 55%; top: 55%;">
       <span class="dot dot-soon"></span><span class="dot-label label-soon">F1 — COMING SOON</span>
     </span>
   </div>
@@ -126,23 +126,23 @@ layout: default
   }
   .dot-label {
     font-family: 'Inter', sans-serif;
-    font-size: 11px;
+    font-size: 9px;
     font-weight: 700;
     letter-spacing: .5px;
-    color: #fff;
-    background: rgba(0,0,0,.65);
-    padding: 3px 8px;
+    color: #c0932f;
+    background: rgba(0,0,0,.6);
+    padding: 2px 6px;
     border-radius: 4px;
     white-space: nowrap;
   }
-  .pin-dot:hover .dot-label { color: #c0932f; }
+  .pin-dot:hover .dot-label { color: #fff; }
   .soon .dot-soon {
     background: transparent;
     border: 2px dashed #8a8f98;
     box-shadow: none;
     animation: none;
   }
-  .label-soon { color: #b9bec8; font-style: italic; }
+  .label-soon { color: #8a8f98; font-style: italic; }
   @keyframes pulse {
     0% { box-shadow: 0 0 0 0 rgba(192,147,47,.7); }
     100% { box-shadow: 0 0 0 14px rgba(192,147,47,0); }
