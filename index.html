@@ -7,45 +7,21 @@ layout: default
 </p>
 
 <section class="coverage-map">
-  <div class="map-heading">WHERE WE COVER</div>
+  <div class="map-heading">WHERE I COVER</div>
   <div class="map-frame">
-    <svg viewBox="0 0 800 400" class="map-svg" role="img" aria-label="Map of coverage areas: USA, Canada, United Kingdom, and Formula 1 coming soon">
-      <!-- stylized continents -->
-      <path d="M60,90 Q110,55 180,70 Q230,80 245,120 Q255,155 235,185 Q215,215 185,235 Q165,255 150,285 Q140,310 120,315 Q100,318 95,290 Q90,255 80,220 Q65,180 55,140 Q50,110 60,90 Z"
-            class="land" />
-      <path d="M175,40 Q225,30 265,55 Q300,75 305,105 Q300,130 275,140 Q250,148 225,138 Q200,128 185,105 Q170,70 175,40 Z"
-            class="land" />
-      <path d="M480,85 Q530,70 570,90 Q600,105 595,135 Q585,160 555,168 Q525,175 500,160 Q475,145 470,120 Q468,98 480,85 Z"
-            class="land" />
-      <path d="M560,230 Q620,215 680,235 Q730,255 740,290 Q735,320 690,330 Q640,338 600,320 Q565,300 555,270 Q550,245 560,230 Z"
-            class="land" />
-      <path d="M740,180 Q760,170 775,185 Q785,200 775,215 Q760,225 748,215 Q738,200 740,180 Z"
-            class="land" />
-
-      <!-- pins -->
-      <g class="pin-group">
-        <circle cx="195" cy="115" r="7" class="pin" />
-        <circle cx="195" cy="115" r="14" class="pulse" />
-        <text x="195" y="88" class="pin-label">USA — NFL · NHL</text>
-      </g>
-      <g class="pin-group">
-        <circle cx="235" cy="62" r="7" class="pin" />
-        <circle cx="235" cy="62" r="14" class="pulse" />
-        <text x="235" y="36" class="pin-label">CANADA — NHL</text>
-      </g>
-      <g class="pin-group">
-        <a href="{{ '/premier-league/' | relative_url }}">
-          <circle cx="575" cy="112" r="7" class="pin" />
-          <circle cx="575" cy="112" r="14" class="pulse" />
-          <text x="575" y="85" class="pin-label">UK — PREMIER LEAGUE</text>
-        </a>
-      </g>
-      <g class="pin-group coming-soon">
-        <circle cx="640" cy="95" r="6" class="pin-soon" />
-        <circle cx="640" cy="95" r="13" class="pulse pulse-soon" />
-        <text x="640" y="68" class="pin-label pin-label-soon">F1 — COMING SOON</text>
-      </g>
-    </svg>
+    <img src="{{ '/assets/images/world.svg' | relative_url }}" alt="World map showing coverage areas" class="map-img">
+    <a href="{{ '/nfl/' | relative_url }}" class="pin-dot" style="left: 22%; top: 38%;">
+      <span class="dot"></span><span class="dot-label">USA — NFL · NHL</span>
+    </a>
+    <a href="{{ '/nhl/' | relative_url }}" class="pin-dot" style="left: 25%; top: 27%;">
+      <span class="dot"></span><span class="dot-label">CANADA — NHL</span>
+    </a>
+    <a href="{{ '/premier-league/' | relative_url }}" class="pin-dot" style="left: 47%; top: 33%;">
+      <span class="dot"></span><span class="dot-label">UK — PREMIER LEAGUE</span>
+    </a>
+    <span class="pin-dot soon" style="left: 52%; top: 30%;">
+      <span class="dot dot-soon"></span><span class="dot-label label-soon">F1 — COMING SOON</span>
+    </span>
   </div>
   <div class="map-legend">
     <span class="legend-live">● Live coverage</span>
@@ -124,38 +100,52 @@ layout: default
     margin-bottom: 10px;
   }
   .map-frame {
+    position: relative;
     border: 2px solid rgba(192,147,47,.55);
     border-radius: 10px;
     background: #0b0e14;
     overflow: hidden;
   }
-  .map-svg { display: block; width: 100%; height: auto; }
-  .land {
-    fill: rgba(255,255,255,.07);
-    stroke: rgba(255,255,255,.25);
-    stroke-width: 1.5;
+  .map-img { display: block; width: 100%; height: auto; opacity: .85; }
+  .pin-dot {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
   }
-  .pin { fill: #c0932f; stroke: #fff; stroke-width: 1.5; }
-  .pulse {
-    fill: none; stroke: #c0932f; stroke-width: 2;
+  .dot {
+    width: 12px; height: 12px;
+    background: #c0932f;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(192,147,47,.9);
     animation: pulse 2.2s ease-out infinite;
-    transform-origin: center;
   }
-  .pin-label {
+  .dot-label {
     font-family: 'Inter', sans-serif;
-    font-size: 15px;
+    font-size: 11px;
     font-weight: 700;
-    fill: #fff;
-    text-anchor: middle;
     letter-spacing: .5px;
+    color: #fff;
+    background: rgba(0,0,0,.65);
+    padding: 3px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
   }
-  .pin-soon { fill: transparent; stroke: #c0932f; stroke-width: 2; stroke-dasharray: 3 3; }
-  .pulse-soon { stroke: #8a8f98; }
-  .pin-label-soon { fill: #b9bec8; font-style: italic; }
-  .pin-group:hover .pin-label { fill: #c0932f; }
+  .pin-dot:hover .dot-label { color: #c0932f; }
+  .soon .dot-soon {
+    background: transparent;
+    border: 2px dashed #8a8f98;
+    box-shadow: none;
+    animation: none;
+  }
+  .label-soon { color: #b9bec8; font-style: italic; }
   @keyframes pulse {
-    0% { transform: scale(.6); opacity: .9; }
-    100% { transform: scale(1.8); opacity: 0; }
+    0% { box-shadow: 0 0 0 0 rgba(192,147,47,.7); }
+    100% { box-shadow: 0 0 0 14px rgba(192,147,47,0); }
   }
   .map-legend {
     margin-top: 10px;
