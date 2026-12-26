@@ -2,15 +2,15 @@ picks:
   - matchup: Houston Texans vs Philadelphia Eagles
     week: "16"
     pick: away
-    result: right
+    result: correct
   - matchup: Green Bay Packers vs Chicago Bears
     week: "16"
     pick: home
-    result: right
+    result: correct
   - matchup: Buffalo Bills vs Denver Broncos
     week: "16"
     pick: away
-    result: right
+    result: correct
   - matchup: Los Angeles Rams vs Seattle Seahawks
     week: "16"
     pick: away
