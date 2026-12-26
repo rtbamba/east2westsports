@@ -80,4 +80,4 @@ content:
             label: Result
             type: select
             options:
-              values: [pending, correct, wrong, tie, no pick]
+              values: [pending, right, wrong, tie, no pick]
