@@ -14,7 +14,7 @@ picks:
   - matchup: Los Angeles Rams vs Seattle Seahawks
     week: "16"
     pick: away
-    result: pending
+    result: wrong
   - matchup: Cincinnati Bengals vs Indianapolis Colts
     week: "16"
     pick: away
