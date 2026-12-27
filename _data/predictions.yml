@@ -22,7 +22,7 @@ picks:
   - matchup: Washington Commanders vs Minnesota Vikings
     week: "16"
     pick: home
-    result: pending
+    result: wrong
   - matchup: Tampa Bay Buccaneers vs Atlanta Falcons
     week: "16"
     pick: away
