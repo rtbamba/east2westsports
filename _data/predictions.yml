@@ -58,7 +58,7 @@ picks:
   - matchup: Jacksonville Jaguars vs Dallas Cowboys
     week: "16"
     pick: home
-    result: pending
+    result: wrong
   - matchup: New York Giants vs Detroit Lions
     week: "16"
     pick: home
