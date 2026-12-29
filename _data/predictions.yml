@@ -63,3 +63,67 @@ picks:
     week: "16"
     pick: home
     result: right
+  - matchup: Baltimore Ravens vs Cincinnati Bengals
+    week: "17"
+    pick: home
+    result: pending
+  - matchup: Washington Commanders vs Jacksonville Jaguars
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Kansas City Chiefs vs Los Angeles Chargers
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: New Orlean Saints vs Atlanta Falcons
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Indianapolis Colts vs Cleveland Browns
+    week: "17"
+    pick: home
+    result: pending
+  - matchup: New York Giants vs Dallas Cowboys
+    week: "17"
+    pick: home
+    result: pending
+  - matchup: Pittsburgh Steelers vs Tennessee Titans
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Buffalo Bills vs Miami Dolphins
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Minnesota Vikings vs New York Jets
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Los Angeles Rams vs Tampa Bay Buccaneers
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Seattle Seahawks vs Carolina Panthers
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Las Vegas Raiders vs Arizona Cardinals
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Detroit Lions vs Chicago Bears
+    week: "17"
+    pick: home
+    result: pending
+  - matchup: Philadelphia Eagles vs San Francisco 49ers
+    week: "17"
+    pick: home
+    result: pending
+  - matchup: Denver Broncos vs New England Patriots
+    week: "17"
+    pick: away
+    result: pending
+  - matchup: Houston Texans vs Green Bay Packers
+    week: "17"
+    pick: home
+    result: pending
